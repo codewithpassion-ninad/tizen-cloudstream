@@ -1,0 +1,8 @@
+{
+  "autoReloadOnStartup": true,
+  "refreshIntervalHours": 6,
+  "jioApiUrl": "https://jiotv-api.manishjaiswal.workers.dev/",
+  "sonyJsonUrl": "https://api.npoint.io/5122554ee81206923fa7",
+  "fancodeUrl": "https://raw.githubusercontent.com/drmlive/fancode-live-events/refs/heads/main/fancode.m3u",
+  "userAgent": "plaYtv/7.1.5"
+}

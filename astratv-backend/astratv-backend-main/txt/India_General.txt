@@ -1,0 +1,53 @@
+CCV (480p),https://5a1178b42cc03.streamlock.net/8212/8212/playlist.m3u8
+Colors Rishtey Americas (396p),https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
+DD Arun Prabha (360p),https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
+DD Assam (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
+DD Bangla (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
+DD Bihar (720p),https://cdn.pishow.tv/ott/live/35/master.m3u8
+DD Chandana (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
+DD Chhattisgarh (720p),https://cdn.pishow.tv/ott/live/15/master.m3u8
+DD Girnar (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/558fdb9aebb54bb5bbbf0ced03686148/index.m3u8
+DD Goa (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e5b9db1cc184406bb97159da2f120f91/index.m3u8
+DD Haryana (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8
+DD Himachal Pradesh (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
+DD India (1080p),https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
+DD Jharkhand (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
+DD Kashir (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
+DD Madhya Pradesh (720p),https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
+DD Manipur (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8
+DD Meghalaya (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/index.m3u8
+DD Nagaland (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
+DD Odia (576p),https://mumbai-edge.smartplaytv.in/ddodiya/index.m3u8
+DD Rajasthan (720p),https://cdn.pishow.tv/ott/live/34/master.m3u8
+DD Sahyadri (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
+DD Saptagiri (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
+DD Tamil HD (1080p),https://cdn.pishow.tv/ott/live/1737/master.m3u8
+DD Tripura (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
+DD Urdu (720p),https://cdn.pishow.tv/ott/live/8/master.m3u8
+DD Uttar Pradesh (720p),https://cdn.pishow.tv/ott/live/36/master.m3u8
+DD Uttarakhand (720p),https://cdn.pishow.tv/ott/live/17/master.m3u8
+DD Yadagiri (576p),https://cdn.pishow.tv/ott/live/21/master.m3u8
+Gaunda Punjab TV (720p),http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
+Jan TV (576p),https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
+Jeevan TV (576p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JeevanTV.m3u8
+Jonack (576p),https://cdn.pishow.tv/ott/live/10006/master.m3u8
+Kairali Arabia (576p),https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8
+Kairali TV (576p),https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
+Kalaignar TV (396p),https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
+Kaumudy TV (720p),https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8
+KTV Bangla (720p),https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
+Makkal TV (576i),https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
+MBC TV (576p),https://mumbai-edge.smartplaytv.in/MBCTV/index.m3u8
+Mei Alai TV (576p),https://meialai.iptelevishion.com/meialai/2/index.m3u8
+Metro TV (India) (1080p),https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
+Mh 1 Prime (576p),https://streams.tangotv.in/MHONE/ORIGIN/index.m3u8
+Nandighosha TV (576p),https://mumt05.tangotv.in/87NeALx2NANDIGHOSHATV/index.m3u8
+Network 10 (720p),https://mumbai-edge.smartplaytv.in/Network10/index.m3u8
+News 11 (576p),https://mumt07.tangotv.in/zHjX9OFlNEWS11BHARAT/index.m3u8
+NKR TV Kannada (1080p),https://stream.ottlive.co.in/nkrtv/index.m3u8
+Starnet (480p),https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8
+Sun Gemini (576p),http://ptuf.ridsys.in/riptv/live/GEMINI_TV/index.m3u8
+TV BRICS English (1080p),https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
+UTV Palakkad (1080p),https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c20e.sdp/playlist.m3u8
+VCV (720p) [Not 24/7],https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8
+Vision (India) (576p),http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8

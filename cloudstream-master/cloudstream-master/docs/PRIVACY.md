@@ -1,0 +1,7 @@
+# Privacy & Content-Source Policy — CloudStream Universal Entertainment Hub
+
+1. **Local-First Household Storage:** Profiles, watch history, watchlists, and playback preferences are stored locally in `tizen-server-data/tizen-hub.db` on your companion server. No data is uploaded to third-party analytics servers.
+2. **Metadata Enrichment (TMDB):** When configured with a TMDB API key or Read Access Token, title queries and artwork requests are sent to `api.themoviedb.org` / `image.tmdb.org` solely for metadata and artwork caching. This product uses the TMDB API but is not endorsed or certified by TMDB.
+3. **Authorized Content Sources:** The platform only plays streams from enabled, user-configured personal media servers (e.g., Jellyfin, Plex), authorized open-content archives (e.g., Internet Archive / Blender Open Movies), and explicitly reviewed/allowlisted adapters.
+4. **Telemetry & Secret Redaction:** Client diagnostic logs (`POST /api/v4/telemetry/client`) automatically redact URLs, bearer tokens, and authorization headers via `Redactor` before storage, and expire according to `telemetryRetentionMs`.
+5. **Security Boundaries:** Administrative operations (`/admin/*`, `/api/v4/metrics`, `/api/v4/library/sync`) require administrator authentication unless explicitly configured for local-only development. Third-party `.jar`/`.cs3` plugins are blocked from arbitrary in-process installation (`Gate A`) and require `PluginWorker` isolation (`M7-A`).

@@ -1,0 +1,8 @@
+{
+  "autoReloadOnStartup": true,
+  "refreshIntervalHours": 6,
+  "maxCacheAgeHours": 6,
+  "playlistUrl": "https://allinonereborn2.online/jiotv-m3u/jtv.m3u8",
+  "userAgent": "@allinone_reborn",
+  "autoSyncOn403": true
+}

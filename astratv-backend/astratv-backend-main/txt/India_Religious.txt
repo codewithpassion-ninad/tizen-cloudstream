@@ -1,0 +1,87 @@
+Aadinath TV (576p),https://mumt01.tangotv.in/O5aw8Zn3AADINATHTV/index.m3u8
+Aaseervatham TV (576p),https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8
+Aastha (576p),http://103.175.73.12:8080/live/338/master.m3u8
+Aastha HD (720p),https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
+Aastha Bhajan (576p),http://103.175.73.12:8080/live/339/master.m3u8
+Aastha Gujarati (576p),https://mumt04.tangotv.in/m18aqlK4AASTHAGUJARATI/index.m3u8
+Aastha Prime 1 (720p),https://aasthaott.akamaized.net/110923/smil:aasthaprime1.smil/master.m3u8
+Aastha Tamil (480p),https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
+Aastha Telugu (576p),https://mumbai-edge.smartplaytv.in/AasthaTelugu/index.m3u8
+ABN TV India (540p),https://mediaserver.abnvideos.com/streams/abntvindia.m3u8
+Adhyatm TV (720p),https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
+Anand TV (India) (1080p),https://live.legitpro.co.in/anandtv/index.m3u8
+Anand Wari TV (576p),https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8
+Angel TV (720p),https://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
+Aradana TV (576p),https://mumbai-edge.smartplaytv.in/AradanaTV/index.m3u8
+Arputhar Yesu TV (576p),https://account33.livebox.co.in/jesushelpshls/live.m3u8
+Awakening TV (576p),https://mumt03.tangotv.in/Dsly5z3HAWAKENINGTV/index.m3u8
+Bhagyam TV (1080p),https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8
+Bhakthi Siri (576p),https://mumbai-edge.smartplaytv.in/Bhakthisiri/index.m3u8
+Bhakthi TV (720p),https://cdn.pishow.tv/ott/live/397/master.m3u8
+Bhakti Sagar (576p),https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
+Channel Divya (1080p),https://vg-pitaaratvlive.akamaized.net/v1/vglive-sk-906482/playlist.m3u8
+Channel WIN (720p),https://cdn.pishow.tv/ott/live/229/master.m3u8
+CVR OM Spiritual (576p),https://yuppnimrestreammum.akamaized.net/181224/smil:cvrom1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+Darshan 24 (576p),https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
+Dharsan TV (720p),https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8
+Dheeran TV (576p),https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8
+Divyavani TV (576p),https://mumbai-edge.smartplaytv.in/Divyavani/index.m3u8
+Fateh TV (576p),https://cdn.pishow.tv/ott/live/349/master.m3u8
+Goodness TV (576p),https://mumt07.tangotv.in/zHjX9OFlGOODNESSTV/index.m3u8
+GoodNews TV (720p),https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8
+Gospel TV India (576p),https://server.livelegitpro.in:9899/gospeltv/index.m3u8
+Hare Krsna TV (1080p),https://hktv.harekrsnatv.com/HKTV/HKWebApp/manifest.mpd
+Harvest TV (1080p),https://mumbai-edge.smartplaytv.in/HarvestTV/index.m3u8
+Harvest TV Keralam (720p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8
+Harvest USA (576p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
+Hebron TV (1080p),https://account20.livebox.co.in/charleshls/live.m3u8
+Hindu Dharmam (1080p),https://mumbai-edge.smartplaytv.in/Hindudharmam/index.m3u8
+Hope Channel India (576p),https://mumt01.tangotv.in/O5aw8Zn3HOPECHANNELINDIA/index.m3u8
+Hosanna TV,https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8
+Hosanna TV Global,https://ktismaservers.in:3349/live/hosannatvlive.m3u8
+Hosanna TV Hindi (720p),https://mumbai-edge.smartplaytv.in/HosannaTV/index.m3u8
+Ishwar Bhakti TV (720p),https://6n3yow8pl9ok-hls-live.5centscdn.com/ishwartvlive/tv.stream/playlist.m3u8
+Jinvani Channel (720p),https://cdn.pishow.tv/ott/live/989/master.m3u8
+Joy TV (1080p),https://ktismaservers.in:3412/live/joytvlive.m3u8
+Knock Bhakti (1080p),https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
+Life TV (India) (720p),https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
+Madha TV (576p),https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8
+Mahaa Bhakti (1080p),https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8
+Mahimai TV (576p),https://mahimai.iptelevision.live/mahimaitv/video.m3u8
+Mangalmay TV (576p),https://yupplivegcpusa.yuppcdn.net/100823/mangalmay_1800/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+Mercy TV (India) (1080p),https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
+MH One Shraddha (576p),https://mumt01.tangotv.in/O5aw8Zn3MHONESHRADDHA/index.m3u8
+Nambikkai TV,https://cdn.pishow.tv/ott/live/1389/master.m3u8
+Namdhari TV (404p) [Not 24/7],https://namdhari.tv/live/sbs1.m3u8
+Nireekshana TV (576p),https://cdn.pishow.tv/ott/live/965/master.m3u8
+OM TV (576p),https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8
+Paras Gold (576p),https://mumt04.tangotv.in/m18aqlK4PARASGOLD/index.m3u8
+Peace of Mind TV (576p),https://yuppnimrestreammum.akamaized.net/181224/smil:peaceofmind.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+Peace TV Bangla (1080p),https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+Peace TV Urdu (1080p),https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
+PMC Telugu (1080p),https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
+Powervision TV (720p),https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
+PTC Simran (576p),https://streams.tangotv.in/PTCSIMRAN/ORIGIN/index.m3u8
+Sadhna (720p),https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.stream/playlist.m3u8
+Sadhna TV (576p),https://mumt05.tangotv.in/87NeALx2SADHNATV/index.m3u8
+Sairam TV (576p),https://mumt04.tangotv.in/m18aqlK4SAIRAMTV/index.m3u8
+Salvation TV (India) (1080p),https://ktismaservers.in:3902/live/salvationtvlive.m3u8
+Sankara TV (576p),https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
+Sanskar Web TV (1080p),https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8
+Satsang TV (1080p),https://d2vfwvjxwtwq1t.cloudfront.net/out/v1/6b24239d5517495b986e7705490c6e65/index.m3u8
+Satsang Web TV (1080p),https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8
+Shalom (1080p),https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8
+Shubhsandesh TV (576p),https://mumt03.tangotv.in/Dsly5z3HSHUBHSANDESH/index.m3u8
+Soham TV (576p),https://mumt03.tangotv.in/Dsly5z3HSOHAMTV/index.m3u8
+Subhavaartha TV (720p),https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8
+SVBC 2 (1080p),https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8
+SVBC 3 (720p),https://player.mslivestream.net/svbc/2e628d7e1b65d31254fd7705ff7ee64d.sdp/playlist.m3u8
+SVBC 4 (1080p),https://player.mslivestream.net/mslive/13a2927187b9700ae7ea82d7841d5b68.sdp/playlist.m3u8
+SVBC (1080p),https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8
+Swastik TV (720p),https://server.playontv.in/swastiktv/index.m3u8
+Total Bhakti (1080p),https://d34z4embz0hjf6.cloudfront.net/out/v1/d55b3323a9f142638f897378f0b526fe/index.m3u8
+Valam TV Dayro (576p),https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8
+Vedic (576p),https://mumt05.tangotv.in/87NeALx2VEDIC/index.m3u8
+Village TV (1080p),https://live.villagetv.net/villagetv/hd/index.m3u8
+Zainabia Channel,https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+ZB Bhakti (720p),https://server.zillarbarta.com/zbbhakti/index.m3u8

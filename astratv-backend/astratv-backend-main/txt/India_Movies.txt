@@ -1,0 +1,113 @@
+B4U Movies,https://cdn.pishow.tv/ott/live/419/master.m3u8
+B4U Kadak,https://cdn.pishow.tv/ott/live/227/master.m3u8
+Movies Now HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=151
+Star Movies HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1104
+Star Movies Select HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1110
+Star Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1115
+Star Movies Select,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3276
+Star Gold HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=156
+Zee Cinema HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=165
+And Pictures HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=185
+Zee Anmol Cinema,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=415
+Sony Max HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=476
+Colors Cineplex,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=482
+Sony MAX2,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=483
+Zee Cinema,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=484
+Zee Bollywood,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=487
+Zee Action,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=488
+Maha Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=809
+Star Gold Select HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1113
+Star Gold Select,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1119
+Colors Cineplex Superhit,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1450
+Colors Cineplex HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1477
+And Xplor HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1668
+Zee Classic,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1691
+Colors Cineplex Bollywood,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1763
+And Pictures,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1839
+Zee Anmol Cinema 2,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2761
+Hiff Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3060
+Star Gold 2 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3096
+Star Gold Romance,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3097
+Star Gold Thrills,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3098
+Sony MAX1,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3418
+Maa Movies HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=760
+Sun Gemini Movies HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=899
+Maa Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1111
+Asianet Movies HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=459
+Asianet Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1153
+Sun Surya Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1754
+J Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=417
+Star Utsav Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1136
+Jalsha Movies HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=457
+Jalsha Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1120
+Sun Udaya Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=678
+Public Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1633
+Roja Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3417
+Oscar Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=883
+Udaya Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=194397
+Gemini Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=194384
+&TV (576p),http://103.151.60.162:2122/play/a020/index.m3u8?hls
+&TV HD (1080p),http://202.70.146.135:8000/play/a06c/index.m3u8
+&xplor HD (1080p),http://dksmedia.tv/play/live.php?mac=00:1A:79:B6:60:3D&stream=209743&extension=ts&play_token=mR7FwO88sY
+Alankar TV (720p),https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
+All Time Movies (576p),https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8
+Asianet Movies HD (720p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies1.smil/playlist.m3u8
+B4U Kadak (576p),https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8
+B4U Movies (576p),https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
+Bflix Movies (576p),http://103.151.60.162:2122/play/a01e/index.m3u8?hls
+Bollygold (1080p),https://jmp2.uk/stvp-IN4000600Q
+Colors Bangla Cinema (576p),http://103.151.60.162:2122/play/a02m/index.m3u8?hls
+Colors Cineplex (576p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+Colors Cineplex HD (1080p),http://103.151.60.162:2122/play/a02s/index.m3u8?hls
+Colors Cineplex Bollywood (576p),http://dksmedia.tv/play/live.php?mac=00:1A:79:B6:60:3D&stream=946375&extension=ts&play_token=5n2Zexr7WT
+Epic Bhojpuri (576p),https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8
+Epic Bhojpuri Digital (1080p),https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8
+ETV Cinema (396p),https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+ETV Cinema HD (1080p),https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8
+Goldmines 2 (576p),https://mumt03.tangotv.in/Dsly5z3HGOLDMINES2/index.m3u8
+Goldmines (576p),https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
+Goldmines Action (576p),https://mumt03.tangotv.in/Dsly5z3HGOLDMINESACTION/index.m3u8
+Goldmines Bollywood (576p),https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
+Goldmines Movies (576p),http://103.175.73.12:8080/live/51/51_0.m3u8
+Indywood TV (720p),https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
+Jalsha Movies HD (1080p),http://103.185.24.134:3001/JALSHA-MOVIES-HD/index.m3u8
+Kairali We (576p),https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
+Maha Movie (576p),https://cdn.pishow.tv/ott/live/10007/master.m3u8
+Manoranjan Grand (720p),https://cdn.pishow.tv/ott/live/1011/master.m3u8
+Manoranjan Movies (576p),https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
+MH One Movies (576p),https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8
+Movies Now HD (1080p),http://103.151.60.162:2122/play/a02w/index.m3u8?hls
+NH BollyFlix (1080p),https://jmp2.uk/stvp-IN46000140Q
+NH BollyGold (1080p),https://0dc330e6408b4c3b9ac31fd37b121368.mediatailor.ap-south-1.amazonaws.com/v1/master/d367f9b863a7a04827f71ecab4cbeeb11f78a827/nh-bollygold-airtel/playlist.m3u8
+NH Tamil Gold (1080p),https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
+Oscar Movies Bhojpuri (720p),https://cdn.pishow.tv/ott/live/233/master.m3u8
+Pitaara (720p),https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
+Public Movies (576p),https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
+Punjabi Shorts (1080p),https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
+Raj Digital Plus (1080p),https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
+Shemaroo Filmi Gaane (1080p),https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
+Shemaroo Josh (576p),https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
+Shubh Cinema TV (720p),https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
+Sony Max 1,http://27.116.22.53:5001/live/3418.m3u8
+Sony Max 2 (576p),http://107.167.16.138/sonymax2/index.m3u8?token=test
+Sony Max (576p),http://dksmedia.tv/play/live.php?mac=00:1A:79:B6:60:3D&stream=156013&extension=ts&play_token=slNi06NyY0
+Sony Max HD (1080p),http://103.185.24.134:3001/SonyMAX/index.m3u8
+Sony Pix HD (1080p),http://103.151.60.162:2122/play/a01d/index.m3u8?hls
+Sony Wah (1080p),https://sl.vodep39240327.workers.dev/channel/SONY+WAH.m3u8
+South Station (1080p),https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
+Star Gold 2 HD (1080p),http://103.151.60.162:2122/play/a01v/index.m3u8?hls
+Star Gold HD (1080p),http://103.185.24.134:3001/Star-Gold/index.m3u8
+Star Maa Movies HD (720p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+Star Movies (India) HD (1080p),http://103.185.24.134:3001/Star-Movies/index.m3u8
+Studio One + (720p),https://cdn.pishow.tv/ott/live/276/master.m3u8
+Suriyan TV (576p),https://stream.sscloud7.com/live/suriyantv/index.m3u8
+Thalaa TV (1080p),https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
+The Movie Club (1080p),https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
+The Movie Club +2 (1080p),https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
+Tolly TV (1080p),https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8
+Zee Action (576p),http://107.167.16.138/zeeaction/index.m3u8?token=test
+Zee Cinema (576p),https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
+Zee Cinema HD (1080p),http://103.151.60.162:2122/play/a024/index.m3u8?hls
+Zee Cinemalu HD (720p),https://mumbai-edge.smartplaytv.in/ZeeCinemaluHD/index.m3u8
+Zee South Flix (1080p),https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+Zee Talkies (576p),http://107.167.16.138/zeetalkies/index.m3u8?token=test

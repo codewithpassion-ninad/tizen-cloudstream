@@ -1,0 +1,33 @@
+Cartoon Network HD,https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8
+Discovery Kids HD,https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8
+The Jungle Book 24x7,https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+Discovery Kids Telugu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3447
+Discovery Kids Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=550
+Discovery Kids Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3433
+Discovery Kids Malayalam,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3448
+Nick Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=545
+Nickelodeon Jr.,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=548
+Discovery Kids Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=554
+Pogo Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=559
+Sonic Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=815
+Cartoon Network Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=816
+Sony Yay Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=872
+Disney Channel,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1373
+Disney Junior,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1374
+Disney International HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1375
+Hungama,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1391
+Super Hungama,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1392
+Power Kids TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2774
+Gubbare,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3385
+Cartoon Network HD+ Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3436
+Chithiram (576p),https://cdn.pishow.tv/ott/live/1243/master.m3u8
+Disney Channel (India) HD (1080p),http://66.102.126.10:8000/play/a013/index.m3u8
+Disney International HD (576p),http://103.151.60.162:2122/play/a018/index.m3u8?hls
+Disney Junior (India) (576p),http://103.151.60.162:2122/play/a016/index.m3u8?hls
+Epic Kids Digital (1080p),https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+ETV Bal Bharat (576p),http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
+Hungama TV (576p),http://103.185.24.134:3001/HUNGAMA/index.m3u8
+Nick Jr. (India) (576p),http://103.185.24.134:3001/NICK-JR/index.m3u8
+Nickelodeon (India) (576p),http://103.185.24.134:3001/NICK/index.m3u8
+Sonic (576p),http://103.185.24.134:3001/SONIC/index.m3u8
+ZB Cartoon (1080p),https://server.zillarbarta.com/zbcatun/video.m3u8

@@ -1,0 +1,35 @@
+Asom Live 24 (576p),https://mumt06.tangotv.in/qYyB8fXVASHOMLIVE/index.m3u8
+Assam Talks (576p),http://tvsen7.aynascope.net/AssamTalks/index.m3u8
+DD Assam (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
+DY 365 (360p),https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
+ETV Bal Bharat (576p),http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
+Jonack (576p),https://cdn.pishow.tv/ott/live/10006/master.m3u8
+News18 Assam North-East (1080p),https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
+News Live (576p),https://prideeast.thelegitpro.in/newslive/newslive/index.m3u8
+NK TV 24x7 (1080p),https://nktv.smartstream.video/smartstream-us/nktvplus/nktvplus/chunks.m3u8
+Pear TV (576p),https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
+Prag News (576p),https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
+Pratham Khabar 24x7 (576p),https://livelegitpro.in/hls2/newstime/index.m3u8
+Pratidin Time (576p),https://server.thelegitpro.in/pratidintime/pratidintime/index.fmp4.m3u8
+Ramdhenu (576p),https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
+Rang (576p),https://cdn.pishow.tv/ott/live/10017/master.m3u8
+Rengoni (576p),https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
+Spondon (1080p),https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8
+Newslive,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=613
+Rang,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=623
+Prag News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=624
+News18 Assam NE,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=627
+DY 365,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=633
+North East Live,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=637
+Ramdhenu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=639
+Pratidin Time,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=647
+Assam Talks,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=675
+Jonack,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=765
+Newslive Bangla,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=908
+TIME8,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1432
+ND 24,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1733
+NK TV Plus,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1757
+Pratham Khabar 24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1856
+Asom Live 24,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2022
+Spondon,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2435
+DD North East,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2759

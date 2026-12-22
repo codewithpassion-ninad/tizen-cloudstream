@@ -1,0 +1,155 @@
+#EXTM3U x-tvg-url="http://localhost:3000/api/epg.xml"
+#EXTINF:-1 tvg-id="162" tvg-name="Sony Ten 1 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="Sony Network;Sports",Sony Ten 1 HD
+http://localhost:3000/api/jioplus/live/162.mpd
+#EXTINF:-1 tvg-id="891" tvg-name="Sony Ten 2 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="Sony Network;Sports",Sony Ten 2 HD
+http://localhost:3000/api/jioplus/live/891.mpd
+#EXTINF:-1 tvg-id="892" tvg-name="Sony Ten 3 Hindi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="Sony Network;Sports",Sony Ten 3 Hindi HD
+http://localhost:3000/api/jioplus/live/892.mpd
+#EXTINF:-1 tvg-id="1106" tvg-name="Star Sports 1 HD" tvg-logo="https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg" group-title="Star Network;Sports",Star Sports 1 HD
+http://localhost:3000/api/jioplus/live/1106.mpd
+#EXTINF:-1 tvg-id="1108" tvg-name="Star Sports 1 Hindi HD" tvg-logo="https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg" group-title="Star Network;Sports",Star Sports 1 Hindi HD
+http://localhost:3000/api/jioplus/live/1108.mpd
+#EXTINF:-1 tvg-id="3278" tvg-name="Star Sports 1 Telugu HD" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1749663029798_l_medium.jpg" group-title="Star Network;Sports",Star Sports 1 Telugu HD
+http://localhost:3000/api/jioplus/live/3278.mpd
+#EXTINF:-1 tvg-id="1109" tvg-name="Star Sports 2 HD" tvg-logo="https://img.media.jio.com/tvpimages/41/51/301983_1749666169105_l_medium.jpg" group-title="Star Network;Sports",Star Sports 2 HD
+http://localhost:3000/api/jioplus/live/1109.mpd
+#EXTINF:-1 tvg-id="1984" tvg-name="Star Sports 2 Hindi HD" tvg-logo="https://img.media.jio.com/tvpimages/56/36/301229_1742214332015_l_medium.jpg" group-title="Star Network;Sports",Star Sports 2 Hindi HD
+http://localhost:3000/api/jioplus/live/1984.mpd
+#EXTINF:-1 tvg-id="2853" tvg-name="Star Sports 2 Tamil" tvg-logo="https://img.media.jio.com/tvpimages/74/92/301561_1749664725619_l_medium.jpg" group-title="Star Network;Sports",Star Sports 2 Tamil
+http://localhost:3000/api/jioplus/live/2853.mpd
+#EXTINF:-1 tvg-id="3273" tvg-name="Star Sports 2 Tamil HD" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1749664850896_l_medium.jpg" group-title="Star Network;Sports",Star Sports 2 Tamil HD
+http://localhost:3000/api/jioplus/live/3273.mpd
+#EXTINF:-1 tvg-id="3274" tvg-name="Star Sports 2 Telugu HD" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1749664974599_l_medium.jpg" group-title="Star Network;Sports",Star Sports 2 Telugu HD
+http://localhost:3000/api/jioplus/live/3274.mpd
+#EXTINF:-1 tvg-id="460" tvg-name="Star Sports Select 1 HD" tvg-logo="https://img.media.jio.com/tvpimages/96/65/302113_1749664252703_l_medium.jpg" group-title="Star Network;Sports",Star Sports Select 1 HD
+http://localhost:3000/api/jioplus/live/460.mpd
+#EXTINF:-1 tvg-id="461" tvg-name="Star Sports Select 2 HD" tvg-logo="https://img.media.jio.com/tvpimages/98/79/302114_1749665414817_l_medium.jpg" group-title="Star Network;Sports",Star Sports Select 2 HD
+http://localhost:3000/api/jioplus/live/461.mpd
+#EXTINF:-1 tvg-id="476" tvg-name="Sony Max HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMAX.png" group-title="Sony Network;Movies",Sony Max HD
+http://localhost:3000/api/jioplus/live/476.mpd
+#EXTINF:-1 tvg-id="3418" tvg-name="Sony MAX1" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMAX1.png" group-title="Sony Network;Movies",Sony MAX1
+http://localhost:3000/api/jioplus/live/3418.mpd
+#EXTINF:-1 tvg-id="483" tvg-name="Sony MAX2" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMAX2.png" group-title="Sony Network;Movies",Sony MAX2
+http://localhost:3000/api/jioplus/live/483.mpd
+#EXTINF:-1 tvg-id="156" tvg-name="Star Gold HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Star Network;Movies",Star Gold HD
+http://localhost:3000/api/jioplus/live/156.mpd
+#EXTINF:-1 tvg-id="1113" tvg-name="Star Gold Select HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Select_HD.png" group-title="Star Network;Movies",Star Gold Select HD
+http://localhost:3000/api/jioplus/live/1113.mpd
+#EXTINF:-1 tvg-id="1104" tvg-name="Star Movies HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Movies_HD.png" group-title="Star Network;Movies",Star Movies HD
+http://localhost:3000/api/jioplus/live/1104.mpd
+#EXTINF:-1 tvg-id="1110" tvg-name="Star Movies Select HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Movies_Select_HD.png" group-title="Star Network;Movies",Star Movies Select HD
+http://localhost:3000/api/jioplus/live/1110.mpd
+#EXTINF:-1 tvg-id="165" tvg-name="Zee Cinema HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeCinemaHD.png" group-title="Zee Network;Movies",Zee Cinema HD
+http://localhost:3000/api/jioplus/live/165.mpd
+#EXTINF:-1 tvg-id="1363" tvg-name="Zee Cinemalu HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeCinemaluHD.png" group-title="Zee Network;Movies",Zee Cinemalu HD
+http://localhost:3000/api/jioplus/live/1363.mpd
+#EXTINF:-1 tvg-id="471" tvg-name="Sony SAB HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonySAB.png" group-title="Sony Network;Entertainment",Sony SAB HD
+http://localhost:3000/api/jioplus/live/471.mpd
+#EXTINF:-1 tvg-id="931" tvg-name="Star Bharat HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Bharat_HD.png" group-title="Star Network;Entertainment",Star Bharat HD
+http://localhost:3000/api/jioplus/live/931.mpd
+#EXTINF:-1 tvg-id="1132" tvg-name="Star Plus HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Plus_HD.png" group-title="Star Network;Entertainment",Star Plus HD
+http://localhost:3000/api/jioplus/live/1132.mpd
+#EXTINF:-1 tvg-id="1143" tvg-name="Star Utsav" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Utsav.png" group-title="Star Network;Entertainment",Star Utsav
+http://localhost:3000/api/jioplus/live/1143.mpd
+#EXTINF:-1 tvg-id="167" tvg-name="Zee TV HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTVHD.png" group-title="Zee Network;Entertainment",Zee TV HD
+http://localhost:3000/api/jioplus/live/167.mpd
+#EXTINF:-1 tvg-id="464" tvg-name="Zee 24 Ghanta" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/24_Ghanta_TV.png" group-title="Zee Network;News",Zee 24 Ghanta
+http://localhost:3000/api/jioplus/live/464.mpd
+#EXTINF:-1 tvg-id="442" tvg-name="Zee 24 Taas" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_24_Taas.png" group-title="Zee Network;News",Zee 24 Taas
+http://localhost:3000/api/jioplus/live/442.mpd
+#EXTINF:-1 tvg-id="652" tvg-name="Zee Bharat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_SANGAM.png" group-title="Zee Network;News",Zee Bharat
+http://localhost:3000/api/jioplus/live/652.mpd
+#EXTINF:-1 tvg-id="2742" tvg-name="Zee Kannada News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Kannada_News.png" group-title="Zee Network;News",Zee Kannada News
+http://localhost:3000/api/jioplus/live/2742.mpd
+#EXTINF:-1 tvg-id="3031" tvg-name="Zee Telugu News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Telugu_News.png" group-title="Zee Network;News",Zee Telugu News
+http://localhost:3000/api/jioplus/live/3031.mpd
+#EXTINF:-1 tvg-id="697" tvg-name="Sony aath" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyAATH.png" group-title="Sony Network;Bengali",Sony aath
+http://localhost:3000/api/jioplus/live/697.mpd
+#EXTINF:-1 tvg-id="852" tvg-name="Sony BBC Earth HD English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyBBCEarthEng.png" group-title="Sony Network;Unknown",Sony BBC Earth HD English
+http://localhost:3000/api/jioplus/live/852.mpd
+#EXTINF:-1 tvg-id="853" tvg-name="Sony BBC Earth HD Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyBBCEarthTam.png" group-title="Sony Network;Unknown",Sony BBC Earth HD Tamil
+http://localhost:3000/api/jioplus/live/853.mpd
+#EXTINF:-1 tvg-id="854" tvg-name="Sony BBC Earth HD Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyBBCEarthTel.png" group-title="Sony Network;Unknown",Sony BBC Earth HD Telugu
+http://localhost:3000/api/jioplus/live/854.mpd
+#EXTINF:-1 tvg-id="762" tvg-name="Sony Pix HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyPIX.png" group-title="Sony Network;English",Sony Pix HD
+http://localhost:3000/api/jioplus/live/762.mpd
+#EXTINF:-1 tvg-id="317" tvg-name="Star Jalsha HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png" group-title="Star Network;Bengali",Star Jalsha HD
+http://localhost:3000/api/jioplus/live/317.mpd
+#EXTINF:-1 tvg-id="3267" tvg-name="Star Kiran" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Kiran.png" group-title="Star Network;Odia",Star Kiran
+http://localhost:3000/api/jioplus/live/3267.mpd
+#EXTINF:-1 tvg-id="336" tvg-name="Star Pravah HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Pravah_HD.png" group-title="Star Network;Marathi",Star Pravah HD
+http://localhost:3000/api/jioplus/live/336.mpd
+#EXTINF:-1 tvg-id="3100" tvg-name="Star Pravah Picture HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Pravah_Picture_HD.png" group-title="Star Network;Marathi",Star Pravah Picture HD
+http://localhost:3000/api/jioplus/live/3100.mpd
+#EXTINF:-1 tvg-id="368" tvg-name="Star Vijay HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="Star Network;Tamil",Star Vijay HD
+http://localhost:3000/api/jioplus/live/368.mpd
+#EXTINF:-1 tvg-id="1977" tvg-name="Zee Bangla HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeBanglaHD.png" group-title="Zee Network;Bengali",Zee Bangla HD
+http://localhost:3000/api/jioplus/live/1977.mpd
+#EXTINF:-1 tvg-id="661" tvg-name="Zee Bihar Jharkhand" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Purvaiya.png" group-title="Zee Network;Bhojpuri",Zee Bihar Jharkhand
+http://localhost:3000/api/jioplus/live/661.mpd
+#EXTINF:-1 tvg-id="657" tvg-name="Zee Business" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Business.png" group-title="Zee Network;Business News",Zee Business
+http://localhost:3000/api/jioplus/live/657.mpd
+#EXTINF:-1 tvg-id="1360" tvg-name="Zee Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeMarathiHD.png" group-title="Zee Network;Marathi",Zee Marathi HD
+http://localhost:3000/api/jioplus/live/1360.mpd
+#EXTINF:-1 tvg-id="3051" tvg-name="Zee Thirai HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeThiraiHD.png" group-title="Zee Network;Tamil",Zee Thirai HD
+http://localhost:3000/api/jioplus/live/3051.mpd
+#EXTINF:-1 tvg-id="362" tvg-name="Star Sports 1 Hindi" tvg-logo="https://img.media.jio.com/tvpimages/13/81/302112_1749665154709_l_medium.jpg" group-title="Star Network;Sports",Star Sports 1 Hindi
+http://localhost:3000/api/jioplus/live/362.mpd
+#EXTINF:-1 tvg-id="1650" tvg-name="Star Sports 1 Kannada" tvg-logo="https://img.media.jio.com/tvpimages/13/91/302118_1749663894692_l_medium.jpg" group-title="Star Network;Sports",Star Sports 1 Kannada
+http://localhost:3000/api/jioplus/live/1650.mpd
+#EXTINF:-1 tvg-id="1651" tvg-name="Star Sports 1 Telugu" tvg-logo="https://img.media.jio.com/tvpimages/26/67/302119_1749662981095_l_medium.jpg" group-title="Star Network;Sports",Star Sports 1 Telugu
+http://localhost:3000/api/jioplus/live/1651.mpd
+#EXTINF:-1 tvg-id="1985" tvg-name="Star Sports 2 Hindi" tvg-logo="https://img.media.jio.com/tvpimages/57/17/302124_1749130246443_l_medium.jpg" group-title="Star Network;Sports",Star Sports 2 Hindi
+http://localhost:3000/api/jioplus/live/1985.mpd
+#EXTINF:-1 tvg-id="2852" tvg-name="Star Sports 2 Telugu" tvg-logo="https://img.media.jio.com/tvpimages/41/94/301562_1749665043898_l_medium.jpg" group-title="Star Network;Sports",Star Sports 2 Telugu
+http://localhost:3000/api/jioplus/live/2852.mpd
+#EXTINF:-1 tvg-id="1389" tvg-name="Star Sports 3" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Star Network;Sports",Star Sports 3
+http://localhost:3000/api/jioplus/live/1389.mpd
+#EXTINF:-1 tvg-id="1114" tvg-name="Star Sports Select 2" tvg-logo="https://img.media.jio.com/tvpimages/98/48/301989_1749664475828_l_medium.jpg" group-title="Star Network;Sports",Star Sports Select 2
+http://localhost:3000/api/jioplus/live/1114.mpd
+#EXTINF:-1 tvg-id="3097" tvg-name="Star Gold Romance" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Romance.png" group-title="Star Network;Movies",Star Gold Romance
+http://localhost:3000/api/jioplus/live/3097.mpd
+#EXTINF:-1 tvg-id="3098" tvg-name="Star Gold Thrills" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Gold_Thrills.png" group-title="Star Network;Movies",Star Gold Thrills
+http://localhost:3000/api/jioplus/live/3098.mpd
+#EXTINF:-1 tvg-id="1136" tvg-name="Star Utsav Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Utsav_Movies.png" group-title="Star Network;Movies",Star Utsav Movies
+http://localhost:3000/api/jioplus/live/1136.mpd
+#EXTINF:-1 tvg-id="415" tvg-name="Zee Anmol Cinema" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeAnmolCinema.png" group-title="Zee Network;Movies",Zee Anmol Cinema
+http://localhost:3000/api/jioplus/live/415.mpd
+#EXTINF:-1 tvg-id="487" tvg-name="Zee Bollywood" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeBollywood.png" group-title="Zee Network;Movies",Zee Bollywood
+http://localhost:3000/api/jioplus/live/487.mpd
+#EXTINF:-1 tvg-id="484" tvg-name="Zee Cinema" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeCinema.png" group-title="Zee Network;Movies",Zee Cinema
+http://localhost:3000/api/jioplus/live/484.mpd
+#EXTINF:-1 tvg-id="1691" tvg-name="Zee Classic" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeClassicSD.png" group-title="Zee Network;Movies",Zee Classic
+http://localhost:3000/api/jioplus/live/1691.mpd
+#EXTINF:-1 tvg-id="474" tvg-name="Sony Pal" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyPAL.png" group-title="Sony Network;Entertainment",Sony Pal
+http://localhost:3000/api/jioplus/live/474.mpd
+#EXTINF:-1 tvg-id="154" tvg-name="Sony SAB SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonySAB.png" group-title="Sony Network;Entertainment",Sony SAB SD
+http://localhost:3000/api/jioplus/live/154.mpd
+#EXTINF:-1 tvg-id="1393" tvg-name="Sony Wah" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyWAH.png" group-title="Sony Network;Entertainment",Sony Wah
+http://localhost:3000/api/jioplus/live/1393.mpd
+#EXTINF:-1 tvg-id="1351" tvg-name="Zee TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTV.png" group-title="Zee Network;Entertainment",Zee TV
+http://localhost:3000/api/jioplus/live/1351.mpd
+#EXTINF:-1 tvg-id="658" tvg-name="Zee MP Chattisgarh" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_News_MP_Chattisgarh.png" group-title="Zee Network;News",Zee MP Chattisgarh
+http://localhost:3000/api/jioplus/live/658.mpd
+#EXTINF:-1 tvg-id="659" tvg-name="Zee Rajasthan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Rajasthan.png" group-title="Zee Network;News",Zee Rajasthan
+http://localhost:3000/api/jioplus/live/659.mpd
+#EXTINF:-1 tvg-id="1146" tvg-name="Sony Marathi SD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMarathi.png" group-title="Sony Network;Marathi",Sony Marathi SD
+http://localhost:3000/api/jioplus/live/1146.mpd
+#EXTINF:-1 tvg-id="3424" tvg-name="SONY YAY Bengali" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYBen.png" group-title="Sony Network;Bengali",SONY YAY Bengali
+http://localhost:3000/api/jioplus/live/3424.mpd
+#EXTINF:-1 tvg-id="872" tvg-name="Sony Yay Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYHin.png" group-title="Sony Network;Kids",Sony Yay Hindi
+http://localhost:3000/api/jioplus/live/872.mpd
+#EXTINF:-1 tvg-id="3420" tvg-name="SONY YAY Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYKan.png" group-title="Sony Network;Kannada",SONY YAY Kannada
+http://localhost:3000/api/jioplus/live/3420.mpd
+#EXTINF:-1 tvg-id="3423" tvg-name="SONY YAY Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYMal.png" group-title="Sony Network;Malyalam",SONY YAY Malayalam
+http://localhost:3000/api/jioplus/live/3423.mpd
+#EXTINF:-1 tvg-id="873" tvg-name="Sony Yay Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYTam.png" group-title="Sony Network;Tamil",Sony Yay Tamil
+http://localhost:3000/api/jioplus/live/873.mpd
+#EXTINF:-1 tvg-id="874" tvg-name="Sony Yay Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyYAYTel.png" group-title="Sony Network;Telugu",Sony Yay Telugu
+http://localhost:3000/api/jioplus/live/874.mpd
+#EXTINF:-1 tvg-id="3476" tvg-name="Zee Bangla Sonar" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png" group-title="Zee Network;Unknown",Zee Bangla Sonar
+http://localhost:3000/api/jioplus/live/3476.mpd
+#EXTINF:-1 tvg-id="654" tvg-name="Zee Punjab Haryana HP" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Punjabi_HP_Haryana.png" group-title="Zee Network;Punjabi",Zee Punjab Haryana HP
+http://localhost:3000/api/jioplus/live/654.mpd
+#EXTINF:-1 tvg-id="628" tvg-name="Zee Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTamil.png" group-title="Zee Network;Tamil",Zee Tamil
+http://localhost:3000/api/jioplus/live/628.mpd

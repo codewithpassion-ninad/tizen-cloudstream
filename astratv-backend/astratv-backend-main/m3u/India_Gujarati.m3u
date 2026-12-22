@@ -1,0 +1,135 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://raw.githubusercontent.com/iptv-org/epg/master/sites/tvguide.com.epg.xml"
+#EXTINF:-1 tvg-id="AasthaGujarati.in@SD" tvg-name="Aastha Gujarati (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png" group-title="Religious",Aastha Gujarati (576p)
+https://mumt04.tangotv.in/m18aqlK4AASTHAGUJARATI/index.m3u8
+#EXTINF:-1 tvg-id="ABPAsmita.in@SD" tvg-name="ABP Asmita (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ABP_Asmita_logo.svg/500px-ABP_Asmita_logo.svg.png" group-title="News",ABP Asmita (1080p)
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
+#EXTINF:-1 tvg-id="CNBCBajar.in@SD" tvg-name="CNBC Bajar (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png" group-title="Business",CNBC Bajar (1080p)
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="ColorsGujarati.in@SD" tvg-name="Colors Gujarati (396p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_GUJARATI/images/LOGO_HD/image.png" group-title="Entertainment",Colors Gujarati (396p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ColorsGujarati.m3u8
+#EXTINF:-1 tvg-id="DDGirnar.in@SD" tvg-name="DD Girnar (504p)" tvg-logo="https://dtil.tmsimg.com/assets/s142782_ld_h15_aa.png?lock=720x540" group-title="General",DD Girnar (504p)
+https://d2lk5u59tns74c.cloudfront.net/out/v1/558fdb9aebb54bb5bbbf0ced03686148/index.m3u8
+#EXTINF:-1 tvg-id="ETVBalBharat.in@SD" tvg-name="ETV Bal Bharat (576p)" tvg-logo="https://i.imgur.com/zsTxPV9.png" group-title="Kids",ETV Bal Bharat (576p)
+http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
+#EXTINF:-1 tvg-id="GSTV.in@SD" tvg-name="GS TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GS_TV.png" group-title="News",GS TV (576p)
+https://mumt05.tangotv.in/87NeALx2GSTV/index.m3u8
+#EXTINF:-1 tvg-id="GujaratFirst.in@SD" tvg-name="Gujarat First (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png" group-title="News",Gujarat First (576p)
+https://mumt03.tangotv.in/Dsly5z3HGUJARATFIRST/index.m3u8
+#EXTINF:-1 tvg-id="MantavyaNews.in@SD" tvg-name="Mantavya News (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png" group-title="News",Mantavya News (576p)
+https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
+#EXTINF:-1 tvg-id="News18Gujarati.in@SD" tvg-name="News18 Gujarati (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_GUJARATI/images/LOGO_HD/image.png" group-title="News",News18 Gujarati (1080p)
+https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="NewsCapitalGujarat.in@SD" tvg-name="News Capital Gujarat (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png" group-title="News",News Capital Gujarat (1080p)
+https://newscapital.com/hls/main4/stream.m3u8
+#EXTINF:-1 tvg-id="NewsCapitalMarket.in@SD" tvg-name="News Capital Market (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png" group-title="Business",News Capital Market (1080p)
+https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987
+#EXTINF:-1 tvg-id="Pradesh24Gujarati.in@SD" tvg-name="Pradesh24 Gujarati (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pradesh24_Gujarati.png" group-title="News",Pradesh24 Gujarati (1080p)
+https://stream2.livebox.co.in/pradesh24hls/live.m3u8
+#EXTINF:-1 tvg-id="SandeshNews.in@SD" tvg-name="Sandesh News (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540" group-title="News",Sandesh News (576p)
+https://mumt01.tangotv.in/O5aw8Zn3SANDESHNEWS/index.m3u8
+#EXTINF:-1 tvg-id="TV9Gujarati.in@SD" tvg-name="TV9 Gujarati (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_GUJARATI/images/LOGO_HD/image.png" group-title="News",TV9 Gujarati (720p)
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9guj3ki8lu/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="TV13Gujarati.in@SD" tvg-name="TV13 Gujarati (480p)" tvg-logo="https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg" group-title="News",TV13 Gujarati (480p)
+https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
+#EXTINF:-1 tvg-id="ValamTVDayro.in@SD" tvg-name="Valam TV Dayro (576p)" tvg-logo="https://papaji.freetvindia.com/media/channels/Valam_Dayro.png" group-title="Religious",Valam TV Dayro (576p)
+https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8
+#EXTINF:-1 tvg-id="VRLive.in@SD" tvg-name="VR Live (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VRLive.png" group-title="News",VR Live (720p)
+https://channel.vrlivegujarat.com/hls/vrchannel.m3u8
+#EXTINF:-1 tvg-id="VTVNews.in@SD" tvg-name="VTV News (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VTV_GUJARATI/images/LOGO_HD/image.png" group-title="News",VTV News (576p)
+https://live1.ottlive.co.in/vtvgujarati/vtvgujarati/index.m3u8
+#EXTINF:-1 tvg-id="Zee24Kalak.in@SD" tvg-name="Zee 24 Kalak (720p)" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540" group-title="News",Zee 24 Kalak (720p)
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
+#EXTINF:-1 tvg-id="196" tvg-name="Colors Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ColorsGujarati.png" group-title="Gujarati",Colors Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=196
+#EXTINF:-1 tvg-id="490" tvg-name="CNBC Bajar" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png" group-title="Gujarati",CNBC Bajar
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=490
+#EXTINF:-1 tvg-id="616" tvg-name="TV9 Gujarat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tv_9_Gujarat.png" group-title="Gujarati",TV9 Gujarat
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=616
+#EXTINF:-1 tvg-id="620" tvg-name="News18 Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18Gujarati.png" group-title="Gujarati",News18 Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=620
+#EXTINF:-1 tvg-id="641" tvg-name="ABP Asmita" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABP_Asmita.png" group-title="Gujarati",ABP Asmita
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=641
+#EXTINF:-1 tvg-id="642" tvg-name="VTV Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VTV_Gujarati.png" group-title="Gujarati",VTV Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=642
+#EXTINF:-1 tvg-id="643" tvg-name="GS TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GS_TV.png" group-title="Gujarati",GS TV
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=643
+#EXTINF:-1 tvg-id="714" tvg-name="DD Girnar" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_Girnar.png" group-title="Gujarati",DD Girnar
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=714
+#EXTINF:-1 tvg-id="782" tvg-name="Sandesh News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sandesh_News.png" group-title="Gujarati",Sandesh News
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=782
+#EXTINF:-1 tvg-id="929" tvg-name="Zee 24 Kalak" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_24_Kalak.png" group-title="Gujarati",Zee 24 Kalak
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=929
+#EXTINF:-1 tvg-id="944" tvg-name="Mantavya News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png" group-title="Gujarati",Mantavya News
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=944
+#EXTINF:-1 tvg-id="1069" tvg-name="Vande Gujarat 1" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_1.png" group-title="Gujarati",Vande Gujarat 1
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1069
+#EXTINF:-1 tvg-id="1070" tvg-name="Vande Gujarat 2" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_2.png" group-title="Gujarati",Vande Gujarat 2
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1070
+#EXTINF:-1 tvg-id="1071" tvg-name="Vande Gujarat 4" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_4.png" group-title="Gujarati",Vande Gujarat 4
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1071
+#EXTINF:-1 tvg-id="1082" tvg-name="Vande Gujarat 3" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_3.png" group-title="Gujarati",Vande Gujarat 3
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1082
+#EXTINF:-1 tvg-id="1083" tvg-name="Vande Gujarat 5" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_5.png" group-title="Gujarati",Vande Gujarat 5
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1083
+#EXTINF:-1 tvg-id="1084" tvg-name="Vande Gujarat 6" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_6.png" group-title="Gujarati",Vande Gujarat 6
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1084
+#EXTINF:-1 tvg-id="1085" tvg-name="Vande Gujarat 7" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_7.png" group-title="Gujarati",Vande Gujarat 7
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1085
+#EXTINF:-1 tvg-id="1086" tvg-name="Vande Gujarat 8" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_8.png" group-title="Gujarati",Vande Gujarat 8
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1086
+#EXTINF:-1 tvg-id="1087" tvg-name="Vande Gujarat 9" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_9.png" group-title="Gujarati",Vande Gujarat 9
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1087
+#EXTINF:-1 tvg-id="1088" tvg-name="Vande Gujarat 10" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_10.png" group-title="Gujarati",Vande Gujarat 10
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1088
+#EXTINF:-1 tvg-id="1089" tvg-name="Vande Gujarat 11" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_11.png" group-title="Gujarati",Vande Gujarat 11
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1089
+#EXTINF:-1 tvg-id="1090" tvg-name="Vande Gujarat 12" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_12.png" group-title="Gujarati",Vande Gujarat 12
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1090
+#EXTINF:-1 tvg-id="1091" tvg-name="Vande Gujarat 13" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_13.png" group-title="Gujarati",Vande Gujarat 13
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1091
+#EXTINF:-1 tvg-id="1092" tvg-name="Vande Gujarat 14" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_14.png" group-title="Gujarati",Vande Gujarat 14
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1092
+#EXTINF:-1 tvg-id="1093" tvg-name="Vande Gujarat 15" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_15.png" group-title="Gujarati",Vande Gujarat 15
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1093
+#EXTINF:-1 tvg-id="1094" tvg-name="Vande Gujarat 16" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vande_Gujarat_16.png" group-title="Gujarati",Vande Gujarat 16
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1094
+#EXTINF:-1 tvg-id="1187" tvg-name="Valam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Valambhakti.png" group-title="Gujarati",Valam TV
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1187
+#EXTINF:-1 tvg-id="1227" tvg-name="Digishala" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Digishala.png" group-title="Gujarati",Digishala
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1227
+#EXTINF:-1 tvg-id="1324" tvg-name="Colors Gujarati Cinema" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Gujarati_Cinema.png" group-title="Gujarati",Colors Gujarati Cinema
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1324
+#EXTINF:-1 tvg-id="1454" tvg-name="Shiksha TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/shikshatvhd.png" group-title="Gujarati",Shiksha TV
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1454
+#EXTINF:-1 tvg-id="1747" tvg-name="India News Gujarat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Gujarat.png" group-title="Gujarati",India News Gujarat
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1747
+#EXTINF:-1 tvg-id="1759" tvg-name="Buletin India" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Buletin_India.png" group-title="Gujarati",Buletin India
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1759
+#EXTINF:-1 tvg-id="1974" tvg-name="Gujarat 1st 24x7" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png" group-title="Gujarati",Gujarat 1st 24x7
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1974
+#EXTINF:-1 tvg-id="2002" tvg-name="Aadinath TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aadinath_TV.png" group-title="Gujarati",Aadinath TV
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2002
+#EXTINF:-1 tvg-id="2007" tvg-name="BS9 News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BS9_News.png" group-title="Gujarati",BS9 News
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2007
+#EXTINF:-1 tvg-id="2028" tvg-name="Sadvidya TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadvidya_TV.png" group-title="Gujarati",Sadvidya TV
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2028
+#EXTINF:-1 tvg-id="2917" tvg-name="Sadhna Gold" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadhna_Gold.png" group-title="Gujarati",Sadhna Gold
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2917
+#EXTINF:-1 tvg-id="3023" tvg-name="Janadesh News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janadesh_News.png" group-title="Gujarati",Janadesh News
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3023
+#EXTINF:-1 tvg-id="3058" tvg-name="News Capital Gujarat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapital_Gujarat.png" group-title="Gujarati",News Capital Gujarat
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3058
+#EXTINF:-1 tvg-id="3314" tvg-name="Gujarat Wild TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_Wild_TV.png" group-title="Gujarati",Gujarat Wild TV
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3314
+#EXTINF:-1 tvg-id="1255" tvg-name="Aastha Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png" group-title="Tamil",Aastha Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1255
+#EXTINF:-1 tvg-id="1508" tvg-name="News18 Gujarati." tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Gujarati_NW18.png" group-title="Unknown",News18 Gujarati.
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1508
+#EXTINF:-1 tvg-id="3108" tvg-name="Garvi Gujarat Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Garvi_Gujarat_Gujarati.png" group-title="Unknown",Garvi Gujarat Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3108
+#EXTINF:-1 tvg-id="3369" tvg-name="TV13 Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV13_Gujarati.png" group-title="Unknown",TV13 Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3369
+#EXTINF:-1 tvg-id="3380" tvg-name="Pradesh24 Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pradesh24_Gujarati.png" group-title="Unknown",Pradesh24 Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3380
+#EXTINF:-1 tvg-id="3405" tvg-name="BHP News Gujarati" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHP_News_Gujarat.png" group-title="Unknown",BHP News Gujarati
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3405

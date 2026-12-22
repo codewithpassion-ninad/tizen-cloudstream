@@ -1,0 +1,83 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/iptv-org/epg/master/epg.xml"
+#EXTINF:-1 tvg-id="fhd-1" tvg-name="Zee Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeMarathiHD.png" group-title="Marathi | Regional & General",Zee Marathi HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
+#EXTINF:-1 tvg-id="fhd-2" tvg-name="Colors Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Colors_Marathi_HD.png" group-title="Marathi | Regional & General",Colors Marathi HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-3" tvg-name="ABP Majha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/ABP_Majha_logo.png/512px-ABP_Majha_logo.png" group-title="Marathi | News",ABP Majha HD
+https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8
+#EXTINF:-1 tvg-id="fhd-4" tvg-name="NDTV Marathi HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/NDTV_Marathi_Logo.png/512px-NDTV_Marathi_Logo.png" group-title="Marathi | News",NDTV Marathi HD
+https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
+#EXTINF:-1 tvg-id="fhd-5" tvg-name="Star Pravah HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Pravah_HD.png" group-title="Marathi | Entertainment",Star Pravah HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 tvg-id="fhd-6" tvg-name="9X Jhakaas HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/9XJhakaas.png" group-title="Marathi | Music",9X Jhakaas HD
+https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-7" tvg-name="Fakt Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Fakt_Marathi.png" group-title="Marathi | Regional & General",Fakt Marathi HD
+https://mumt07.tangotv.in/zHjX9OFlFAKTMARATHI/index.m3u8
+#EXTINF:-1 tvg-id="fhd-8" tvg-name="Sangeet Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sangeet_Marathi.png" group-title="Marathi | Music",Sangeet Marathi HD
+https://mumt07.tangotv.in/zHjX9OFlSANGEETMARATHI/index.m3u8
+#EXTINF:-1 tvg-id="fhd-9" tvg-name="TV9 Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Marathi.png" group-title="Marathi | News",TV9 Marathi HD
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-10" tvg-name="News18 Lokmat HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18_Lokmat.png" group-title="Marathi | News",News18 Lokmat HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="fhd-11" tvg-name="Lokshahi News HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Lokshahi_News.png" group-title="Marathi | News",Lokshahi News HD
+https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
+#EXTINF:-1 tvg-id="fhd-12" tvg-name="Shemaroo Marathi Bana HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Shemaroo_Marathi_Bana.png" group-title="Marathi | Movies",Shemaroo Marathi Bana HD
+https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-13" tvg-name="Pudhari News HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pudhari_News.png" group-title="Marathi | News",Pudhari News HD
+https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="fhd-14" tvg-name="Top News Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Top_News_Marathi.png" group-title="Marathi | News",Top News Marathi HD
+https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
+#EXTINF:-1 tvg-id="fhd-15" tvg-name="B4U Kadak HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UKadak.png" group-title="Hindi | Movies",B4U Kadak HD
+https://cdn.pishow.tv/ott/live/227/master.m3u8
+#EXTINF:-1 tvg-id="fhd-16" tvg-name="Manoranjan Prime HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/ManoranjanPrime.png" group-title="Hindi | Entertainment",Manoranjan Prime HD
+https://cdn.pishow.tv/ott/live/1474/master.m3u8
+#EXTINF:-1 tvg-id="fhd-17" tvg-name="CNBC TV18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png" group-title="Hindi | News",CNBC TV18
+https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="fhd-18" tvg-name="CNBC Awaaz HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png" group-title="Hindi | News",CNBC Awaaz HD
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="fhd-19" tvg-name="Kadak HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png" group-title="Hindi | News",Kadak HD
+https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="fhd-20" tvg-name="CNBC Bajar HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png" group-title="Hindi | News",CNBC Bajar HD
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="fhd-21" tvg-name="CNN News 18 HD" tvg-logo="https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540" group-title="Hindi | News",CNN News 18 HD
+https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="fhd-22" tvg-name="CNBC TV18 Prime HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime.png" group-title="Hindi | News",CNBC TV18 Prime HD
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="fhd-23" tvg-name="ABP News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ABP_News_logo.png/512px-ABP_News_logo.png" group-title="Hindi | News",ABP News HD
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
+#EXTINF:-1 tvg-id="fhd-24" tvg-name="DD India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/DD_India_logo.png/512px-DD_India_logo.png" group-title="Hindi | Entertainment",DD India HD
+https://d2gvyg6lvauoko.cloudfront.net/230226/ddindia/chunks.m3u8
+#EXTINF:-1 tvg-id="fhd-25" tvg-name="ABP Asmita HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ABP_Asmita_logo.svg/500px-ABP_Asmita_logo.svg.png" group-title="Hindi | News",ABP Asmita HD
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
+#EXTINF:-1 tvg-id="fhd-26" tvg-name="DD Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/DD_Sports_Logo.png/512px-DD_Sports_Logo.png" group-title="Hindi | Sports",DD Sports HD
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-1 tvg-id="fhd-27" tvg-name="News18 India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/News18_India_Logo.png/512px-News18_India_Logo.png" group-title="Hindi | News",News18 India HD
+https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="fhd-28" tvg-name="Dangal TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dangal_TV_Logo.png/512px-Dangal_TV_Logo.png" group-title="Hindi | Entertainment",Dangal TV HD
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-29" tvg-name="TV9 Bharatvarsh HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/TV9_Bharatvarsh_logo.png/512px-TV9_Bharatvarsh_logo.png" group-title="Hindi | News",TV9 Bharatvarsh HD
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-30" tvg-name="DD News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/DD_News_logo.png/512px-DD_News_logo.png" group-title="Hindi | News",DD News HD
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
+#EXTINF:-1 tvg-id="fhd-31" tvg-name="Dangal 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Dangal2.png/512px-Dangal2.png" group-title="Hindi | Entertainment",Dangal 2 HD
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-32" tvg-name="NDTV India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/NDTV_India_logo.png/512px-NDTV_India_logo.png" group-title="Hindi | News",NDTV India HD
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+#EXTINF:-1 tvg-id="fhd-33" tvg-name="ABP Ganga HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/ABP_Ganga.svg/500px-ABP_Ganga.svg.png" group-title="Hindi | News",ABP Ganga HD
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
+#EXTINF:-1 tvg-id="fhd-34" tvg-name="Bhojpuri Cinema HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/BhojpuriCinema.png" group-title="Hindi | Movies",Bhojpuri Cinema HD
+https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="fhd-35" tvg-name="Aaj Tak HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Aaj_tak_logo.png/512px-Aaj_tak_logo.png" group-title="Hindi | News",Aaj Tak HD
+https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+#EXTINF:-1 tvg-id="fhd-36" tvg-name="NDTV Profit" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/NDTV_Profit_logo.png/512px-NDTV_Profit_logo.png" group-title="Hindi | News",NDTV Profit
+https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1 tvg-id="fhd-37" tvg-name="India TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/India_TV_logo.png/512px-India_TV_logo.png" group-title="Hindi | News",India TV HD
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:-1 tvg-id="fhd-38" tvg-name="9X Jalwa HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/9XJalwa.png" group-title="Hindi | Music",9X Jalwa HD
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+#EXTINF:-1 tvg-id="fhd-39" tvg-name="Sony Max HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="Hindi | Movies",Sony Max HD
+https://sliv.tgaadi.workers.dev/sonymaxhd.m3u8
+#EXTINF:-1 tvg-id="fhd-40" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="Hindi | Sports",Sony Sports Ten 2 HD
+https://sliv.tgaadi.workers.dev/ten2hd.m3u8
+#EXTINF:-1 tvg-id="fhd-41" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="Hindi | Sports",Sony Sports Ten 1 HD
+https://sliv.tgaadi.workers.dev/ten1hd.m3u8

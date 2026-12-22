@@ -1,0 +1,201 @@
+Dangal TV HD [1080p FHD (50/60fps)],https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+Dangal 2 HD [1080p FHD (50/60fps)],https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+Manoranjan Prime [1080p FHD (50/60fps)],https://cdn.pishow.tv/ott/live/1474/master.m3u8
+B4U Bhojpuri [1080p FHD (50/60fps)],https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+Bhojpuri Cinema [1080p FHD (50/60fps)],https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+DD India HD [1080p FHD (50/60fps)],https://d2gvyg6lvauoko.cloudfront.net/230226/ddindia/chunks.m3u8
+NDTV Good Times [1080p FHD (50/60fps)],https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
+B4U Movies [1080p FHD (50/60fps)],https://cdn.pishow.tv/ott/live/419/master.m3u8
+B4U Kadak [1080p FHD (50/60fps)],https://cdn.pishow.tv/ott/live/227/master.m3u8
+9X Jhakaas HD [1080p FHD (50/60fps)],https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+9X Jalwa HD [1080p FHD (50/60fps)],https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+9X Tashan HD [1080p FHD (50/60fps)],https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
+B4U Music HD [1080p FHD (50/60fps)],https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+ETV Music HD [1080p FHD (50/60fps)],https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
+Aaj Tak HD [1080p FHD (50/60fps)],https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+India TV HD [1080p FHD (50/60fps)],https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+ABP News HD [1080p FHD (50/60fps)],https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
+Zee News HD [1080p FHD (50/60fps)],https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
+News18 India HD [1080p FHD (50/60fps)],https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+TV9 Bharatvarsh HD [1080p FHD (50/60fps)],https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/playlist.m3u8
+DD News HD [1080p FHD (50/60fps)],https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
+NDTV India [1080p FHD (50/60fps)],https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+NDTV 24x7 [1080p FHD (50/60fps)],https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
+NDTV Profit [1080p FHD (50/60fps)],https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+DW English HD [1080p FHD (50/60fps)],https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+DD Sports HD [1080p FHD (50/60fps)],https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+Eurosport HD [1080p FHD (50/60fps)],https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8
+Red Bull TV HD [1080p FHD (50/60fps)],https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+Cartoon Network HD [1080p FHD (50/60fps)],https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8
+Discovery Kids HD [1080p FHD (50/60fps)],https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8
+The Jungle Book 24x7 [1080p FHD (50/60fps)],https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+NASA TV Live 4K/FHD [4K UHD (2160p)],https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+MY: ASIANET (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98891.m3u8
+MY: ZEE KERALAM (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98895.m3u8
+Tamil: VIJAY TV (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98898.m3u8
+Tamil: Zee Tamil (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98897.m3u8
+Tamil: Colors Tamil (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98911.m3u8
+Tamil: SUNTV (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98899.m3u8
+Tamil: SUN-MUSIC (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98900.m3u8
+TM: JAYA TV (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/188.m3u8
+IN: STAR GOLD 2 (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/157081.m3u8
+IN: &XPLOR (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/4082.m3u8
+IN: TRAVEL XP (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/1623.m3u8
+BD : SUN Bangla (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/3753.m3u8
+IN:  DD News (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/4043.m3u8
+IN:  DD Sports (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/4044.m3u8
+Telugu: ETV Cinema (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/9045.m3u8
+IN: Sony Ten 2 (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/9403.m3u8
+Kand: ZEE Picchar (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/9452.m3u8
+IN: MNX (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/23428.m3u8
+IN: AAJTAK (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/23795.m3u8
+Telugu: GEMINI MOVIE (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/23797.m3u8
+Telugu: GEMINI MUSIC (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/23796.m3u8
+IN: INVESTIGATION DISCOVERY (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/23790.m3u8
+IN: MTV Plus (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/94499.m3u8
+IN: STAR MOVIE (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98842.m3u8
+IN: STAR MOVIE SELECT (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98843.m3u8
+IN: SONY PIX (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98846.m3u8
+IN: MN+ (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98847.m3u8
+IN: STAR PLUS (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98849.m3u8
+IN: ZEETV (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98850.m3u8
+IN: COLORS (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98851.m3u8
+IN: &TV (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98852.m3u8
+IN: SONY SAB (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98853.m3u8
+IN: SONY (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98854.m3u8
+IN: STAR BHARAT (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98855.m3u8
+IN: &PICTURE (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98856.m3u8
+IN: SONY MAX (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98857.m3u8
+IN: STAR GOLD (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98858.m3u8
+IN: STAR GOLD SELECT (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98859.m3u8
+IN: ZEE CINEMA (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98860.m3u8
+IN: TEN 1 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98861.m3u8
+IN: Sony BBC EARTH (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98871.m3u8
+IN: DISCOVERY (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98872.m3u8
+IN: ANIMAL PLANET (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98873.m3u8
+IN: National GEO (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98874.m3u8
+IN: NAT Geo Wild (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98875.m3u8
+IN: HISTORY TV (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98877.m3u8
+IN: TLC (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98878.m3u8
+IN: Colors INFINITY (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98879.m3u8
+BD: ZEE BANGLA (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98881.m3u8
+BD: COLORS BANGLA (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98882.m3u8
+BD: STAR JALSHA (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98883.m3u8
+IN: EUROSPORTS (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/23308.m3u8
+Telugu: ETV (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98885.m3u8
+Telugu: STAR-MAA (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98886.m3u8
+Telugu: STAR-MAA-MOVIE (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98887.m3u8
+Kannada: ZEE-KANNADA (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98890.m3u8
+Telugu: GEMINI (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98892.m3u8
+Telugu: ZEE-TELUGU (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98894.m3u8
+Telugu: ZEE-CINEMALU (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98896.m3u8
+Kannada: STAR-SUVARNA (4k). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98901.m3u8
+Marathi: STAR-PRAVAH (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98902.m3u8
+Marathi: ZEE Marathi (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98903.m3u8
+Marathi: ZEE TALKIES (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98904.m3u8
+MARATHI: COLORS MARATHI (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98905.m3u8
+Kannada: COLORS_KANNADA (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98907.m3u8
+IN: Colors Cineplex (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98908.m3u8
+IN: TEN 2 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98862.m3u8
+IN: TEN 3 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98863.m3u8
+IN: STAR SPORTS 1 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98864.m3u8
+IN: STAR SPORTS 2 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98865.m3u8
+IN: STAR SPORTS 1 HINDI (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98866.m3u8
+IN: STAR SPORTS SELECT 1 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98867.m3u8
+IN: START SPORTS SELECT 2 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98868.m3u8
+IN: SONY TEN 5 (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98870.m3u8
+UK: Sky Sports F1 (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122181.m3u8
+UK || SKY SPORTS NEWS [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122408.m3u8
+UK || SKY SPORTS MAIN EVENT [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122409.m3u8
+UK || SKY SPORTS PREMIER LEAGUE [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122410.m3u8
+UK || SKY SPORTS FOOTBALL [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122411.m3u8
+UK || SKY SPORTS CRICKET [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122412.m3u8
+UK || SKY SPORTS ACTION [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122413.m3u8
+UK || SKY SPORTS PLUS [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122414.m3u8
+UK || SKY SPORTS RACING [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122415.m3u8
+UK || SKY SPORTS MIX [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122416.m3u8
+UK || SKY SPORTS GOLF [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/122417.m3u8
+BEIN SPORTS English 1 (4k) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/138713.m3u8
+UK | LA LIGA TV (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/148270.m3u8
+IN: Movies Now (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/152387.m3u8
+IN: TimesNow NavaBharat (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/155585.m3u8
+beIN Sport English 1 4k [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/274141.m3u8
+MBC Wanasah 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/308947.m3u8
+MARATHI: SUN MARATHI (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/310644.m3u8
+News | Ar: Al Jazeera 4K ✦ [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/319261.m3u8
+CRI: Star 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/333368.m3u8
+IN: CNBC TV18 Prime (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/371444.m3u8
+IN: Zee Zest (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/380446.m3u8
+UK: SKY SORTS F1 (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/384213.m3u8
+UK : SKY SPORTS MAIN EVENTS (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/384215.m3u8
+UK: SKY SPORTS 2 (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/384216.m3u8
+UK: SKY SPORTS 1 (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/384222.m3u8
+UHD ▎SKY SPORTS MAIN EVENT [UK] [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/581305.m3u8
+UHD ▎SKY SPORTS F1 [UK] [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/581306.m3u8
+UHD ▎SKY SPORTS 1 [UK] [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/581307.m3u8
+Qa| Al Jazeera 4K ✦ [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/319638.m3u8
+Thamanya 1 Sport 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605097.m3u8
+Thamanya 2 Sport 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605098.m3u8
+Thamanya 3 Sport 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605099.m3u8
+Shasha TV 4k [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605106.m3u8
+Shasha TV 2 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605107.m3u8
+Shahid Sport 1 4k [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605112.m3u8
+Shahid Sport 2 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605115.m3u8
+AD Sport Asia 1 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605126.m3u8
+AD Sport Asia 2 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/605127.m3u8
+NEPAL:  Zee Nepal 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/638009.m3u8
+beIN SPORTS 4K 1 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652310.m3u8
+beIN SPORTS  4K 2 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652311.m3u8
+beIN SPORTS  4K 3 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652312.m3u8
+beIN SPORTS 4K 4 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652313.m3u8
+beIN SPORTS 4K 5 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652314.m3u8
+beIN SPORTS 4K 6 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652315.m3u8
+beIN SPORTS 4K 7 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652316.m3u8
+beIN SPORTS 4K 8 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652317.m3u8
+beIN SPORTS 4K 9 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652318.m3u8
+beIN Sport English 2 4k [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652319.m3u8
+beIN Sport French 4k 1 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652320.m3u8
+beIN Sport French 4k 2 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652321.m3u8
+Bein Sports Global 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652322.m3u8
+Bein Xtra 4K 1 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652323.m3u8
+Bein Xtra 4K 2 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652324.m3u8
+beIN Xtra 4K  3 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652325.m3u8
+Bein Xtra 4K 5 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652326.m3u8
+Bein Xtra 4K 6 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652327.m3u8
+Bein Xtra 4K 4 [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652328.m3u8
+Bein Sport AFC 3 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652329.m3u8
+Bein Sport AFC 4 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652330.m3u8
+Bein Sport AFC 5 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652331.m3u8
+Bein Sport NBA 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652332.m3u8
+BeIN Alkass 1 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652411.m3u8
+BeIN Alkass 2 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652412.m3u8
+BeIN Alkass 3 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652413.m3u8
+BeIN Alkass 4 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652414.m3u8
+BeIN Alkass 5 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652415.m3u8
+BeIN Alkass 6 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652416.m3u8
+BeIN Alkass 7 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652417.m3u8
+BeIN Alkass 8 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652418.m3u8
+BeIN Alkass 9 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652419.m3u8
+BeIN Alkass 10 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/652420.m3u8
+beIN Sport English 1 4k. [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/676385.m3u8
+UHD ▎SKY SPORT BUNDESLIGA [DE] [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/688284.m3u8
+UHD ▎ELEVEN SPORTS 1 [PT] [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/688309.m3u8
+MAL | ASIANET MOVIES 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/177842.m3u8
+TAMIL: ZEE THIRAI (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/181966.m3u8
+TM: VIJAY SUPER (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/1614.m3u8
+Tamil: KTV (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98893.m3u8
+IN: Disney Channel (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/19741.m3u8
+IN: DISNEY INTERNATIONAL (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/20925.m3u8
+IN: NICK (4K). [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/98880.m3u8
+IN: CN HD + (4K) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/117177.m3u8
+US (MAX 045) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 09:00:00) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/814463.m3u8
+US (MAX 069) | Men | Chongzuo – Chongzuo (149.4km): Tour of Guangxi | Stage 1  (2026-10-13 04:00:00) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/814487.m3u8
+UK (MAX 029) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 13:00:00) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/816014.m3u8
+UK (MAX 030) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 13:00:05) [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/816015.m3u8
+NZ| SKY SPORTS 1 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/817827.m3u8
+MY| Love Nature 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/817828.m3u8
+PL-M| Eleven Sports 1 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/817835.m3u8
+PL-M| Travel XP 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/817838.m3u8
+CA| SPORTSNET 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/817845.m3u8
+CA| SPORTSNET ONE 4K [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/817846.m3u8
+CA| Stingray Naturescape 4k [4K UHD (2160p)],http://livebox.pro/live/civic2/civic2/817847.m3u8

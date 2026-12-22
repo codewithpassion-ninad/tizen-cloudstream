@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: astratv-backend
+    env: node
+    plan: free
+    buildCommand: npm install && npm run verify:fhd
+    startCommand: node server.js
+    healthCheckPath: /api/xtream/status
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AUTO_VERIFY
+        value: "true"
+      - key: FHD_VERIFY_INTERVAL_HOURS
+        value: "6"
+      - key: AUTO_VERIFY_ON_BOOT
+        value: "false"

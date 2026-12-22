@@ -1,0 +1,14 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
+# PLAYLIST: INDIA SPORTS (VERIFIED) (100% VERIFIED WORKING)
+#EXTINF:-1 tvg-id="sports-sony-ten-3-hindi-hd" tvg-name="Sony Sports Ten 3 HD (Hindi)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="SPORTS | HINDI",Sony Sports Ten 3 HD (Hindi) [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/ten3hd.m3u8
+#EXTINF:-1 tvg-id="sports-star-sports-1-hindi-hd" tvg-name="Star Sports 1 Hindi HD" tvg-logo="https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg" group-title="SPORTS | HINDI",Star Sports 1 Hindi HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1108
+#EXTINF:-1 tvg-id="sports-sony-ten-1-hd" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="SPORTS | NATIONAL",Sony Sports Ten 1 HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/ten1hd.m3u8
+#EXTINF:-1 tvg-id="sports-sony-ten-2-hd" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="SPORTS | NATIONAL",Sony Sports Ten 2 HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/ten2hd.m3u8
+#EXTINF:-1 tvg-id="sports-sony-ten-5-hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png" group-title="SPORTS | NATIONAL",Sony Sports Ten 5 HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/sonysixhd.m3u8
+#EXTINF:-1 tvg-id="sports-dd-sports-hd" tvg-name="DD Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/DD_Sports_Logo.png/512px-DD_Sports_Logo.png" group-title="SPORTS | HINDI",DD Sports HD [1080p Full HD]
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8

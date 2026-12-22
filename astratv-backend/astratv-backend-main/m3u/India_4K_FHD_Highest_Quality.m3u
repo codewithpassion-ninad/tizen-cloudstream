@@ -1,0 +1,84 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
+# PLAYLIST: HINDI & MARATHI FULL HD (100% VERIFIED WORKING)
+#EXTINF:-1 tvg-id="marathi-star-pravah-hd" tvg-name="Star Pravah HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Pravah_HD.png" group-title="MARATHI | ENTERTAINMENT",Star Pravah HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=336
+#EXTINF:-1 tvg-id="marathi-star-pravah-picture-hd" tvg-name="Star Pravah Picture HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Pravah_Picture_HD.png" group-title="MARATHI | MOVIES",Star Pravah Picture HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3100
+#EXTINF:-1 tvg-id="marathi-zee-marathi-hd" tvg-name="Zee Marathi HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeMarathiHD.png" group-title="MARATHI | ENTERTAINMENT",Zee Marathi HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1360
+#EXTINF:-1 tvg-id="marathi-sony-marathi" tvg-name="Sony Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyMarathi.png" group-title="MARATHI | ENTERTAINMENT",Sony Marathi [720p HD (Sony LIV)]
+https://sliv.tgaadi.workers.dev/sonymarathi.m3u8
+#EXTINF:-1 tvg-id="marathi-9x-jhakaas-hd" tvg-name="9X Jhakaas HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/9XJhakaas.png" group-title="MARATHI | MUSIC",9X Jhakaas HD [1080p Full HD (50fps)]
+https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="marathi-abp-majha" tvg-name="ABP Majha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/ABP_Majha_logo.png/512px-ABP_Majha_logo.png" group-title="MARATHI | NEWS",ABP Majha HD [1080p Full HD]
+https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8
+#EXTINF:-1 tvg-id="marathi-zee-24-taas" tvg-name="Zee 24 Taas" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_24_Taas.png" group-title="MARATHI | NEWS",Zee 24 Taas [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=442
+#EXTINF:-1 tvg-id="marathi-news18-lokmat" tvg-name="News18 Lokmat HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/News18_Lokmat_logo.png/512px-News18_Lokmat_logo.png" group-title="MARATHI | NEWS",News18 Lokmat HD [1080p Full HD]
+https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="marathi-ndtv-marathi" tvg-name="NDTV Marathi HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/NDTV_Marathi_Logo.png/512px-NDTV_Marathi_Logo.png" group-title="MARATHI | NEWS",NDTV Marathi HD [1080p Full HD]
+https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
+#EXTINF:-1 tvg-id="hindi-star-gold-hd" tvg-name="Star Gold HD" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="HINDI | MOVIES",Star Gold HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=156
+#EXTINF:-1 tvg-id="hindi-star-gold-2-hd" tvg-name="Star Gold 2 HD" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="HINDI | MOVIES",Star Gold 2 HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1113
+#EXTINF:-1 tvg-id="hindi-sony-max-hd" tvg-name="Sony Max HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="HINDI | MOVIES",Sony Max HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/sonymaxhd.m3u8
+#EXTINF:-1 tvg-id="hindi-b4u-movies" tvg-name="B4U Movies HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UMovies.png" group-title="HINDI | MOVIES",B4U Movies HD [1080p Full HD]
+https://cdn.pishow.tv/ott/live/419/master.m3u8
+#EXTINF:-1 tvg-id="hindi-b4u-kadak" tvg-name="B4U Kadak HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UKadak.png" group-title="HINDI | MOVIES",B4U Kadak HD [1080p Full HD]
+https://cdn.pishow.tv/ott/live/227/master.m3u8
+#EXTINF:-1 tvg-id="hindi-set-hd" tvg-name="SET HD (Sony Entertainment)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="HINDI | ENTERTAINMENT",SET HD (Sony Entertainment) [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/sethd.m3u8
+#EXTINF:-1 tvg-id="hindi-sony-sab-hd" tvg-name="Sony SAB HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="HINDI | ENTERTAINMENT",Sony SAB HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/sabhd.m3u8
+#EXTINF:-1 tvg-id="hindi-star-plus-hd" tvg-name="Star Plus HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Plus_HD.png" group-title="HINDI | ENTERTAINMENT",Star Plus HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=143
+#EXTINF:-1 tvg-id="hindi-and-tv-hd" tvg-name="&TV HD" tvg-logo="https://i.ibb.co/0Vv455V/images-12.png" group-title="HINDI | ENTERTAINMENT",&TV HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=504
+#EXTINF:-1 tvg-id="hindi-dangal-tv-hd" tvg-name="Dangal TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dangal_TV_Logo.png/512px-Dangal_TV_Logo.png" group-title="HINDI | ENTERTAINMENT",Dangal TV HD [1080p Full HD]
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="hindi-dangal-2-hd" tvg-name="Dangal 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Dangal2.png/512px-Dangal2.png" group-title="HINDI | ENTERTAINMENT",Dangal 2 HD [1080p Full HD]
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="hindi-manoranjan-prime" tvg-name="Manoranjan Prime HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/ManoranjanPrime.png" group-title="HINDI | ENTERTAINMENT",Manoranjan Prime HD [1080p Full HD]
+https://cdn.pishow.tv/ott/live/1474/master.m3u8
+#EXTINF:-1 tvg-id="hindi-dd-india-hd" tvg-name="DD India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/DD_India_logo.png/512px-DD_India_logo.png" group-title="HINDI | ENTERTAINMENT",DD India HD [1080p Full HD]
+https://d2gvyg6lvauoko.cloudfront.net/230226/ddindia/chunks.m3u8
+#EXTINF:-1 tvg-id="sports-sony-ten-3-hindi-hd" tvg-name="Sony Sports Ten 3 HD (Hindi)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten3_HD.png" group-title="SPORTS | HINDI",Sony Sports Ten 3 HD (Hindi) [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/ten3hd.m3u8
+#EXTINF:-1 tvg-id="sports-star-sports-1-hindi-hd" tvg-name="Star Sports 1 Hindi HD" tvg-logo="https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg" group-title="SPORTS | HINDI",Star Sports 1 Hindi HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1108
+#EXTINF:-1 tvg-id="sports-sony-ten-1-hd" tvg-name="Sony Sports Ten 1 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten_HD.png" group-title="SPORTS | NATIONAL",Sony Sports Ten 1 HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/ten1hd.m3u8
+#EXTINF:-1 tvg-id="sports-sony-ten-2-hd" tvg-name="Sony Sports Ten 2 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ten2_HD.png" group-title="SPORTS | NATIONAL",Sony Sports Ten 2 HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/ten2hd.m3u8
+#EXTINF:-1 tvg-id="sports-sony-ten-5-hd" tvg-name="Sony Sports Ten 5 HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png" group-title="SPORTS | NATIONAL",Sony Sports Ten 5 HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/sonysixhd.m3u8
+#EXTINF:-1 tvg-id="sports-dd-sports-hd" tvg-name="DD Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/DD_Sports_Logo.png/512px-DD_Sports_Logo.png" group-title="SPORTS | HINDI",DD Sports HD [1080p Full HD]
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-1 tvg-id="hindi-aaj-tak-hd" tvg-name="Aaj Tak HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Aaj_tak_logo.png/512px-Aaj_tak_logo.png" group-title="HINDI | NEWS",Aaj Tak HD [1080p Full HD]
+https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+#EXTINF:-1 tvg-id="hindi-india-tv-hd" tvg-name="India TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/India_TV_logo.png/512px-India_TV_logo.png" group-title="HINDI | NEWS",India TV HD [1080p Full HD]
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:-1 tvg-id="hindi-abp-news-hd" tvg-name="ABP News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ABP_News_logo.png/512px-ABP_News_logo.png" group-title="HINDI | NEWS",ABP News HD [1080p Full HD]
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
+#EXTINF:-1 tvg-id="hindi-zee-news-hd" tvg-name="Zee News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Zee_News_logo.png/512px-Zee_News_logo.png" group-title="HINDI | NEWS",Zee News HD [1080p Full HD]
+https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
+#EXTINF:-1 tvg-id="hindi-news18-india-hd" tvg-name="News18 India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/News18_India_Logo.png/512px-News18_India_Logo.png" group-title="HINDI | NEWS",News18 India HD [1080p Full HD]
+https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="hindi-tv9-bharatvarsh-hd" tvg-name="TV9 Bharatvarsh HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/TV9_Bharatvarsh_logo.png/512px-TV9_Bharatvarsh_logo.png" group-title="HINDI | NEWS",TV9 Bharatvarsh HD [1080p Full HD]
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="hindi-dd-news-hd" tvg-name="DD News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/DD_News_logo.png/512px-DD_News_logo.png" group-title="HINDI | NEWS",DD News HD [1080p Full HD]
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
+#EXTINF:-1 tvg-id="hindi-ndtv-india" tvg-name="NDTV India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/NDTV_India_logo.png/512px-NDTV_India_logo.png" group-title="HINDI | NEWS",NDTV India HD [1080p Full HD]
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+#EXTINF:-1 tvg-id="hindi-9x-jalwa-hd" tvg-name="9X Jalwa HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/9XJalwa.png" group-title="HINDI | MUSIC",9X Jalwa HD [1080p Full HD]
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+#EXTINF:-1 tvg-id="hindi-b4u-music-hd" tvg-name="B4U Music HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UMusic.png" group-title="HINDI | MUSIC",B4U Music HD [1080p Full HD]
+https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+#EXTINF:-1 tvg-id="hindi-sony-bbc-earth-hd" tvg-name="Sony BBC Earth HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png" group-title="HINDI | INFOTAINMENT",Sony BBC Earth HD [1080p Full HD (1920x1080)]
+https://sliv.tgaadi.workers.dev/sonybbcearthhd.m3u8
+#EXTINF:-1 tvg-id="hindi-discovery-hd" tvg-name="Discovery Channel HD" tvg-logo="https://i.ibb.co/3WkL4bM/images-14.png" group-title="HINDI | INFOTAINMENT",Discovery Channel HD [1080p Full HD]
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=154
+#EXTINF:-1 tvg-id="hindi-cartoon-network-hd" tvg-name="Cartoon Network HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/512px-Cartoon_Network_2010_logo.svg.png" group-title="HINDI | KIDS",Cartoon Network HD [1080p Full HD]
+https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8

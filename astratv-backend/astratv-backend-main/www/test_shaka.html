@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shaka Test</title>
+    <script src="js/shaka-player.compiled.js"></script>
+</head>
+<body style="background:#000;color:#fff;">
+    <h1>Testing Shaka Playback</h1>
+    <video id="video" width="640" height="360" autoplay muted playsinline controls></video>
+    <div id="logs" style="font-family:monospace;white-space:pre;"></div>
+
+    <script>
+        const log = (msg) => {
+            console.log(msg);
+            document.getElementById('logs').textContent += msg + '\n';
+            try {
+                fetch('/test_log_receiver', { method: 'POST', body: msg }).catch(() => {});
+            } catch(e) {}
+        };
+
+        window.onerror = function(msg, url, line) {
+            log('GLOBAL ERROR: ' + msg + ' at ' + url + ':' + line);
+        };
+
+        async function init() {
+            log('Starting Shaka test...');
+            if (typeof shaka === 'undefined') {
+                log('CRITICAL: window.shaka is UNDEFINED!');
+                return;
+            }
+
+            shaka.polyfill.installAll();
+
+            if (!shaka.Player.isBrowserSupported()) {
+                log('ERROR: Shaka is NOT supported in this browser!');
+                return;
+            }
+
+            const video = document.getElementById('video');
+            const player = new shaka.Player(video);
+            window.player = player;
+
+            player.addEventListener('error', (e) => {
+                log('SHAKA ERROR: ' + JSON.stringify(e.detail));
+            });
+
+            // 1. Fetch key from local proxy
+            try {
+                const keyResp = await fetch('/api/jioplus/key/162');
+                log('Key fetch HTTP status: ' + keyResp.status);
+                const keyJson = await keyResp.json();
+                log('Key JSON: ' + JSON.stringify(keyJson));
+
+                if (keyJson.keys && keyJson.keys.length > 0) {
+                    const clearKeys = {};
+                    keyJson.keys.forEach(k => {
+                        const raw = atob(k.k.replace(/-/g, '+').replace(/_/g, '/'));
+                        let kHex = '';
+                        for (let i = 0; i < raw.length; i++) {
+                            const c = raw.charCodeAt(i).toString(16);
+                            kHex += (c.length === 1 ? '0' : '') + c;
+                        }
+
+                        const rawKid = atob(k.kid.replace(/-/g, '+').replace(/_/g, '/'));
+                        let kidHex = '';
+                        for (let i = 0; i < rawKid.length; i++) {
+                            const c = rawKid.charCodeAt(i).toString(16);
+                            kidHex += (c.length === 1 ? '0' : '') + c;
+                        }
+
+                        clearKeys[kidHex] = kHex;
+                    });
+
+                    log('Configured clearKeys: ' + JSON.stringify(clearKeys));
+                    player.configure({
+                        drm: {
+                            clearKeys: clearKeys
+                        }
+                    });
+                }
+            } catch (err) {
+                log('Key configuration error: ' + err.message);
+            }
+
+            // 2. Load MPD
+            try {
+                log('Loading MPD from /api/jioplus/live/162.mpd...');
+                await player.load('/api/jioplus/live/162.mpd');
+                log('MPD LOADED SUCCESSFULLY!');
+                await video.play();
+                log('VIDEO PLAYING! Current time: ' + video.currentTime);
+            } catch (err) {
+                log('LOAD ERROR: ' + err.message + ' (code: ' + (err.code || 'none') + ')');
+            }
+        }
+
+        init();
+    </script>
+</body>
+</html>

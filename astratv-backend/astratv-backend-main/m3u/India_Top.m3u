@@ -1,0 +1,201 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://raw.githubusercontent.com/iptv-org/epg/master/sites/tvguide.com.epg.xml"
+#EXTINF:-1 tvg-id="livebox-9366" tvg-name="Dangal TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dangal_TV_Logo.png/512px-Dangal_TV_Logo.png" group-title="Entertainment",Dangal TV HD
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-9365" tvg-name="Dangal 2 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Dangal2.png/512px-Dangal2.png" group-title="Entertainment",Dangal 2 HD
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-1474" tvg-name="Manoranjan Prime" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/ManoranjanPrime.png" group-title="Entertainment",Manoranjan Prime
+https://cdn.pishow.tv/ott/live/1474/master.m3u8
+#EXTINF:-1 tvg-id="livebox-9367" tvg-name="B4U Bhojpuri" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UBhojpuri.png" group-title="Entertainment",B4U Bhojpuri
+https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+#EXTINF:-1 tvg-id="livebox-1033" tvg-name="Bhojpuri Cinema" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/BhojpuriCinema.png" group-title="Entertainment",Bhojpuri Cinema
+https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-16" tvg-name="DD India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/DD_India_logo.png/512px-DD_India_logo.png" group-title="Entertainment",DD India HD
+https://d2gvyg6lvauoko.cloudfront.net/230226/ddindia/chunks.m3u8
+#EXTINF:-1 tvg-id="livebox-1448" tvg-name="NDTV Good Times" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/NDTVGoodTimes.png" group-title="Entertainment",NDTV Good Times
+https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-419" tvg-name="B4U Movies" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UMovies.png" group-title="Hindi Movies",B4U Movies
+https://cdn.pishow.tv/ott/live/419/master.m3u8
+#EXTINF:-1 tvg-id="livebox-227" tvg-name="B4U Kadak" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UKadak.png" group-title="Hindi Movies",B4U Kadak
+https://cdn.pishow.tv/ott/live/227/master.m3u8
+#EXTINF:-1 tvg-id="livebox-9370" tvg-name="9X Jhakaas HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/9XJhakaas.png" group-title="Music",9X Jhakaas HD
+https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-23791" tvg-name="9X Jalwa HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/9XJalwa.png" group-title="Music",9X Jalwa HD
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+#EXTINF:-1 tvg-id="livebox-1613" tvg-name="9X Tashan HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/9XTashan.png" group-title="Music",9X Tashan HD
+https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-415" tvg-name="B4U Music HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/B4UMusic.png" group-title="Music",B4U Music HD
+https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-1080" tvg-name="ETV Music HD" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/ETVMusic.png" group-title="Music",ETV Music HD
+https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-576" tvg-name="Epic Music" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/EpicTV.png" group-title="Music",Epic Music
+https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
+#EXTINF:-1 tvg-id="livebox-23795" tvg-name="Aaj Tak HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Aaj_tak_logo.png/512px-Aaj_tak_logo.png" group-title="News",Aaj Tak HD
+https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
+#EXTINF:-1 tvg-id="livebox-7432" tvg-name="India TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/India_TV_logo.png/512px-India_TV_logo.png" group-title="News",India TV HD
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:-1 tvg-id="livebox-7430" tvg-name="ABP News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ABP_News_logo.png/512px-ABP_News_logo.png" group-title="News",ABP News HD
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
+#EXTINF:-1 tvg-id="livebox-7259" tvg-name="Zee News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Zee_News_logo.png/512px-Zee_News_logo.png" group-title="News",Zee News HD
+https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
+#EXTINF:-1 tvg-id="livebox-1801" tvg-name="News18 India HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/News18_India_Logo.png/512px-News18_India_Logo.png" group-title="News",News18 India HD
+https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="livebox-909" tvg-name="TV9 Bharatvarsh HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/TV9_Bharatvarsh_logo.png/512px-TV9_Bharatvarsh_logo.png" group-title="News",TV9 Bharatvarsh HD
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtpe/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="livebox-811" tvg-name="DD News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/DD_News_logo.png/512px-DD_News_logo.png" group-title="News",DD News HD
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0811cd8c37ca4c409d5385a6cd2fa18b/index.m3u8
+#EXTINF:-1 tvg-id="livebox-2102" tvg-name="NDTV India" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/NDTV_India_logo.png/512px-NDTV_India_logo.png" group-title="News",NDTV India
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+#EXTINF:-1 tvg-id="livebox-247" tvg-name="NDTV 24x7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/NDTV_24x7_logo.png/512px-NDTV_24x7_logo.png" group-title="News",NDTV 24x7
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
+#EXTINF:-1 tvg-id="livebox-2107" tvg-name="NDTV Profit" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/NDTV_Profit_logo.png/512px-NDTV_Profit_logo.png" group-title="News",NDTV Profit
+https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
+#EXTINF:-1 tvg-id="livebox-2015" tvg-name="DW English HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_logo.svg/512px-Deutsche_Welle_logo.svg.png" group-title="News",DW English HD
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="livebox-213049" tvg-name="DD Sports HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/DD_Sports_Logo.png/512px-DD_Sports_Logo.png" group-title="India",DD Sports HD
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-1 tvg-id="livebox-124287" tvg-name="Eurosport HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Eurosport_logo.svg/512px-Eurosport_logo.svg.png" group-title="Cricket",Eurosport HD
+https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8
+#EXTINF:-1 tvg-id="livebox-590964" tvg-name="Red Bull TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Red_Bull_TV_logo.svg/512px-Red_Bull_TV_logo.svg.png" group-title="India",Red Bull TV HD
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="livebox-7438" tvg-name="Cartoon Network HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/512px-Cartoon_Network_2010_logo.svg.png" group-title="Kids",Cartoon Network HD
+https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8
+#EXTINF:-1 tvg-id="livebox-6800" tvg-name="Discovery Kids HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_logo_2016.svg/512px-Discovery_Kids_logo_2016.svg.png" group-title="Kids",Discovery Kids HD
+https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8
+#EXTINF:-1 tvg-id="livebox-4001" tvg-name="The Jungle Book 24x7" tvg-logo="https://raw.githubusercontent.com/iptv-org/epg/master/logos/TheJungleBook.png" group-title="Kids",The Jungle Book 24x7
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+#EXTINF:-1 tvg-id="livebox-2014075" tvg-name="NASA TV Live 4K/FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/512px-NASA_logo.svg.png" group-title="Documentary",NASA TV Live 4K/FHD
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+#EXTINF:-1 tvg-id="143" tvg-name="CNBC TV18 Prime" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18Prime.png" group-title="English",CNBC TV18 Prime
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=143
+#EXTINF:-1 tvg-id="146" tvg-name="History TV18 HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/History_HD.png" group-title="English",History TV18 HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=146
+#EXTINF:-1 tvg-id="151" tvg-name="Movies Now HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now_HD.png" group-title="English",Movies Now HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=151
+#EXTINF:-1 tvg-id="164" tvg-name="Travelxp HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Travel_XP_HD.png" group-title="English",Travelxp HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=164
+#EXTINF:-1 tvg-id="193" tvg-name="CNN" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" group-title="English",CNN
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=193
+#EXTINF:-1 tvg-id="212" tvg-name="ET Now" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ET_Now.png" group-title="English",ET Now
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=212
+#EXTINF:-1 tvg-id="242" tvg-name="Discovery English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Discovery_Channel_Eng.png" group-title="English",Discovery English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=242
+#EXTINF:-1 tvg-id="286" tvg-name="Animal Planet HD English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AnimalPlanetHDEng.png" group-title="English",Animal Planet HD English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=286
+#EXTINF:-1 tvg-id="383" tvg-name="Times NOW" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Times_NOW.png" group-title="English",Times NOW
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=383
+#EXTINF:-1 tvg-id="400" tvg-name="PM e Vidya 01" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_1.png" group-title="English",PM e Vidya 01
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=400
+#EXTINF:-1 tvg-id="401" tvg-name="Swayam Prabha 19" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_19.png" group-title="English",Swayam Prabha 19
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=401
+#EXTINF:-1 tvg-id="402" tvg-name="PM e Vidya 02" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_2.png" group-title="English",PM e Vidya 02
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=402
+#EXTINF:-1 tvg-id="403" tvg-name="Swayam Prabha 20" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_20.png" group-title="English",Swayam Prabha 20
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=403
+#EXTINF:-1 tvg-id="404" tvg-name="PM e Vidya 07" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_7.png" group-title="English",PM e Vidya 07
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=404
+#EXTINF:-1 tvg-id="405" tvg-name="PM e Vidya 03" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_3.png" group-title="English",PM e Vidya 03
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=405
+#EXTINF:-1 tvg-id="406" tvg-name="PM e Vidya 04" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_4.png" group-title="English",PM e Vidya 04
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=406
+#EXTINF:-1 tvg-id="407" tvg-name="PM e Vidya 05" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_5.png" group-title="English",PM e Vidya 05
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=407
+#EXTINF:-1 tvg-id="408" tvg-name="PM e Vidya 06" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_6.png" group-title="English",PM e Vidya 06
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=408
+#EXTINF:-1 tvg-id="409" tvg-name="PM e Vidya 08" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/_evidya_8.png" group-title="English",PM e Vidya 08
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=409
+#EXTINF:-1 tvg-id="410" tvg-name="PM e Vidya 09" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_9.png" group-title="English",PM e Vidya 09
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=410
+#EXTINF:-1 tvg-id="411" tvg-name="PM e Vidya 10" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/evidya_10.png" group-title="English",PM e Vidya 10
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=411
+#EXTINF:-1 tvg-id="412" tvg-name="Wion" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Wion.png" group-title="English",Wion
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=412
+#EXTINF:-1 tvg-id="463" tvg-name="Discovery HD English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryHDEng.png" group-title="English",Discovery HD English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=463
+#EXTINF:-1 tvg-id="477" tvg-name="MN+ HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MNPLUS.png" group-title="English",MN+ HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=477
+#EXTINF:-1 tvg-id="479" tvg-name="TLC HD English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TLCHDEnglish.png" group-title="English",TLC HD English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=479
+#EXTINF:-1 tvg-id="489" tvg-name="CNBC TV18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png" group-title="English",CNBC TV18
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=489
+#EXTINF:-1 tvg-id="491" tvg-name="Mirror Now" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MirrorNow.png" group-title="English",Mirror Now
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=491
+#EXTINF:-1 tvg-id="492" tvg-name="CNN NEWS18" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNNNEWS18.png" group-title="English",CNN NEWS18
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=492
+#EXTINF:-1 tvg-id="493" tvg-name="India Today" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Today.png" group-title="English",India Today
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=493
+#EXTINF:-1 tvg-id="494" tvg-name="AL Jazeera" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AL_Jazeera.png" group-title="English",AL Jazeera
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=494
+#EXTINF:-1 tvg-id="495" tvg-name="News X" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_X.png" group-title="English",News X
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=495
+#EXTINF:-1 tvg-id="496" tvg-name="dw" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/dw.png" group-title="English",dw
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=496
+#EXTINF:-1 tvg-id="541" tvg-name="Discovery Turbo" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Discovery_Turbo.png" group-title="English",Discovery Turbo
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=541
+#EXTINF:-1 tvg-id="544" tvg-name="Nick Junior" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Nick_Junior.png" group-title="English",Nick Junior
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=544
+#EXTINF:-1 tvg-id="560" tvg-name="GOOD TiMES" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NDTV_Good_Times.png" group-title="English",GOOD TiMES
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=560
+#EXTINF:-1 tvg-id="567" tvg-name="Animal Planet English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/AnimalPlanetEng.png" group-title="English",Animal Planet English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=567
+#EXTINF:-1 tvg-id="568" tvg-name="Discovery Science English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DiscoveryScienceEng.png" group-title="English",Discovery Science English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=568
+#EXTINF:-1 tvg-id="574" tvg-name="TLC English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TLCEnglish.png" group-title="English",TLC English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=574
+#EXTINF:-1 tvg-id="656" tvg-name="News 9" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News9.png" group-title="English",News 9
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=656
+#EXTINF:-1 tvg-id="762" tvg-name="Sony Pix HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyPIX.png" group-title="English",Sony Pix HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=762
+#EXTINF:-1 tvg-id="764" tvg-name="Channel News Asia International" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Channel_News_Asia_International.png" group-title="English",Channel News Asia International
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=764
+#EXTINF:-1 tvg-id="787" tvg-name="CVR English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CVR_English.png" group-title="English",CVR English
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=787
+#EXTINF:-1 tvg-id="835" tvg-name="Angel TV HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Angel_TV_HD.png" group-title="English",Angel TV HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=835
+#EXTINF:-1 tvg-id="837" tvg-name="Euro News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png" group-title="English",Euro News
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=837
+#EXTINF:-1 tvg-id="858" tvg-name="Republic TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Republic_TV.png" group-title="English",Republic TV
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=858
+#EXTINF:-1 tvg-id="866" tvg-name="Jio Exclusive HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jio_Exclusive.png" group-title="English",Jio Exclusive HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=866
+#EXTINF:-1 tvg-id="876" tvg-name="Times Now World" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Times_Now_HD.png" group-title="English",Times Now World
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=876
+#EXTINF:-1 tvg-id="877" tvg-name="MNX HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Movies_Now2_HD.png" group-title="English",MNX HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=877
+#EXTINF:-1 tvg-id="885" tvg-name="TV5 Monde" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV_5_Monde.png" group-title="English",TV5 Monde
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=885
+#EXTINF:-1 tvg-id="907" tvg-name="GoodNews Channel" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/GoodNews_Channel.png" group-title="English",GoodNews Channel
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=907
+#EXTINF:-1 tvg-id="980" tvg-name="Swayam Prabha 01" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_01.png" group-title="English",Swayam Prabha 01
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=980
+#EXTINF:-1 tvg-id="981" tvg-name="Swayam Prabha 02" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_02.png" group-title="English",Swayam Prabha 02
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=981
+#EXTINF:-1 tvg-id="982" tvg-name="Swayam Prabha 03" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_03.png" group-title="English",Swayam Prabha 03
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=982
+#EXTINF:-1 tvg-id="983" tvg-name="Swayam Prabha 08" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_08.png" group-title="English",Swayam Prabha 08
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=983
+#EXTINF:-1 tvg-id="984" tvg-name="Swayam Prabha 04" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_04.png" group-title="English",Swayam Prabha 04
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=984
+#EXTINF:-1 tvg-id="985" tvg-name="Swayam Prabha 07" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_07.png" group-title="English",Swayam Prabha 07
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=985
+#EXTINF:-1 tvg-id="986" tvg-name="Swayam Prabha 05" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_05.png" group-title="English",Swayam Prabha 05
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=986
+#EXTINF:-1 tvg-id="987" tvg-name="Swayam Prabha 06" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_06.png" group-title="English",Swayam Prabha 06
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=987
+#EXTINF:-1 tvg-id="988" tvg-name="Swayam Prabha 09" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_09.png" group-title="English",Swayam Prabha 09
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=988
+#EXTINF:-1 tvg-id="989" tvg-name="Swayam Prabha 10" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_10.png" group-title="English",Swayam Prabha 10
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=989
+#EXTINF:-1 tvg-id="990" tvg-name="Swayam Prabha 11" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_11.png" group-title="English",Swayam Prabha 11
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=990
+#EXTINF:-1 tvg-id="991" tvg-name="Swayam Prabha 12" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_12.png" group-title="English",Swayam Prabha 12
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=991
+#EXTINF:-1 tvg-id="992" tvg-name="Swayam Prabha 13" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_13.png" group-title="English",Swayam Prabha 13
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=992
+#EXTINF:-1 tvg-id="993" tvg-name="Swayam Prabha 14" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_14.png" group-title="English",Swayam Prabha 14
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=993
+#EXTINF:-1 tvg-id="994" tvg-name="Swayam Prabha 16" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_16.png" group-title="English",Swayam Prabha 16
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=994
+#EXTINF:-1 tvg-id="995" tvg-name="Swayam Prabha 15" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_15.png" group-title="English",Swayam Prabha 15
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=995
+#EXTINF:-1 tvg-id="996" tvg-name="Swayam Prabha 17" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swayam_Prabha_17.png" group-title="English",Swayam Prabha 17
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=996

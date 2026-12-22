@@ -1,0 +1,38 @@
+/**
+ * AstraTV - Android TV Remote 10-Foot Focus Styles
+ * High contrast focus rings & glow indicators for physical remote D-Pad navigation
+ */
+
+:focus {
+    outline: none !important;
+}
+
+/* Universal Android TV Remote Focus Highlight */
+.tv-focused,
+.focused,
+.channel-list-item.focused,
+.menu-btn.focused,
+.cat-pill.focused,
+.provider-pill-btn.focused,
+.option-select-card.focused,
+.epg-program-cell.focused,
+.epg-ch-row.focused,
+.modal-close-btn.focused,
+.btn-primary.focused,
+.btn-secondary.focused,
+.modal-input.focused {
+    outline: none !important;
+    border-color: #818cf8 !important;
+    background: rgba(99, 102, 241, 0.25) !important;
+    box-shadow: 0 0 0 2px #6366f1, 0 0 22px rgba(99, 102, 241, 0.75) !important;
+    transform: scale(1.025);
+    transition: transform 0.12s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.12s ease, border-color 0.12s ease !important;
+    z-index: 25;
+}
+
+/* TV Focus on Buttons and Badges */
+.badge.badge-interactive.focused {
+    border-color: #818cf8 !important;
+    box-shadow: 0 0 0 2px #6366f1, 0 0 16px rgba(99, 102, 241, 0.6) !important;
+    transform: scale(1.08);
+}

@@ -1,0 +1,218 @@
+7S Music (576p),https://cdn.pishow.tv/ott/live/1257/master.m3u8
+Aaryaa TV (1080p),https://stream.ottlive.co.in/aryatvtamil/index.m3u8
+Aaseervatham TV (576p),https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8
+Aastha Tamil (480p),https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
+Aathavan TV (720p) [Not 24/7],http://45.77.66.224:1935/athavantv/live/playlist.m3u8
+Angel TV (720p),https://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
+Angel TV America (720p),https://janya-digimix.akamaized.net/vglive-sk-374850/america/ngrp:angelamerica_all/playlist.m3u8
+Angel TV Indo-China (720p),https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8
+Angel TV Indonesia (720p),https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
+Animal Planet (India) (720p),https://drk6xq0vhn.gpcdn.net/live/animal_planet_sd_abr/index.m3u8
+Animal Planet (India) HD (720p),https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd_abr/index.m3u8
+Arputhar Yesu TV (576p),https://account33.livebox.co.in/jesushelpshls/live.m3u8
+Asia TV (720p),https://stream.asiatvnet.com/1/live/master.m3u8
+Berita RTM,https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
+Bhagyam TV (1080p),https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8
+Cartoon Network (India) (720p),https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8
+Cartoon Network HD+ (720p),https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8
+Chithiram (576p),https://cdn.pishow.tv/ott/live/1243/master.m3u8
+Colors Tamil HD (720p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/playlist.m3u8
+DD Sports (720p),https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+DD Tamil HD (1080p),https://cdn.pishow.tv/ott/live/1737/master.m3u8
+Dharsan TV (720p),https://cable91tataplay.akamaized.net/live/dharshantv/index.m3u8
+Dhool TV (576p),https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
+Discovery Channel (India) (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8
+Discovery Channel (India) HD (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_hd_abr/index.m3u8
+Discovery Kids (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8
+Disney Channel (India) HD (1080p),http://66.102.126.10:8000/play/a013/index.m3u8
+Disney Junior (India) (576p),http://103.151.60.162:2122/play/a016/index.m3u8?hls
+EET TV (1080p) [Not 24/7],https://eu.streamjo.com/eetlive/eettv.m3u8
+ETV Bal Bharat (576p),http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
+Hebron TV (1080p),https://account20.livebox.co.in/charleshls/live.m3u8
+History TV18 (576p),http://103.151.60.162:2122/play/a00y/index.m3u8?hls
+History TV18 HD,https://techtraveleat.in/stream.m3u8?id=historytv18eng
+Hosanna TV,https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8
+Hungama TV (576p),http://103.185.24.134:3001/HUNGAMA/index.m3u8
+IBC Bakthi (1080p),https://ibc.massstream.net/IBC2/index.m3u8
+IBC Tamil (1080p),https://ibc.massstream.net/IBC/index.m3u8
+Imai TV (1080p),https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
+Isai Aruvi (396p),https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
+Jaya Plus (576p),https://mumbai-edge.smartplaytv.in/JayaPLus/index.m3u8
+Joy TV (1080p),https://ktismaservers.in:3412/live/joytvlive.m3u8
+Kalaignar Murasu (396p),https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8
+Kalaignar Seithigal (576p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
+Kalaignar TV (396p),https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
+Life TV (India) (720p),https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
+M Nadu TV (576p),https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
+Madha TV (576p),https://mumt07.tangotv.in/zHjX9OFlMADHATV/index.m3u8
+Madhimugam TV (576p),https://mumt01.tangotv.in/O5aw8Zn3MATHIMUGAMTV/index.m3u8
+Mahimai TV (576p),https://mahimai.iptelevision.live/mahimaitv/video.m3u8
+Makkal TV (576i),https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
+Malai Murasu TV (576p),https://streams.tangotv.in/MALAIMURASUSEITHIGAL/ORIGIN/index.m3u8
+Marutam TV (1080p),https://mntv.livebox.co.in/mntvhls/live.m3u8
+Mei Alai TV (576p),https://meialai.iptelevishion.com/meialai/2/index.m3u8
+MK Six (576p),https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
+Monara TV (720p) [Not 24/7],https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+Moon TV (576p),https://d1msejlow1t3l4.cloudfront.net/fta/moontv/playlist.m3u8
+Movies Now HD (1080p),http://103.151.60.162:2122/play/a02w/index.m3u8?hls
+MTA6 Asia (1080p),https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
+MTA7 Asia (1080p),https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
+Nambikkai TV,https://cdn.pishow.tv/ott/live/1389/master.m3u8
+National Geographic (India) (576p),http://main.light-ott.net:80/play/live.php?mac=00:1A:79:17:28:41&stream=373017&extension=ts&play_token=zCaGy5dtla
+National Geographic (India) HD (1080p),http://103.185.24.134:3001/NATGEO-HD/index.m3u8
+National Geographic Wild (India) HD (1080p),http://103.185.24.134:3001/NATGEO-WILD-HD/index.m3u8
+NDTV Good Times (1080p),https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
+NDTV LANKA (1080p),https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8
+News 7 Tamil (576p),https://segment.yuppcdn.net/240122/news7/playlist.m3u8
+News18 Tamil Nadu (1080p),https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
+News J (720p) [Not 24/7],https://cdn.pishow.tv/ott/live/1279/master.m3u8
+News Tamil 24x7 (576p),https://cdn.pishow.tv/ott/live/1433/master.m3u8
+NH Tamil Gold (1080p),https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
+Nickelodeon (India) (576p),http://103.185.24.134:3001/NICK/index.m3u8
+NTC TV (720p),https://galaxyott.live/hls/ntv.m3u8
+Okey,https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
+Oli TV (India) (1080p),https://live.olidigital.in/olitv/olitv/index.m3u8
+OM TV (576p),https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8
+Peppers TV (751p),https://cdn.pishow.tv/ott/live/1383/master.m3u8
+Polimer News (576p),https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
+Polimer TV (720p),https://cdn.pishow.tv/ott/live/1241/master.m3u8
+Puthiya Thalaimurai (576p),https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8
+Puthuyugam TV (576p),https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
+Raj Digital Plus (1080p),https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8
+Raj Musix Tamil (1080p),https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
+Raj TV (1080p),https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
+Sai TV (576p),https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8
+Sairam TV (576p),https://mumt04.tangotv.in/m18aqlK4SAIRAMTV/index.m3u8
+Sana Plus (1080p),https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
+Sana TV (1080p),https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
+Sankara TV (576p),https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
+Sathiyam TV (576p),https://mumt07.tangotv.in/zHjX9OFlSATHIYAMTV/index.m3u8
+Shakthi TV (576p),https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
+Sirippoli TV (576p),https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8
+Sivan TV (1080p),http://sivantv.livebox.co.in/sivantvhls/sivan.m3u8
+Sonic (576p),http://103.185.24.134:3001/SONIC/index.m3u8
+Sony BBC Earth HD (1080p),http://103.185.24.134:3001/SONY-BBC/index.m3u8
+Sony Pix HD (1080p),http://103.151.60.162:2122/play/a01d/index.m3u8?hls
+Sony Yay! (576p),http://103.165.93.31:8095/sonyYay/index.m3u8
+Sooriyan TV (1080p),https://live20.bozztv.com/giatv/giatv-Infinittyott/Infinittyott/playlist.m3u8
+Star Movies (India) HD (1080p),http://103.185.24.134:3001/Star-Movies/index.m3u8
+Star Sports 2 (576p),http://103.151.60.162:2122/play/a00v/index.m3u8?hls
+Star Sports 2 HD (720p),http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8
+Star Tamil Television (360p),https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
+Star Vijay UK (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
+Subin TV (1080p),https://stream.galaxyott.live/live/subintv/index.m3u8
+Sun TV HD (1080p),https://d2px1d6ssc60fw.cloudfront.net/SunTV/SunTV-HDR10-IN-index.m3u8
+Super Hungama (576p),http://103.185.24.134:3001/SUPER-HUNGAMA/index.m3u8
+Suriya TV (1080p),https://stream.ottlive.co.in/suryatvtamil/index.m3u8
+Suriyan TV (576p),https://stream.sscloud7.com/live/suriyantv/index.m3u8
+SVBC 2 (1080p),https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8
+Tamil Janam (576p),https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
+Tamilan TV (576p),https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8
+TamilVision-TV (1080p),https://live.cmr24.fm/TVI/HD/chunks.m3u8
+Thalaa TV (1080p),https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
+Thanthi One (576p),https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8
+Thanthi TV (576p),https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
+Thendral TV (576p),https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
+Travelxp 4K HDR (2160p),https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+Travelxp HD (1080p),http://103.151.60.162:2122/play/a01s/index.m3u8?hls
+TV2 (Malaysia) (1080p),https://live.mana2.my/Tv2/index.m3u8?auth_key=1745177833-e4f0090e3d3b4ed1b2b4f5df87a24d34-0-d43f8be1101f9bb00363d62de6514e4d&token=1745177833-e4f0090e3d3b4ed1b2b4f5df87a24d34-0-d43f8be1101f9bb00363d62de6514e4d
+Ultimate TV (1080p),https://stream.ottlive.co.in/utvtamil/index.m3u8
+Vaanavil TV (720p),https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
+Vasanth TV (576p),https://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
+Velicham TV (576p),https://mumt05.tangotv.in/87NeALx2VALICHAMPLUS/index.m3u8
+Vendhar TV (576p),https://mumt04.tangotv.in/m18aqlK4VENDHARTV/index.m3u8
+Verbum TV (1080p),https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8
+Vijay Takkar APAC (1080p),https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
+Village TV (1080p),https://live.villagetv.net/villagetv/hd/index.m3u8
+Win TV (576p),https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8
+WOW Kidz Tamil (720p),https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+YET Max (720p),https://live.yettelevision.com:5443/LiveApp/streams/yettv2.m3u8
+YET TV (720p),https://live.yettelevision.com:5443/LiveApp/streams/yettv.m3u8
+Zee Tamil HD (1080p),https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Tamil_HD/hls/Zee_Tamil_HD.m3u8
+Zee Tamil News (720p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/ZMCL/ZeeTamilNews.m3u8
+Star Sports 1 Tamil HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3277
+Star Sports 1 Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1124
+Star Sports 2 Tamil HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3273
+Star Sports 2 Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2853
+sonic Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=290
+Star Vijay HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=368
+J Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=417
+Jaya Plus,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=418
+Jaya TV HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=419
+Jaya Max,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=420
+Colors Tamil HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=429
+Pogo Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=542
+Nick Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=546
+Discovery Kids Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=550
+Chutti TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=557
+D Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=569
+History TV18 HD Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=579
+Nambikkai,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=603
+News18 Tamil nadu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=615
+Zee Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=628
+Polimer News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=636
+Sathiyam TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=671
+News7 Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=673
+Sun News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=676
+Puthiya Thalimurai,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=677
+Sun Life,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=682
+Raj Digital Plus,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=683
+Polimer TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=705
+Raj TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=707
+Makkal TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=708
+Adithya TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=709
+DD5 Podhigai,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=726
+Vasanth TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=727
+Raj Musix,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=748
+Raj News 24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=767
+Peppers TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=796
+Tunes 6,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=803
+Travelxp Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=814
+Cartoon Network Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=817
+Puthu Yugam,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=824
+Malaimurasu Seithigal,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=826
+Thanthi TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=830
+Madhimugam TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=843
+Vendhar TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=857
+Sony Yay Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=873
+KTV HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=894
+Sun Music HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=895
+Sun TV HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=896
+Sai TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=937
+Win TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=970
+Vaanavil TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=971
+Cartoon Network HD+ Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1081
+Vijay Super,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1131
+Star Utsav Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1136
+Kalaignar TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1209
+Kalaignar Seithigal,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1210
+Animal Planet HD Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1219
+Aastha Gujarati,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1255
+Zee Tamil HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1356
+Colors Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1371
+SVBC2,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1417
+News J,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1515
+Moon TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1518
+RadheKrishna TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1537
+MK Six,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1647
+Madha TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1655
+SVBC,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1850
+SVBC3,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1858
+SVBC4,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1859
+News Tamil 24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1954
+M Nadu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2434
+Jothi TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2768
+Tamilan Television,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2958
+Velicham Tv,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3004
+Tamil Janam,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3045
+Zee Thirai HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3051
+Thanthi One,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3059
+Sun Neo HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3088
+Tamil Naaptol,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3175
+Vijay Super HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3266
+Vijay Takkar,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3269
+Discovery Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3430
+Sony BBC Earth HD Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=853
+News18 Tamil Nadu.,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1511
+Discovery HD Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3445
+Animal Planet Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3450

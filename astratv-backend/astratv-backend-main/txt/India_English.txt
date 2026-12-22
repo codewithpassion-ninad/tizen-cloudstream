@@ -1,0 +1,317 @@
+ABP News (1080p),https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
+AfroLandTV (1080p),https://alt-al.otteravision.com/alt/al/al.m3u8
+AMC Europe Czech Republic,http://88.212.15.17/live/test_amc_25p/playlist.m3u8
+Angel TV Africa (720p),https://janya-digimix.akamaized.net/vglive-sk-904559/africa/ngrp:angelafrica_all/playlist.m3u8
+Angel TV Arabia (720p),https://janya-digimix.akamaized.net/vglive-sk-213167/arabia/ngrp:angelarabia_all/playlist.m3u8
+Angel TV Australia (720p),https://janya-digimix.akamaized.net/vglive-sk-310787/australia/ngrp:angelaustralia_all/playlist.m3u8
+Angel TV Europe (720p),https://janya-digimix.akamaized.net/vglive-sk-512011/europe/ngrp:angeleurope_all/playlist.m3u8
+Angel TV FarEast (720p),https://janya-digimix.akamaized.net/vglive-sk-438760/fareast/ngrp:angelfareast_all/playlist.m3u8
+Angel TV Indo-China (720p),https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8
+Angel TV Indonesia (720p),https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8
+Animal Planet (India) (720p),https://drk6xq0vhn.gpcdn.net/live/animal_planet_sd_abr/index.m3u8
+Animal Planet (India) HD (720p),https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd_abr/index.m3u8
+AXN Black (United States) Czech Republic,http://88.212.15.17/live/test_black/playlist.m3u8
+Bharat Express (576p),https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8
+BT TV (720p),https://feeds.intoday.in/bttv/itgd.m3u8
+Cartoon Network HD+ (720p),https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8
+CNBC (720p),http://41.205.93.154/CNBC/index.m3u8
+CNBC Asia HD (1080p),https://freem3u.xyz/api/live/play.m3u8?vid=9855
+CNBC Europe (1080p),http://57.128.231.171:8080/234/index.m3u8
+CNBC Mongolia (720p),https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
+CNBC TV18 (1080p),https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
+CNBC TV18 Prime HD (1080p),https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
+CNBC UK (1080p),https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+CNN News 18 (1080p),https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
+Colors Infinity HD (1080p),http://103.151.60.162:2122/play/a02r/index.m3u8?hls
+CVR English (720p),https://cdn.pishow.tv/ott/live/425/master.m3u8
+DD Assam (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
+DD India (1080p),https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
+DD Meghalaya (504p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/index.m3u8
+DD Mizoram (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/index.m3u8
+DD Nagaland (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
+DD Sports (720p),https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+DD Urdu (720p),https://cdn.pishow.tv/ott/live/8/master.m3u8
+Discovery Channel (India) (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8
+Discovery Channel (India) HD (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_hd_abr/index.m3u8
+Discovery Kids (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8
+Discovery Science (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_science_abr/index.m3u8
+Discovery Turbo (India) (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_turbo_abr/index.m3u8
+Disney Channel (India) HD (1080p),http://66.102.126.10:8000/play/a013/index.m3u8
+Disney International HD (576p),http://103.151.60.162:2122/play/a018/index.m3u8?hls
+Disney Junior (India) (576p),http://103.151.60.162:2122/play/a016/index.m3u8?hls
+DocuBay TV (1080p),https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
+ET Now (720p),https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etnow/etnow_master.m3u8
+ETV Bal Bharat (576p),http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
+Eurosport (720p),https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8
+GoodNews TV (720p),https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8
+Harvest USA (576p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8
+Hi Dost! (720p),https://cdn.pishow.tv/ott/live/224/master.m3u8
+History TV18 (576p),http://103.151.60.162:2122/play/a00y/index.m3u8?hls
+History TV18 HD,https://techtraveleat.in/stream.m3u8?id=historytv18eng
+Hope Channel India (576p),https://mumt01.tangotv.in/O5aw8Zn3HOPECHANNELINDIA/index.m3u8
+Hornbill TV (576p),https://mumt01.tangotv.in/O5aw8Zn3HORNBILLTV/index.m3u8
+Hosanna TV Global,https://ktismaservers.in:3349/live/hosannatvlive.m3u8
+HSTV (720p),https://live.castmaxcloud.com/live/hstv.m3u8
+India Ahead (576p),https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8
+India Today (720p),https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8
+Indywood TV (720p),https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
+Investigation Discovery (India) (720p),https://drk6xq0vhn.gpcdn.net/live/id_hd_abr/index.m3u8
+JTBS Classic,https://jtbsclassic.dpdns.org/live.m3u8
+MediBizTV (720p),https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
+Mirror Now (720p),https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
+Movies Now HD (1080p),http://103.151.60.162:2122/play/a02w/index.m3u8?hls
+National Geographic (India) (576p),http://main.light-ott.net:80/play/live.php?mac=00:1A:79:17:28:41&stream=373017&extension=ts&play_token=zCaGy5dtla
+National Geographic (India) HD (1080p),http://103.185.24.134:3001/NATGEO-HD/index.m3u8
+National Geographic Wild (India) HD (1080p),http://103.185.24.134:3001/NATGEO-WILD-HD/index.m3u8
+NDTV 24x7 (720p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
+NDTV Good Times (1080p),https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
+NDTV Profit (1080p),https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8
+News9Live (1080p),https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8
+News18 Assam North-East (1080p),https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
+NewsX (720p),https://mumbai-edge.smartplaytv.in/NewsX/index.m3u8
+NewsX World (576p),https://mumt03.tangotv.in/Dsly5z3HNEWSXWORLD/index.m3u8
+Nick Jr. (Czech Republic),http://88.212.15.17/live/test_nick_jr/playlist.m3u8
+Nick Jr. (India) (576p),http://103.185.24.134:3001/NICK-JR/index.m3u8
+Northeast Live (720p),https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
+Prudent Media (1080p),https://prudentmcdn.rixcast.com/prudentm.m3u8
+Republic TV (1080p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/RepublicTV.m3u8
+RT India (1080p),https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
+Salvation TV (India) (1080p),https://ktismaservers.in:3902/live/salvationtvlive.m3u8
+Sansad TV 1 (1080p),https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8
+Sansad TV 1 HD (1080p),https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8
+Sansad TV 2,https://cdn.pishow.tv/ott/live/39/master.m3u8
+Sansad TV 2 HD (1080p),https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8
+Sony BBC Earth HD (1080p),http://103.185.24.134:3001/SONY-BBC/index.m3u8
+Sony Pix HD (1080p),http://103.151.60.162:2122/play/a01d/index.m3u8?hls
+Sony Sports Ten 1 (576p),http://103.151.60.162:2122/play/a01c/index.m3u8?hls
+Sony Sports Ten 1 HD (1080p),http://103.185.24.134:3001/SonyTenSports1/index.m3u8
+Sony Sports Ten 2 (576p),http://103.151.60.162:2122/play/a01b/index.m3u8?hls
+Sony Sports Ten 5 (576p),http://103.151.60.162:2122/play/a028/index.m3u8?hls
+Star Movies (India) HD (1080p),http://103.185.24.134:3001/Star-Movies/index.m3u8
+Star Sports 1 (576p),http://103.151.60.162:2122/play/a01a/index.m3u8?hls
+Star Sports 2 (576p),http://103.151.60.162:2122/play/a00v/index.m3u8?hls
+Star Sports 2 HD (720p),http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8
+Star Sports 3 (576p),http://103.151.60.162:2122/play/a029/index.m3u8?hls
+Star Sports Select 1 HD (1080p),http://103.151.60.162:2122/play/a026/index.m3u8?hls
+Star Sports Select 2 HD (1080p),http://103.151.60.162:2122/play/a027/index.m3u8?hls
+Star Vijay UK (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8
+Super Hungama (576p),http://103.185.24.134:3001/SUPER-HUNGAMA/index.m3u8
+Ten Cricket (576p),http://103.151.60.162:2122/play/a0fj/index.m3u8?hls
+Times Now (720p),https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8
+TLC (India) (720p),https://drk6xq0vhn.gpcdn.net/live/tlc_sd_abr/index.m3u8
+TLC (India) HD (720p),https://drk6xq0vhn.gpcdn.net/live/tlc_hd_abr/index.m3u8
+TOI Global (1080p),https://live.sli.ke/live/npnhm84gz9/master.m3u8
+Travelxp 4K HDR (2160p),https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+Travelxp HD (1080p),http://103.151.60.162:2122/play/a01s/index.m3u8?hls
+TV BRICS English (1080p),https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
+Unite8 Sports 2 (576p),http://103.151.60.162:2122/play/a01m/index.m3u8?hls
+Vyas Channel (576p),https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
+WION (1080p),http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
+Zainabia Channel,https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8
+DW English HD,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+CNBC TV18 Prime,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=143
+Movies Now HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=151
+Travelxp HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=164
+CNN,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=193
+ET Now,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=212
+Discovery English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=242
+Animal Planet HD English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=286
+Times NOW,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=383
+PM e Vidya 01,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=400
+Swayam Prabha 19,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=401
+PM e Vidya 02,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=402
+Swayam Prabha 20,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=403
+PM e Vidya 07,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=404
+PM e Vidya 03,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=405
+PM e Vidya 04,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=406
+PM e Vidya 05,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=407
+PM e Vidya 06,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=408
+PM e Vidya 08,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=409
+PM e Vidya 09,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=410
+PM e Vidya 10,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=411
+Wion,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=412
+Discovery HD English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=463
+MN+ HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=477
+TLC HD English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=479
+CNBC TV18,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=489
+Mirror Now,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=491
+CNN NEWS18,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=492
+India Today,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=493
+AL Jazeera,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=494
+News X,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=495
+dw,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=496
+Discovery Turbo,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=541
+Nick Junior,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=544
+GOOD TiMES,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=560
+Animal Planet English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=567
+Discovery Science English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=568
+TLC English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=574
+News 9,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=656
+Sony Pix HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=762
+Channel News Asia International,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=764
+CVR English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=787
+Angel TV HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=835
+Euro News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=837
+Republic TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=858
+Jio Exclusive HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=866
+Times Now World,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=876
+MNX HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=877
+TV5 Monde,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=885
+GoodNews Channel,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=907
+Swayam Prabha 01,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=980
+Swayam Prabha 02,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=981
+Swayam Prabha 03,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=982
+Swayam Prabha 08,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=983
+Swayam Prabha 04,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=984
+Swayam Prabha 07,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=985
+Swayam Prabha 05,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=986
+Swayam Prabha 06,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=987
+Swayam Prabha 09,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=988
+Swayam Prabha 10,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=989
+Swayam Prabha 11,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=990
+Swayam Prabha 12,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=991
+Swayam Prabha 13,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=992
+Swayam Prabha 14,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=993
+Swayam Prabha 16,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=994
+Swayam Prabha 15,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=995
+Swayam Prabha 17,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=996
+Swayam Prabha 21,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=997
+Swayam Prabha 22,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=998
+Swayam Prabha 18,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=999
+Cartoon Network HD+ English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1079
+Star Movies HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1104
+Star Movies Select HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1110
+Star Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1115
+Colors Infinity HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1158
+Brit Asia,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1192
+Nick HD+,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1226
+Hi Dost!,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1232
+TEST10 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1240
+HHDL,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1315
+Zee Cafe HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1319
+And Flix HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1322
+Colors Infinity SD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1325
+Nat Geo Wild HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1332
+National Geographic HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1335
+RT India,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1338
+Romedy Now,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1401
+NHK World Japan,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1405
+PM e Vidya 11,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1410
+India Science,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1433
+History TV18,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1471
+DD Yadagiri,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1516
+Birla Brainiacs,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1521
+PM e Vidya 12,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1532
+Samachar Today,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1538
+FTV HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1598
+Hornbill TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1743
+HooplaKidz TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1780
+VR Live,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1790
+DA News Plus,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1797
+NL TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1855
+3.0 TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2003
+Fashion India,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2031
+Jio Specials HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2230
+Animax,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2258
+Firstpost,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2326
+Lionsgate Play,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2327
+Wild Earth,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2437
+Zee Zest HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2757
+Grace TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2775
+ABC Australia,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2782
+KCM,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2854
+Sundrani TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3083
+Taiwan Plus,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3084
+SACH BEDHADAK,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3085
+Smriti Patra TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3104
+SB News 24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3110
+ATV India News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3111
+Jk Samachar News 24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3113
+Jay Jagannath,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3115
+DD Swayam Prabha 23,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3118
+DD Swayam Prabha 24,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3119
+DD Swayam Prabha 25,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3120
+DD Swayam Prabha 26,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3121
+DD Swayam Prabha 27,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3122
+DD Swayam Prabha 28,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3123
+DD Swayam Prabha 29,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3124
+DD Swayam Prabha 30,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3125
+DD Swayam Prabha 31,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3126
+DD Swayam Prabha 32,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3127
+DD Swayam Prabha 33,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3128
+DD Swayam Prabha 34,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3129
+DD Swayam Prabha 35,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3130
+DD Swayam Prabha 36,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3131
+DD Swayam Prabha 37,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3132
+DD Swayam Prabha 38,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3133
+DD Swayam Prabha 39,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3134
+DD Swayam Prabha 40,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3135
+DD Sathee 1,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3136
+DD Sathee 2,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3137
+DD Sathee 3,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3138
+DD Sathee 4,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3139
+DD Sathee 5,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3140
+DD Sathee 6,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3141
+DD Sathee 7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3142
+Mahaa Max,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3143
+DD Sathee 8,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3145
+News State Punjab Haryana Himachal,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3152
+Prabhu Vani Tv,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3162
+Khabar 24x7 News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3163
+Shri News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3164
+Live Times,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3166
+Lok manch Marathi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3167
+Sky India Tv,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3168
+News 24 Tass,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3170
+Khabar 70,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3171
+India 24x7 Aap Tak TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3172
+Malyalam Naaptol,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3174
+Adhya Bhakti,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3177
+News Nation 81,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3181
+Public Asia,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3186
+Prabhu Sandesh,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3187
+Shesh Khabar,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3188
+Chanakya News India Rajasthan,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3189
+Chanakya News National,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3190
+AOne News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3192
+Patnagar Network News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3197
+Nation Khabar,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3203
+Gusto TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3213
+Vertent Samachar Plus 24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3214
+NE News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3217
+STV24 News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3218
+Sri Naga Sai Mandir,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3221
+Today India News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3227
+Apex News India,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3230
+Apex Entertainment,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3231
+Sadhguru Television Dolby,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3232
+Chanakya News Jharkhand,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3234
+Chanakya News UPUK,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3235
+Bhakti Dhara,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3236
+Namma Bangalore,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3237
+Mahaa Bhakthi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3239
+News X World,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3240
+BHP News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3242
+Voice TV Urdu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3255
+ATN Samachar,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3258
+Sanatan Sandesh TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3260
+Samrat News TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3261
+Nation World News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3265
+Nation NE,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3268
+Star Movies Select,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3276
+OM TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3279
+Soochna India,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3280
+Mahua Play,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3281
+VACC 24 News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3283
+Rozana Spokesman 24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3284
+NBC24 News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3291
+NBS Live TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3292
+Anand TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3294
+Mahotsav TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3295
+News_Plus_24x7,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3299
+MNS News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3310
+Gj Desi News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3312
+Sansad TV 1 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3427
+Investigation Discovery HD English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3435
+Sony BBC Earth HD English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=852
+Investigation Discovery English,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3452

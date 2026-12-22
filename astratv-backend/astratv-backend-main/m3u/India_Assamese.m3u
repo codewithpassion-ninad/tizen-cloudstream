@@ -1,0 +1,71 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz,https://raw.githubusercontent.com/iptv-org/epg/master/sites/tvguide.com.epg.xml"
+#EXTINF:-1 tvg-id="AsomLive24.in@SD" tvg-name="Asom Live 24 (576p)" tvg-logo="https://papaji.freetvindia.com/media/channels/asom_live_24x7.png" group-title="News",Asom Live 24 (576p)
+https://mumt06.tangotv.in/qYyB8fXVASHOMLIVE/index.m3u8
+#EXTINF:-1 tvg-id="AssamTalks.in@SD" tvg-name="Assam Talks (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s142683_ld_h15_aa.png?lock=720x540" group-title="News",Assam Talks (576p)
+http://tvsen7.aynascope.net/AssamTalks/index.m3u8
+#EXTINF:-1 tvg-id="DDAssam.in@SD" tvg-name="DD Assam (504p)" tvg-logo="https://dtil.tmsimg.com/assets/s142777_ld_h15_aa.png?lock=720x540" group-title="General",DD Assam (504p)
+https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
+#EXTINF:-1 tvg-id="DY365.in@SD" tvg-name="DY 365 (360p)" tvg-logo="https://dtil.tmsimg.com/assets/s143015_ld_h15_aa.png?lock=720x540" group-title="News",DY 365 (360p)
+https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
+#EXTINF:-1 tvg-id="ETVBalBharat.in@SD" tvg-name="ETV Bal Bharat (576p)" tvg-logo="https://i.imgur.com/zsTxPV9.png" group-title="Kids",ETV Bal Bharat (576p)
+http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
+#EXTINF:-1 tvg-id="Jonack.in@SD" tvg-name="Jonack (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JONACK/images/LOGO_HD/image.png" group-title="General",Jonack (576p)
+https://cdn.pishow.tv/ott/live/10006/master.m3u8
+#EXTINF:-1 tvg-id="News18AssamNorthEast.in@SD" tvg-name="News18 Assam North-East (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST/images/LOGO_HD/image.png" group-title="News",News18 Assam North-East (1080p)
+https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="NewsLive.in@SD" tvg-name="News Live (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_LIVE/images/LOGO_HD/image.png" group-title="News",News Live (576p)
+https://prideeast.thelegitpro.in/newslive/newslive/index.m3u8
+#EXTINF:-1 tvg-id="NKTV24x7.in@SD" tvg-name="NK TV 24x7 (1080p)" tvg-logo="https://www.nktv.in/wp-content/uploads/2023/01/NEW-LOGO-NEW.png" group-title="News",NK TV 24x7 (1080p)
+https://nktv.smartstream.video/smartstream-us/nktvplus/nktvplus/chunks.m3u8
+#EXTINF:-1 tvg-id="PearTV.in@SD" tvg-name="Pear TV (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png" group-title="Entertainment",Pear TV (576p)
+https://mumt01.tangotv.in/O5aw8Zn3PEARTV/index.m3u8
+#EXTINF:-1 tvg-id="PragNews.in@SD" tvg-name="Prag News (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png?lock=720x540" group-title="News",Prag News (576p)
+https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="PrathamKhabar24x7.in@SD" tvg-name="Pratham Khabar 24x7 (576p)" tvg-logo="https://i.imgur.com/HNsg5Px.png" group-title="News",Pratham Khabar 24x7 (576p)
+https://livelegitpro.in/hls2/newstime/index.m3u8
+#EXTINF:-1 tvg-id="PratidinTime.in@SD" tvg-name="Pratidin Time (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PRATIDIN_TIME/images/LOGO_HD/image.png" group-title="News",Pratidin Time (576p)
+https://server.thelegitpro.in/pratidintime/pratidintime/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="Ramdhenu.in@SD" tvg-name="Ramdhenu (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png?lock=720x540" group-title="Undefined",Ramdhenu (576p)
+https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
+#EXTINF:-1 tvg-id="Rang.in@SD" tvg-name="Rang (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RANG/images/LOGO_HD/image.png" group-title="Undefined",Rang (576p)
+https://cdn.pishow.tv/ott/live/10017/master.m3u8
+#EXTINF:-1 tvg-id="Rengoni.in@SD" tvg-name="Rengoni (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540" group-title="Undefined",Rengoni (576p)
+https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="Spondon.in@SD" tvg-name="Spondon (1080p)" tvg-logo="https://www.spondontv.com/wp-content/uploads/2025/10/cropped-SPONDON_Blue-Violet_1-copy-300x100.png" group-title="Entertainment",Spondon (1080p)
+https://nktv.smartstream.video/smartstream-us/spondon/spondon/playlist.m3u8
+#EXTINF:-1 tvg-id="613" tvg-name="Newslive" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Newslive.png" group-title="Assamese",Newslive
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=613
+#EXTINF:-1 tvg-id="623" tvg-name="Rang" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rang.png" group-title="Assamese",Rang
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=623
+#EXTINF:-1 tvg-id="624" tvg-name="Prag News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prag_News.png" group-title="Assamese",Prag News
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=624
+#EXTINF:-1 tvg-id="627" tvg-name="News18 Assam NE" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18AssamNE.png" group-title="Assamese",News18 Assam NE
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=627
+#EXTINF:-1 tvg-id="633" tvg-name="DY 365" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DY_365.png" group-title="Assamese",DY 365
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=633
+#EXTINF:-1 tvg-id="637" tvg-name="North East Live" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/North_East_Live.png" group-title="Assamese",North East Live
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=637
+#EXTINF:-1 tvg-id="639" tvg-name="Ramdhenu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ramdhenu.png" group-title="Assamese",Ramdhenu
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=639
+#EXTINF:-1 tvg-id="647" tvg-name="Pratidin Time" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pratidin_News.png" group-title="Assamese",Pratidin Time
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=647
+#EXTINF:-1 tvg-id="675" tvg-name="Assam Talks" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Assam_Talks.png" group-title="Assamese",Assam Talks
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=675
+#EXTINF:-1 tvg-id="765" tvg-name="Jonack" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jonack.png" group-title="Assamese",Jonack
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=765
+#EXTINF:-1 tvg-id="908" tvg-name="Newslive Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Indradhanu.png" group-title="Assamese",Newslive Bangla
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=908
+#EXTINF:-1 tvg-id="1432" tvg-name="TIME8" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TIME8.png" group-title="Assamese",TIME8
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1432
+#EXTINF:-1 tvg-id="1733" tvg-name="ND 24" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ND24.png" group-title="Assamese",ND 24
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1733
+#EXTINF:-1 tvg-id="1757" tvg-name="NK TV Plus" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NK_TV.png" group-title="Assamese",NK TV Plus
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1757
+#EXTINF:-1 tvg-id="1856" tvg-name="Pratham Khabar 24x7" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PrathamKhabar24x7.png" group-title="Assamese",Pratham Khabar 24x7
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1856
+#EXTINF:-1 tvg-id="2022" tvg-name="Asom Live 24" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asom_Live_24.png" group-title="Assamese",Asom Live 24
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2022
+#EXTINF:-1 tvg-id="2435" tvg-name="Spondon" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Spondon.png" group-title="Assamese",Spondon
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2435
+#EXTINF:-1 tvg-id="2759" tvg-name="DD North East" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/DD_North_East.png" group-title="Assamese",DD North East
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2759

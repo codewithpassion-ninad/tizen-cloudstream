@@ -1,0 +1,57 @@
+DD Sports HD,https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+DD Sports,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=204
+Jio Sports HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=889
+JioGames HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1163
+Eurosport,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1294
+MI TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1529
+Star Sports Select 1 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=460
+Sony Ten 1 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=162
+Sony Ten 2 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=891
+Sony Ten 3 Hindi HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=892
+Star Sports Select 1,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1123
+Star Sports Select 2 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=461
+Star Sports Select 2,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1114
+Star Sports 1 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1106
+Star Sports 1,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1142
+Star Sports 1 Hindi HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1108
+Star Sports 1 Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=362
+Star Sports 2 HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1109
+Star Sports 2,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1141
+Star Sports 2 Hindi HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1984
+Star Sports 2 Hindi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1985
+Star Sports 3,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1389
+Star Sports 1 Tamil HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3277
+Star Sports 1 Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1124
+Star Sports 1 Telugu HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3278
+Star Sports 1 Telugu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1651
+Star Sports 1 Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1650
+Star Sports 2 Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1122
+Star Sports 2 Tamil HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3273
+Star Sports 2 Tamil,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2853
+Star Sports 2 Telugu HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3274
+Star Sports 2 Telugu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2852
+BRAVE TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2766
+Red Bull TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2779
+Lancs TV HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3011
+All Women's Sports Network,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3146
+Penta TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3204
+Pickleball Now,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3243
+UIPM Pentathlon World Cup,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3530
+DD Sports (720p),https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+Kabaddi 24x7 (576p),http://180.188.254.253/live/KABADDI24X7.m3u8
+Sony Sports Ten 1 (576p),http://103.151.60.162:2122/play/a01c/index.m3u8?hls
+Sony Sports Ten 1 HD (1080p),http://103.185.24.134:3001/SonyTenSports1/index.m3u8
+Sony Sports Ten 2 (576p),http://103.151.60.162:2122/play/a01b/index.m3u8?hls
+Sony Sports Ten 3 Hindi (576p),http://103.151.60.162:2122/play/a01t/index.m3u8?hls
+Sony Sports Ten 4 Kannada (576p),http://103.151.60.162:2122/play/a021/index.m3u8?hls
+Sony Sports Ten 5 (576p),http://103.151.60.162:2122/play/a028/index.m3u8?hls
+Star Sports 1 (576p),http://103.151.60.162:2122/play/a01a/index.m3u8?hls
+Star Sports 2 (576p),http://103.151.60.162:2122/play/a00v/index.m3u8?hls
+Star Sports 2 HD (720p),http://tvsen5.aynascope.net/cXPB2LKkErN9/index.m3u8
+Star Sports 2 Hindi (720p),https://tvsen5.aynaott.com/cXPB2LKkErN9/index.m3u8
+Star Sports 2 Telugu HD (576p),https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8
+Star Sports 3 (576p),http://103.151.60.162:2122/play/a029/index.m3u8?hls
+Star Sports Select 1 HD (1080p),http://103.151.60.162:2122/play/a026/index.m3u8?hls
+Star Sports Select 2 HD (1080p),http://103.151.60.162:2122/play/a027/index.m3u8?hls
+Ten Cricket (576p),http://103.151.60.162:2122/play/a0fj/index.m3u8?hls
+Unite8 Sports 2 (576p),http://103.151.60.162:2122/play/a01m/index.m3u8?hls

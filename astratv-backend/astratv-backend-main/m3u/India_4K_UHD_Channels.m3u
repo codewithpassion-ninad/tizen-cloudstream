@@ -1,0 +1,353 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
+#EXTINF:-1 tvg-id="livebox-2014075" tvg-name="NASA TV Live 4K/FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/512px-NASA_logo.svg.png" group-title="INDIA | DOCUMENTARY",NASA TV Live 4K/FHD [4K UHD (2160p)]
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+#EXTINF:-1 tvg-id="livebox-98891" tvg-name="MY: ASIANET (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MALAYALAM | ENTERTAINMENT",MY: ASIANET (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98891.m3u8
+#EXTINF:-1 tvg-id="livebox-98895" tvg-name="MY: ZEE KERALAM (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MALAYALAM | ENTERTAINMENT",MY: ZEE KERALAM (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98895.m3u8
+#EXTINF:-1 tvg-id="livebox-98898" tvg-name="Tamil: VIJAY TV (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | ENTERTAINMENT",Tamil: VIJAY TV (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98898.m3u8
+#EXTINF:-1 tvg-id="livebox-98897" tvg-name="Tamil: Zee Tamil (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | ENTERTAINMENT",Tamil: Zee Tamil (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98897.m3u8
+#EXTINF:-1 tvg-id="livebox-98911" tvg-name="Tamil: Colors Tamil (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | ENTERTAINMENT",Tamil: Colors Tamil (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98911.m3u8
+#EXTINF:-1 tvg-id="livebox-98899" tvg-name="Tamil: SUNTV (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | ENTERTAINMENT",Tamil: SUNTV (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98899.m3u8
+#EXTINF:-1 tvg-id="livebox-98900" tvg-name="Tamil: SUN-MUSIC (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | ENTERTAINMENT",Tamil: SUN-MUSIC (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98900.m3u8
+#EXTINF:-1 tvg-id="livebox-188" tvg-name="TM: JAYA TV (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | ENTERTAINMENT",TM: JAYA TV (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/188.m3u8
+#EXTINF:-1 tvg-id="livebox-157081" tvg-name="IN: STAR GOLD 2 (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: STAR GOLD 2 (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/157081.m3u8
+#EXTINF:-1 tvg-id="livebox-4082" tvg-name="IN: &XPLOR (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: &XPLOR (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/4082.m3u8
+#EXTINF:-1 tvg-id="livebox-1623" tvg-name="IN: TRAVEL XP (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: TRAVEL XP (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/1623.m3u8
+#EXTINF:-1 tvg-id="livebox-3753" tvg-name="BD : SUN Bangla (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="BENGALI | TV",BD : SUN Bangla (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/3753.m3u8
+#EXTINF:-1 tvg-id="livebox-4043" tvg-name="IN:  DD News (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | NEWS",IN:  DD News (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/4043.m3u8
+#EXTINF:-1 tvg-id="livebox-4044" tvg-name="IN:  DD Sports (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | CRICKET",IN:  DD Sports (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/4044.m3u8
+#EXTINF:-1 tvg-id="livebox-9045" tvg-name="Telugu: ETV Cinema (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: ETV Cinema (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/9045.m3u8
+#EXTINF:-1 tvg-id="livebox-9403" tvg-name="IN: Sony Ten 2 (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: Sony Ten 2 (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/9403.m3u8
+#EXTINF:-1 tvg-id="livebox-9452" tvg-name="Kand: ZEE Picchar (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="KANNADA | TV",Kand: ZEE Picchar (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/9452.m3u8
+#EXTINF:-1 tvg-id="livebox-23428" tvg-name="IN: MNX (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: MNX (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/23428.m3u8
+#EXTINF:-1 tvg-id="livebox-23795" tvg-name="IN: AAJTAK (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | NEWS",IN: AAJTAK (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/23795.m3u8
+#EXTINF:-1 tvg-id="livebox-23797" tvg-name="Telugu: GEMINI MOVIE (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: GEMINI MOVIE (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/23797.m3u8
+#EXTINF:-1 tvg-id="livebox-23796" tvg-name="Telugu: GEMINI MUSIC (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: GEMINI MUSIC (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/23796.m3u8
+#EXTINF:-1 tvg-id="livebox-23790" tvg-name="IN: INVESTIGATION DISCOVERY (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: INVESTIGATION DISCOVERY (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/23790.m3u8
+#EXTINF:-1 tvg-id="livebox-94499" tvg-name="IN: MTV Plus (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | MUSIC",IN: MTV Plus (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/94499.m3u8
+#EXTINF:-1 tvg-id="livebox-98842" tvg-name="IN: STAR MOVIE (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: STAR MOVIE (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98842.m3u8
+#EXTINF:-1 tvg-id="livebox-98843" tvg-name="IN: STAR MOVIE SELECT (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: STAR MOVIE SELECT (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98843.m3u8
+#EXTINF:-1 tvg-id="livebox-98846" tvg-name="IN: SONY PIX (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: SONY PIX (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98846.m3u8
+#EXTINF:-1 tvg-id="livebox-98847" tvg-name="IN: MN+ (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: MN+ (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98847.m3u8
+#EXTINF:-1 tvg-id="livebox-98849" tvg-name="IN: STAR PLUS (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: STAR PLUS (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98849.m3u8
+#EXTINF:-1 tvg-id="livebox-98850" tvg-name="IN: ZEETV (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: ZEETV (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98850.m3u8
+#EXTINF:-1 tvg-id="livebox-98851" tvg-name="IN: COLORS (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: COLORS (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98851.m3u8
+#EXTINF:-1 tvg-id="livebox-98852" tvg-name="IN: &TV (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: &TV (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98852.m3u8
+#EXTINF:-1 tvg-id="livebox-98853" tvg-name="IN: SONY SAB (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: SONY SAB (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98853.m3u8
+#EXTINF:-1 tvg-id="livebox-98854" tvg-name="IN: SONY (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: SONY (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98854.m3u8
+#EXTINF:-1 tvg-id="livebox-98855" tvg-name="IN: STAR BHARAT (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: STAR BHARAT (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98855.m3u8
+#EXTINF:-1 tvg-id="livebox-98856" tvg-name="IN: &PICTURE (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: &PICTURE (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98856.m3u8
+#EXTINF:-1 tvg-id="livebox-98857" tvg-name="IN: SONY MAX (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: SONY MAX (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98857.m3u8
+#EXTINF:-1 tvg-id="livebox-98858" tvg-name="IN: STAR GOLD (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: STAR GOLD (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98858.m3u8
+#EXTINF:-1 tvg-id="livebox-98859" tvg-name="IN: STAR GOLD SELECT (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: STAR GOLD SELECT (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98859.m3u8
+#EXTINF:-1 tvg-id="livebox-98860" tvg-name="IN: ZEE CINEMA (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: ZEE CINEMA (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98860.m3u8
+#EXTINF:-1 tvg-id="livebox-98861" tvg-name="IN: TEN 1 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: TEN 1 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98861.m3u8
+#EXTINF:-1 tvg-id="livebox-98871" tvg-name="IN: Sony BBC EARTH (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: Sony BBC EARTH (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98871.m3u8
+#EXTINF:-1 tvg-id="livebox-98872" tvg-name="IN: DISCOVERY (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: DISCOVERY (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98872.m3u8
+#EXTINF:-1 tvg-id="livebox-98873" tvg-name="IN: ANIMAL PLANET (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: ANIMAL PLANET (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98873.m3u8
+#EXTINF:-1 tvg-id="livebox-98874" tvg-name="IN: National GEO (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: National GEO (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98874.m3u8
+#EXTINF:-1 tvg-id="livebox-98875" tvg-name="IN: NAT Geo Wild (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: NAT Geo Wild (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98875.m3u8
+#EXTINF:-1 tvg-id="livebox-98877" tvg-name="IN: HISTORY TV (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | DOCUMENTARY",IN: HISTORY TV (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98877.m3u8
+#EXTINF:-1 tvg-id="livebox-98878" tvg-name="IN: TLC (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: TLC (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98878.m3u8
+#EXTINF:-1 tvg-id="livebox-98879" tvg-name="IN: Colors INFINITY (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: Colors INFINITY (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98879.m3u8
+#EXTINF:-1 tvg-id="livebox-98881" tvg-name="BD: ZEE BANGLA (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="BENGALI | TV",BD: ZEE BANGLA (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98881.m3u8
+#EXTINF:-1 tvg-id="livebox-98882" tvg-name="BD: COLORS BANGLA (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="BENGALI | TV",BD: COLORS BANGLA (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98882.m3u8
+#EXTINF:-1 tvg-id="livebox-98883" tvg-name="BD: STAR JALSHA (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="BENGALI | TV",BD: STAR JALSHA (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98883.m3u8
+#EXTINF:-1 tvg-id="livebox-23308" tvg-name="IN: EUROSPORTS (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: EUROSPORTS (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/23308.m3u8
+#EXTINF:-1 tvg-id="livebox-98885" tvg-name="Telugu: ETV (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: ETV (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98885.m3u8
+#EXTINF:-1 tvg-id="livebox-98886" tvg-name="Telugu: STAR-MAA (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: STAR-MAA (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98886.m3u8
+#EXTINF:-1 tvg-id="livebox-98887" tvg-name="Telugu: STAR-MAA-MOVIE (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: STAR-MAA-MOVIE (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98887.m3u8
+#EXTINF:-1 tvg-id="livebox-98890" tvg-name="Kannada: ZEE-KANNADA (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="KANNADA | TV",Kannada: ZEE-KANNADA (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98890.m3u8
+#EXTINF:-1 tvg-id="livebox-98892" tvg-name="Telugu: GEMINI (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: GEMINI (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98892.m3u8
+#EXTINF:-1 tvg-id="livebox-98894" tvg-name="Telugu: ZEE-TELUGU (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: ZEE-TELUGU (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98894.m3u8
+#EXTINF:-1 tvg-id="livebox-98896" tvg-name="Telugu: ZEE-CINEMALU (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TELUGU | TV",Telugu: ZEE-CINEMALU (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98896.m3u8
+#EXTINF:-1 tvg-id="livebox-98901" tvg-name="Kannada: STAR-SUVARNA (4k)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="KANNADA | TV",Kannada: STAR-SUVARNA (4k). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98901.m3u8
+#EXTINF:-1 tvg-id="livebox-98902" tvg-name="Marathi: STAR-PRAVAH (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MARATHI | TV",Marathi: STAR-PRAVAH (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98902.m3u8
+#EXTINF:-1 tvg-id="livebox-98903" tvg-name="Marathi: ZEE Marathi (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MARATHI | TV",Marathi: ZEE Marathi (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98903.m3u8
+#EXTINF:-1 tvg-id="livebox-98904" tvg-name="Marathi: ZEE TALKIES (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MARATHI | TV",Marathi: ZEE TALKIES (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98904.m3u8
+#EXTINF:-1 tvg-id="livebox-98905" tvg-name="MARATHI: COLORS MARATHI (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MARATHI | TV",MARATHI: COLORS MARATHI (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98905.m3u8
+#EXTINF:-1 tvg-id="livebox-98907" tvg-name="Kannada: COLORS_KANNADA (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="KANNADA | TV",Kannada: COLORS_KANNADA (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98907.m3u8
+#EXTINF:-1 tvg-id="livebox-98908" tvg-name="IN: Colors Cineplex (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | HINDI MOVIES",IN: Colors Cineplex (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98908.m3u8
+#EXTINF:-1 tvg-id="livebox-98862" tvg-name="IN: TEN 2 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: TEN 2 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98862.m3u8
+#EXTINF:-1 tvg-id="livebox-98863" tvg-name="IN: TEN 3 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: TEN 3 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98863.m3u8
+#EXTINF:-1 tvg-id="livebox-98864" tvg-name="IN: STAR SPORTS 1 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: STAR SPORTS 1 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98864.m3u8
+#EXTINF:-1 tvg-id="livebox-98865" tvg-name="IN: STAR SPORTS 2 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: STAR SPORTS 2 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98865.m3u8
+#EXTINF:-1 tvg-id="livebox-98866" tvg-name="IN: STAR SPORTS 1 HINDI (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: STAR SPORTS 1 HINDI (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98866.m3u8
+#EXTINF:-1 tvg-id="livebox-98867" tvg-name="IN: STAR SPORTS SELECT 1 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: STAR SPORTS SELECT 1 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98867.m3u8
+#EXTINF:-1 tvg-id="livebox-98868" tvg-name="IN: START SPORTS SELECT 2 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: START SPORTS SELECT 2 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98868.m3u8
+#EXTINF:-1 tvg-id="livebox-98870" tvg-name="IN: SONY TEN 5 (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | INDIA",IN: SONY TEN 5 (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98870.m3u8
+#EXTINF:-1 tvg-id="livebox-122181" tvg-name="UK: Sky Sports F1 (4K)" tvg-logo="https://b.top4top.io/p_247364akp1.png" group-title="SPORTS | F1 MOTOGP",UK: Sky Sports F1 (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122181.m3u8
+#EXTINF:-1 tvg-id="livebox-122408" tvg-name="UK || SKY SPORTS NEWS" tvg-logo="https://i.ibb.co/YBWQ2XMg/sky-news.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS NEWS [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122408.m3u8
+#EXTINF:-1 tvg-id="livebox-122409" tvg-name="UK || SKY SPORTS MAIN EVENT" tvg-logo="https://i.ibb.co/hFqWZn8V/sky-mainevent.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS MAIN EVENT [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122409.m3u8
+#EXTINF:-1 tvg-id="livebox-122410" tvg-name="UK || SKY SPORTS PREMIER LEAGUE" tvg-logo="https://i.ibb.co/yFfm6BsT/sky-pl.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS PREMIER LEAGUE [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122410.m3u8
+#EXTINF:-1 tvg-id="livebox-122411" tvg-name="UK || SKY SPORTS FOOTBALL" tvg-logo="https://i.ibb.co/BH2Y4Rhj/sky-football.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS FOOTBALL [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122411.m3u8
+#EXTINF:-1 tvg-id="livebox-122412" tvg-name="UK || SKY SPORTS CRICKET" tvg-logo="https://i.ibb.co/GvnHGbtm/sky-cricket.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS CRICKET [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122412.m3u8
+#EXTINF:-1 tvg-id="livebox-122413" tvg-name="UK || SKY SPORTS ACTION" tvg-logo="https://i.ibb.co/whnZLzHs/sky-action.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS ACTION [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122413.m3u8
+#EXTINF:-1 tvg-id="livebox-122414" tvg-name="UK || SKY SPORTS PLUS" tvg-logo="https://i.ibb.co/xq8cn9zX/sky-arena.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS PLUS [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122414.m3u8
+#EXTINF:-1 tvg-id="livebox-122415" tvg-name="UK || SKY SPORTS RACING" tvg-logo="https://i.ibb.co/sv3x4KtD/sky-racing.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS RACING [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122415.m3u8
+#EXTINF:-1 tvg-id="livebox-122416" tvg-name="UK || SKY SPORTS MIX" tvg-logo="https://i.ibb.co/qMJs58BY/sky-mix.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS MIX [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122416.m3u8
+#EXTINF:-1 tvg-id="livebox-122417" tvg-name="UK || SKY SPORTS GOLF" tvg-logo="https://i.ibb.co/R4C5VJFZ/sky-golf.png" group-title="SPORTS | SKY UK 4K",UK || SKY SPORTS GOLF [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/122417.m3u8
+#EXTINF:-1 tvg-id="livebox-138713" tvg-name="BEIN SPORTS English 1 (4k)" tvg-logo="http://starapk1.com/logo/football.png" group-title="SPORTS | FOOTBALL",BEIN SPORTS English 1 (4k) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/138713.m3u8
+#EXTINF:-1 tvg-id="livebox-148270" tvg-name="UK | LA LIGA TV (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | UK MIX",UK | LA LIGA TV (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/148270.m3u8
+#EXTINF:-1 tvg-id="livebox-152387" tvg-name="IN: Movies Now (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENGLISH MOVIES",IN: Movies Now (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/152387.m3u8
+#EXTINF:-1 tvg-id="livebox-155585" tvg-name="IN: TimesNow NavaBharat (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | NEWS",IN: TimesNow NavaBharat (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/155585.m3u8
+#EXTINF:-1 tvg-id="livebox-274141" tvg-name="beIN Sport English 1 4k" tvg-logo="" group-title="SPORTS | TENNIS",beIN Sport English 1 4k [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/274141.m3u8
+#EXTINF:-1 tvg-id="livebox-308947" tvg-name="MBC Wanasah 4K" tvg-logo="" group-title="MIDDLE EAST | MBC ARABIC",MBC Wanasah 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/308947.m3u8
+#EXTINF:-1 tvg-id="livebox-310644" tvg-name="MARATHI: SUN MARATHI (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MARATHI | TV",MARATHI: SUN MARATHI (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/310644.m3u8
+#EXTINF:-1 tvg-id="livebox-319261" tvg-name="News | Ar: Al Jazeera 4K ✦" tvg-logo="" group-title="MIDDLE EAST | ARABIC NEWS",News | Ar: Al Jazeera 4K ✦ [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/319261.m3u8
+#EXTINF:-1 tvg-id="livebox-333368" tvg-name="CRI: Star 4K" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="SPORTS | CRICKET",CRI: Star 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/333368.m3u8
+#EXTINF:-1 tvg-id="livebox-371444" tvg-name="IN: CNBC TV18 Prime (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="ENGLISH | NEWS",IN: CNBC TV18 Prime (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/371444.m3u8
+#EXTINF:-1 tvg-id="livebox-380446" tvg-name="IN: Zee Zest (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | ENTERTAINMENT",IN: Zee Zest (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/380446.m3u8
+#EXTINF:-1 tvg-id="livebox-384213" tvg-name="UK: SKY SORTS F1 (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="REAL 4K | 2160P",UK: SKY SORTS F1 (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/384213.m3u8
+#EXTINF:-1 tvg-id="livebox-384215" tvg-name="UK : SKY SPORTS MAIN EVENTS (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="REAL 4K | 2160P",UK : SKY SPORTS MAIN EVENTS (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/384215.m3u8
+#EXTINF:-1 tvg-id="livebox-384216" tvg-name="UK: SKY SPORTS 2 (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="REAL 4K | 2160P",UK: SKY SPORTS 2 (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/384216.m3u8
+#EXTINF:-1 tvg-id="livebox-384222" tvg-name="UK: SKY SPORTS 1 (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="REAL 4K | 2160P",UK: SKY SPORTS 1 (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/384222.m3u8
+#EXTINF:-1 tvg-id="livebox-581305" tvg-name="UHD ▎SKY SPORTS MAIN EVENT [UK]" tvg-logo="" group-title="REAL 4K | 2160P",UHD ▎SKY SPORTS MAIN EVENT [UK] [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/581305.m3u8
+#EXTINF:-1 tvg-id="livebox-581306" tvg-name="UHD ▎SKY SPORTS F1 [UK]" tvg-logo="" group-title="REAL 4K | 2160P",UHD ▎SKY SPORTS F1 [UK] [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/581306.m3u8
+#EXTINF:-1 tvg-id="livebox-581307" tvg-name="UHD ▎SKY SPORTS 1 [UK]" tvg-logo="" group-title="REAL 4K | 2160P",UHD ▎SKY SPORTS 1 [UK] [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/581307.m3u8
+#EXTINF:-1 tvg-id="livebox-319638" tvg-name="Qa| Al Jazeera 4K ✦" tvg-logo="" group-title="MIDDLE EAST | QATAR",Qa| Al Jazeera 4K ✦ [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/319638.m3u8
+#EXTINF:-1 tvg-id="livebox-605097" tvg-name="Thamanya 1 Sport 4K" tvg-logo="" group-title="SPORTS | ARABIC",Thamanya 1 Sport 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605097.m3u8
+#EXTINF:-1 tvg-id="livebox-605098" tvg-name="Thamanya 2 Sport 4K" tvg-logo="" group-title="SPORTS | ARABIC",Thamanya 2 Sport 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605098.m3u8
+#EXTINF:-1 tvg-id="livebox-605099" tvg-name="Thamanya 3 Sport 4K" tvg-logo="" group-title="SPORTS | ARABIC",Thamanya 3 Sport 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605099.m3u8
+#EXTINF:-1 tvg-id="livebox-605106" tvg-name="Shasha TV 4k" tvg-logo="" group-title="SPORTS | ARABIC",Shasha TV 4k [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605106.m3u8
+#EXTINF:-1 tvg-id="livebox-605107" tvg-name="Shasha TV 2 4K" tvg-logo="" group-title="SPORTS | ARABIC",Shasha TV 2 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605107.m3u8
+#EXTINF:-1 tvg-id="livebox-605112" tvg-name="Shahid Sport 1 4k" tvg-logo="" group-title="SPORTS | ARABIC",Shahid Sport 1 4k [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605112.m3u8
+#EXTINF:-1 tvg-id="livebox-605115" tvg-name="Shahid Sport 2 4K" tvg-logo="" group-title="SPORTS | ARABIC",Shahid Sport 2 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605115.m3u8
+#EXTINF:-1 tvg-id="livebox-605126" tvg-name="AD Sport Asia 1 4K" tvg-logo="" group-title="SPORTS | ARABIC",AD Sport Asia 1 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605126.m3u8
+#EXTINF:-1 tvg-id="livebox-605127" tvg-name="AD Sport Asia 2 4K" tvg-logo="" group-title="SPORTS | ARABIC",AD Sport Asia 2 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/605127.m3u8
+#EXTINF:-1 tvg-id="livebox-638009" tvg-name="NEPAL:  Zee Nepal 4K" tvg-logo="" group-title="ASIA | NEPAL",NEPAL:  Zee Nepal 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/638009.m3u8
+#EXTINF:-1 tvg-id="livebox-652310" tvg-name="beIN SPORTS 4K 1" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS 4K 1 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652310.m3u8
+#EXTINF:-1 tvg-id="livebox-652311" tvg-name="beIN SPORTS  4K 2" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS  4K 2 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652311.m3u8
+#EXTINF:-1 tvg-id="livebox-652312" tvg-name="beIN SPORTS  4K 3" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS  4K 3 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652312.m3u8
+#EXTINF:-1 tvg-id="livebox-652313" tvg-name="beIN SPORTS 4K 4" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS 4K 4 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652313.m3u8
+#EXTINF:-1 tvg-id="livebox-652314" tvg-name="beIN SPORTS 4K 5" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS 4K 5 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652314.m3u8
+#EXTINF:-1 tvg-id="livebox-652315" tvg-name="beIN SPORTS 4K 6" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS 4K 6 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652315.m3u8
+#EXTINF:-1 tvg-id="livebox-652316" tvg-name="beIN SPORTS 4K 7" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS 4K 7 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652316.m3u8
+#EXTINF:-1 tvg-id="livebox-652317" tvg-name="beIN SPORTS 4K 8" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS 4K 8 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652317.m3u8
+#EXTINF:-1 tvg-id="livebox-652318" tvg-name="beIN SPORTS 4K 9" tvg-logo="" group-title="SPORTS | BEIN",beIN SPORTS 4K 9 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652318.m3u8
+#EXTINF:-1 tvg-id="livebox-652319" tvg-name="beIN Sport English 2 4k" tvg-logo="" group-title="SPORTS | BEIN",beIN Sport English 2 4k [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652319.m3u8
+#EXTINF:-1 tvg-id="livebox-652320" tvg-name="beIN Sport French 4k 1" tvg-logo="" group-title="SPORTS | BEIN",beIN Sport French 4k 1 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652320.m3u8
+#EXTINF:-1 tvg-id="livebox-652321" tvg-name="beIN Sport French 4k 2" tvg-logo="" group-title="SPORTS | BEIN",beIN Sport French 4k 2 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652321.m3u8
+#EXTINF:-1 tvg-id="livebox-652322" tvg-name="Bein Sports Global 4K" tvg-logo="" group-title="SPORTS | BEIN",Bein Sports Global 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652322.m3u8
+#EXTINF:-1 tvg-id="livebox-652323" tvg-name="Bein Xtra 4K 1" tvg-logo="" group-title="SPORTS | BEIN",Bein Xtra 4K 1 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652323.m3u8
+#EXTINF:-1 tvg-id="livebox-652324" tvg-name="Bein Xtra 4K 2" tvg-logo="" group-title="SPORTS | BEIN",Bein Xtra 4K 2 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652324.m3u8
+#EXTINF:-1 tvg-id="livebox-652325" tvg-name="beIN Xtra 4K  3" tvg-logo="" group-title="SPORTS | BEIN",beIN Xtra 4K  3 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652325.m3u8
+#EXTINF:-1 tvg-id="livebox-652326" tvg-name="Bein Xtra 4K 5" tvg-logo="" group-title="SPORTS | BEIN",Bein Xtra 4K 5 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652326.m3u8
+#EXTINF:-1 tvg-id="livebox-652327" tvg-name="Bein Xtra 4K 6" tvg-logo="" group-title="SPORTS | BEIN",Bein Xtra 4K 6 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652327.m3u8
+#EXTINF:-1 tvg-id="livebox-652328" tvg-name="Bein Xtra 4K 4" tvg-logo="" group-title="SPORTS | BEIN",Bein Xtra 4K 4 [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652328.m3u8
+#EXTINF:-1 tvg-id="livebox-652329" tvg-name="Bein Sport AFC 3 4K" tvg-logo="" group-title="SPORTS | BEIN",Bein Sport AFC 3 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652329.m3u8
+#EXTINF:-1 tvg-id="livebox-652330" tvg-name="Bein Sport AFC 4 4K" tvg-logo="" group-title="SPORTS | BEIN",Bein Sport AFC 4 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652330.m3u8
+#EXTINF:-1 tvg-id="livebox-652331" tvg-name="Bein Sport AFC 5 4K" tvg-logo="" group-title="SPORTS | BEIN",Bein Sport AFC 5 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652331.m3u8
+#EXTINF:-1 tvg-id="livebox-652332" tvg-name="Bein Sport NBA 4K" tvg-logo="" group-title="SPORTS | BEIN",Bein Sport NBA 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652332.m3u8
+#EXTINF:-1 tvg-id="livebox-652411" tvg-name="BeIN Alkass 1 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 1 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652411.m3u8
+#EXTINF:-1 tvg-id="livebox-652412" tvg-name="BeIN Alkass 2 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 2 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652412.m3u8
+#EXTINF:-1 tvg-id="livebox-652413" tvg-name="BeIN Alkass 3 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 3 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652413.m3u8
+#EXTINF:-1 tvg-id="livebox-652414" tvg-name="BeIN Alkass 4 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 4 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652414.m3u8
+#EXTINF:-1 tvg-id="livebox-652415" tvg-name="BeIN Alkass 5 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 5 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652415.m3u8
+#EXTINF:-1 tvg-id="livebox-652416" tvg-name="BeIN Alkass 6 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 6 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652416.m3u8
+#EXTINF:-1 tvg-id="livebox-652417" tvg-name="BeIN Alkass 7 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 7 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652417.m3u8
+#EXTINF:-1 tvg-id="livebox-652418" tvg-name="BeIN Alkass 8 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 8 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652418.m3u8
+#EXTINF:-1 tvg-id="livebox-652419" tvg-name="BeIN Alkass 9 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 9 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652419.m3u8
+#EXTINF:-1 tvg-id="livebox-652420" tvg-name="BeIN Alkass 10 4K" tvg-logo="" group-title="SPORTS | BEIN",BeIN Alkass 10 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/652420.m3u8
+#EXTINF:-1 tvg-id="livebox-676385" tvg-name="beIN Sport English 1 4k." tvg-logo="" group-title="SPORTS | BEIN",beIN Sport English 1 4k. [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/676385.m3u8
+#EXTINF:-1 tvg-id="livebox-688284" tvg-name="UHD ▎SKY SPORT BUNDESLIGA [DE]" tvg-logo="" group-title="REAL 4K | 2160P",UHD ▎SKY SPORT BUNDESLIGA [DE] [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/688284.m3u8
+#EXTINF:-1 tvg-id="livebox-688309" tvg-name="UHD ▎ELEVEN SPORTS 1 [PT]" tvg-logo="" group-title="REAL 4K | 2160P",UHD ▎ELEVEN SPORTS 1 [PT] [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/688309.m3u8
+#EXTINF:-1 tvg-id="livebox-177842" tvg-name="MAL | ASIANET MOVIES 4K" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="MALAYALAM | MOVIES",MAL | ASIANET MOVIES 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/177842.m3u8
+#EXTINF:-1 tvg-id="livebox-181966" tvg-name="TAMIL: ZEE THIRAI (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | MOVIES",TAMIL: ZEE THIRAI (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/181966.m3u8
+#EXTINF:-1 tvg-id="livebox-1614" tvg-name="TM: VIJAY SUPER (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | MOVIES",TM: VIJAY SUPER (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/1614.m3u8
+#EXTINF:-1 tvg-id="livebox-98893" tvg-name="Tamil: KTV (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="TAMIL | MOVIES",Tamil: KTV (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98893.m3u8
+#EXTINF:-1 tvg-id="livebox-19741" tvg-name="IN: Disney Channel (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | KIDS",IN: Disney Channel (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/19741.m3u8
+#EXTINF:-1 tvg-id="livebox-20925" tvg-name="IN: DISNEY INTERNATIONAL (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | KIDS",IN: DISNEY INTERNATIONAL (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/20925.m3u8
+#EXTINF:-1 tvg-id="livebox-98880" tvg-name="IN: NICK (4K)." tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | KIDS",IN: NICK (4K). [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/98880.m3u8
+#EXTINF:-1 tvg-id="livebox-117177" tvg-name="IN: CN HD + (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="INDIA | KIDS",IN: CN HD + (4K) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/117177.m3u8
+#EXTINF:-1 tvg-id="livebox-814463" tvg-name="US (MAX 045) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 09:00:00)" tvg-logo="" group-title="SPORTS | MAX",US (MAX 045) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 09:00:00) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/814463.m3u8
+#EXTINF:-1 tvg-id="livebox-814487" tvg-name="US (MAX 069) | Men | Chongzuo – Chongzuo (149.4km): Tour of Guangxi | Stage 1  (2026-10-13 04:00:00)" tvg-logo="" group-title="SPORTS | MAX",US (MAX 069) | Men | Chongzuo – Chongzuo (149.4km): Tour of Guangxi | Stage 1  (2026-10-13 04:00:00) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/814487.m3u8
+#EXTINF:-1 tvg-id="livebox-816014" tvg-name="UK (MAX 029) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 13:00:00)" tvg-logo="" group-title="SPORTS | UK (MAX)",UK (MAX 029) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 13:00:00) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/816014.m3u8
+#EXTINF:-1 tvg-id="livebox-816015" tvg-name="UK (MAX 030) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 13:00:05)" tvg-logo="" group-title="SPORTS | UK (MAX)",UK (MAX 030) | Men | Legnano (174km): Coppa Bernocchi (2026-10-05 13:00:05) [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/816015.m3u8
+#EXTINF:-1 tvg-id="livebox-817827" tvg-name="NZ| SKY SPORTS 1 4K" tvg-logo="" group-title="REAL 4K | 2160P",NZ| SKY SPORTS 1 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/817827.m3u8
+#EXTINF:-1 tvg-id="livebox-817828" tvg-name="MY| Love Nature 4K" tvg-logo="" group-title="REAL 4K | 2160P",MY| Love Nature 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/817828.m3u8
+#EXTINF:-1 tvg-id="livebox-817835" tvg-name="PL-M| Eleven Sports 1 4K" tvg-logo="" group-title="REAL 4K | 2160P",PL-M| Eleven Sports 1 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/817835.m3u8
+#EXTINF:-1 tvg-id="livebox-817838" tvg-name="PL-M| Travel XP 4K" tvg-logo="" group-title="REAL 4K | 2160P",PL-M| Travel XP 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/817838.m3u8
+#EXTINF:-1 tvg-id="livebox-817845" tvg-name="CA| SPORTSNET 4K" tvg-logo="" group-title="REAL 4K | 2160P",CA| SPORTSNET 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/817845.m3u8
+#EXTINF:-1 tvg-id="livebox-817846" tvg-name="CA| SPORTSNET ONE 4K" tvg-logo="" group-title="REAL 4K | 2160P",CA| SPORTSNET ONE 4K [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/817846.m3u8
+#EXTINF:-1 tvg-id="livebox-817847" tvg-name="CA| Stingray Naturescape 4k" tvg-logo="" group-title="REAL 4K | 2160P",CA| Stingray Naturescape 4k [4K UHD (2160p)]
+http://livebox.pro/live/civic2/civic2/817847.m3u8
+#EXTINF:-1 tvg-id="1354" tvg-name="Zee Telugu HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTeluguHD.png" group-title="Telugu",Zee Telugu HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1354
+#EXTINF:-1 tvg-id="1363" tvg-name="Zee Cinemalu HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeCinemaluHD.png" group-title="Telugu",Zee Cinemalu HD
+https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1363
+#EXTINF:-1 tvg-id="IndiaTVAapKiAdalat.in@SD" tvg-name="India TV Aap Ki Adalat (1080p)" tvg-logo="https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA" group-title="Documentary",India TV Aap Ki Adalat (1080p)
+https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
+#EXTINF:-1 tvg-id="SonySportsTen4.in@Kannada" tvg-name="Sony Sports Ten 4 Kannada (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/SonyTen4Kan.png" group-title="Sports",Sony Sports Ten 4 Kannada (576p)
+http://103.151.60.162:2122/play/a021/index.m3u8?hls
+#EXTINF:-1 tvg-id="Travelxp.in@4KHDR" tvg-name="Travelxp 4K HDR (2160p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png" group-title="Travel",Travelxp 4K HDR (2160p)
+https://deltatesttatasky.akamaized.net/out/i/968284.m3u8
+#EXTINF:-1 tvg-id="Zee24Kalak.in@SD" tvg-name="Zee 24 Kalak (720p)" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00230P1R.png?lock=720x540" group-title="News",Zee 24 Kalak (720p)
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8

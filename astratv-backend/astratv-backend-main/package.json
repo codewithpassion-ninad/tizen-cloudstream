@@ -1,0 +1,33 @@
+{
+  "name": "astratv-iptv-player",
+  "version": "1.0.0",
+  "description": "Premium TiviMate style IPTV player for Android TV with 2D EPG, instant zapping, and multi-view",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node run.js",
+    "desktop": "node run.js",
+    "server": "node server.js",
+    "verify:fhd": "node auto_fhd_verifier.js",
+    "build:apk": "npx @capacitor/cli add android && npx @capacitor/cli sync && npx @capacitor/cli open android"
+  },
+  "keywords": [
+    "iptv",
+    "tivimate",
+    "android-tv",
+    "epg",
+    "media3",
+    "exoplayer",
+    "xtream-codes",
+    "multiview"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.5.3",
+    "@capacitor/core": "^8.5.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.5.3"
+  }
+}

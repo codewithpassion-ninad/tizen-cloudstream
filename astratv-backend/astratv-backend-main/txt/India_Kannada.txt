@@ -1,0 +1,97 @@
+Aastha Kannada (480p),https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8
+Asianet Suvarna News (1080p) [Not 24/7],https://asianetnews.vgcdn.net/vglive-sk-335835/playlist.m3u8
+Ayush TV (576p),http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8
+Bhakthi Siri (576p),https://mumbai-edge.smartplaytv.in/Bhakthisiri/index.m3u8
+Cartoon Network (India) (720p),https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8
+Cartoon Network HD+ (720p),https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8
+Colors Kannada HD (1080i),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
+Colors Super (396p),https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+DD Chandana (504p),https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
+DD Sports (720p),https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
+Discovery Channel (India) (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8
+Discovery Channel (India) HD (720p),https://drk6xq0vhn.gpcdn.net/live/discovery_hd_abr/index.m3u8
+ETV Bal Bharat (576p),http://103.185.24.134:3001/ETV-BAL-BHARAT/index.m3u8
+Guarantee News (1080p),https://guaranteenews.in:8443/live/gnews/index.m3u8
+National Geographic (India) (576p),http://main.light-ott.net:80/play/live.php?mac=00:1A:79:17:28:41&stream=373017&extension=ts&play_token=zCaGy5dtla
+National Geographic (India) HD (1080p),http://103.185.24.134:3001/NATGEO-HD/index.m3u8
+National Geographic Wild (India) HD (1080p),http://103.185.24.134:3001/NATGEO-WILD-HD/index.m3u8
+News 1st (576p),https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
+News18 Kannada (1080p),https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8
+Nickelodeon (India) (576p),http://103.185.24.134:3001/NICK/index.m3u8
+NKR TV Kannada (1080p),https://stream.ottlive.co.in/nkrtv/index.m3u8
+Power TV (India) (576p),https://powertvkannada.com/hls/stream.m3u8
+Public Movies (576p),https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8
+Public Music (576p),https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8
+Public TV (720p),https://cdn.pishow.tv/ott/live/439/master.m3u8
+Raj Musix Kannada (576p),https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
+Raj News Kannada (576p),https://mumt03.tangotv.in/Dsly5z3HRAJNEWSKANDA/index.m3u8
+Republic Kannada (720p),https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
+Sankara TV (576p),https://mumt05.tangotv.in/87NeALx2SRISANKARA/index.m3u8
+Siri Kannada (576p),https://mumt03.tangotv.in/Dsly5z3HSIRIKANNADA/index.m3u8
+Siri Kannada All Time (576p),https://mumt07.tangotv.in/zHjX9OFlSIRIKANNADAALLTIME/index.m3u8
+Sonic (576p),http://103.185.24.134:3001/SONIC/index.m3u8
+Sony Sports Ten 4 Kannada (576p),http://103.151.60.162:2122/play/a021/index.m3u8?hls
+Sony Yay! (576p),http://103.165.93.31:8095/sonyYay/index.m3u8
+Star Sports 1 (576p),http://103.151.60.162:2122/play/a01a/index.m3u8?hls
+Suvarna News SD (576p),https://streams.tangotv.in/SUVARNANEWS/ORIGIN/index.m3u8
+SVBC 3 (720p),https://player.mslivestream.net/svbc/2e628d7e1b65d31254fd7705ff7ee64d.sdp/playlist.m3u8
+TV5 Kannada (576p),https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8
+TV9 Kannada (576p),https://streams.tangotv.in/TV9KANNADA/ORIGIN/index.m3u8
+Zee Kannada HD (1080p),https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+Zee Kannada News (720p),https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
+Star Sports 1 Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1650
+Star Sports 2 Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1122
+Suvarna HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=370
+Chintu TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=555
+TV9 Karnataka,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=619
+Suvarna News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=626
+Raj News Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=651
+News18 Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=653
+Sun Udaya Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=678
+Zee Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=689
+DD9 chandana (kannada),https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=713
+Sun Udaya Comedy,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=733
+Raj Music Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=743
+Sun Udaya Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=744
+Colors Kannada HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=757
+Public Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=773
+Public TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=778
+Colors Super,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=785
+Sri Sankara,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=829
+Sun Udaya HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=901
+R.Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=923
+TV 5 Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=956
+Ayush TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1075
+Suvarna,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1117
+Suvarna Plus,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1140
+Sonic Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1243
+Nick Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1244
+Aastha Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1256
+Zee Kannada HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1362
+Colors Kannada SD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1370
+News First,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1555
+Colors Kannada Cinema,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1632
+Public Movies,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1633
+Siri Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1634
+Zee Power HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1746
+Nakshatra Digital TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2253
+Zee Kannada News,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2742
+Power TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2743
+SONY YAY Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3420
+Discovery Kids Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3433
+News18 Kannada.,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1509
+Pogo Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3032
+Cartoon Network Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3035
+Janataa TV Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3352
+Discovery Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3429
+Discovery HD Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3432
+Cartoon Network HD+ Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3455
+R Maxx Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3504
+E News,http://account10.livebox.co.in/enewstvnoonechannelomsairamhls/live.m3u8
+DD Chandana,https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/3829f99b-4951-4a9d-98c1-dbc3acfe5193/2.m3u8
+Tv9 Kannada,https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9kanmo6oiq/liveabr/playlist.m3u8
+SVBC Kannada,https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/index.m3u8
+JK Tv,http://account18.livebox.co.in/jktvkannadahls/live.m3u8
+Sathyam Tv Kannada,http://account31.livebox.co.in/satyamtvhls/live.m3u8
+Tv5 Kannada,https://segment.yuppcdn.net/050522/tv5kannada/playlist.m3u8
+Nam City Plus,https://guru.shashwatha.com/hls/live/namcityplus.m3u8

@@ -1,0 +1,14 @@
+NASA TV Live 4K/FHD,https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+Animal Planet (India) (720p),https://drk6xq0vhn.gpcdn.net/live/animal_planet_sd_abr/index.m3u8
+Animal Planet (India) HD (720p),https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd_abr/index.m3u8
+DocuBay TV (1080p),https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
+Epic Crimes (1080p),https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
+History TV18 (576p),http://103.151.60.162:2122/play/a00y/index.m3u8?hls
+India TV Aap Ki Adalat (1080p),https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
+Investigation Discovery (India) (720p),https://drk6xq0vhn.gpcdn.net/live/id_hd_abr/index.m3u8
+INWILD (1080p),https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
+National Geographic (India) (576p),http://main.light-ott.net:80/play/live.php?mac=00:1A:79:17:28:41&stream=373017&extension=ts&play_token=zCaGy5dtla
+National Geographic (India) HD (1080p),http://103.185.24.134:3001/NATGEO-HD/index.m3u8
+National Geographic Wild (India) HD (1080p),http://103.185.24.134:3001/NATGEO-WILD-HD/index.m3u8
+Safari TV (576p),https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
+Sony BBC Earth HD (1080p),http://103.185.24.134:3001/SONY-BBC/index.m3u8

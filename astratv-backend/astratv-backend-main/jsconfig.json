@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "None",
+    "checkJs": false,
+    "allowJs": true,
+    "lib": ["DOM", "DOM.Iterable", "ES2022"]
+  },
+  "include": [
+    "js/**/*",
+    "server.js"
+  ],
+  "exclude": [
+    "node_modules",
+    "android-tv-native"
+  ]
+}

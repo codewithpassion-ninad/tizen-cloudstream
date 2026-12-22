@@ -1,0 +1,23 @@
+{
+  "name": "cloudstream-tizen-app",
+  "version": "3.1.0",
+  "private": true,
+  "description": "CloudStream Universal Entertainment Hub - Samsung Tizen 5.5 TV App",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node build.mjs",
+    "test": "node tests/run-tests.mjs"
+  },
+  "dependencies": {
+    "preact": "^10.24.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.8",
+    "@babel/plugin-transform-react-jsx": "^7.25.7",
+    "@babel/preset-env": "^7.25.8",
+    "@babel/preset-typescript": "^7.25.7",
+    "@types/node": "^20.16.11",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3"
+  }
+}

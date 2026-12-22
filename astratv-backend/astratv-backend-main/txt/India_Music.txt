@@ -1,0 +1,102 @@
+9X Jhakaas HD,https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+9X Jalwa HD,https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+9X Tashan HD,https://amg01281-9xmediapvtltd-9xtashan-samsungin-xz1sd.amagi.tv/playlist/amg01281-9xmediapvtltd-9xtashan-samsungin/playlist.m3u8
+B4U Music HD,https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
+ETV Music HD,https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
+Epic Music,https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8
+Raj Music Telugu,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=737
+Sun Gemini Music HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=898
+Maa Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1129
+Hare Krsna Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1193
+Raj Music Malayalam,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=739
+Sun Surya Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=747
+B4U Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=183
+MTV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=248
+Music India,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=250
+9X Jalwa,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=440
+Zing,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=585
+9XM,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=587
+E 24,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=591
+ZOOM,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=592
+MTV HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1145
+Insync,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1286
+SongDew TV,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1411
+Haryana Beats,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1694
+RS Bharat,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2063
+Merchant Records,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2064
+Desi Music Station,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2252
+Saga Music Haryanvi,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2751
+YRF Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2753
+Oye Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2936
+Sun Music HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=895
+Dhoom Music Bangla,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3006
+Raj Music Kannada,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=743
+Sun Udaya Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=744
+Public Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=773
+mh1 (Music),https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=742
+Only Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=903
+PTC Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1189
+7X Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=1871
+Saga Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=2750
+Tarang Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=751
+Movie Music by Stingray,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3288
+ZB Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=3319
+Sun Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=194410
+Surya Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=194338
+Udaya Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=194401
+Gemini Music HD,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=194393
+Gemini Music,https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=194395
+7S Music (576p),https://cdn.pishow.tv/ott/live/1257/master.m3u8
+9XM (1080p),https://9xjio.wiseplayout.com/9XM/master.m3u8
+Aaryaa TV (1080p),https://stream.ottlive.co.in/aryatvtamil/index.m3u8
+Balle Balle (576p),https://streams.tangotv.in/BALLEBALLE/ORIGIN/index.m3u8
+Balle Balle HD (720p),https://mcncdndigital.com/balleballetv/index.m3u8
+Boogle Bollywood (720p),https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+Deewana HD (540p),https://live20.bozztv.com/giatvplayout7/giatv-209592/index.m3u8
+Dhamaal (576p),http://107.167.16.138/dhamaal/index.m3u8?token=test
+Dhool TV (576p),https://d1msejlow1t3l4.cloudfront.net/fta/subhartitv/playlist.m3u8
+Dhoom Music (720p),https://cdn.pishow.tv/ott/live/1456/master.m3u8
+Epic Music Digital (1080p),https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
+ETV Beats (1080p),https://jmp2.uk/stvp-IN4900002RV
+ETV Music (1080p),https://mumbai-edge.smartplaytv.in/ETVABHIRUCHI/index.m3u8
+Insync (576p),https://mumt04.tangotv.in/m18aqlK4INSYNC/index.m3u8
+Isai Aruvi (396p),https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
+Kalika TV (576p),http://server.applelive.in/kalikatv/kalikatv.m3u8
+Mastiii (576p),https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+Mh 1 Music (720p),https://livestream.jswk.online/playlisttest/live/playlist.m3u8
+Music India (576p),https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
+NH BollyRaga (1080p),https://jmp2.uk/stvp-IN460001373
+Orange Bangla TV (720p),https://cdn.pishow.tv/ott/live/1499/master.m3u8
+Peppers TV (751p),https://cdn.pishow.tv/ott/live/1383/master.m3u8
+PTC Chakde (720p),https://cdn.pishow.tv/ott/live/449/master.m3u8
+PTC Music (720p),https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
+Public Music (576p),https://mumt04.tangotv.in/m18aqlK4PUBLICMUSIC/index.m3u8
+Punjabi Hits (1080p),https://stream.ottlive.co.in/punjabihits/index.m3u8
+Qello Concerts by Stingray (1080p),https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+Raj Musix Kannada (576p),https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
+Raj Musix Malayalam (576p),https://cdn.pishow.tv/ott/live/1073/master.m3u8
+Raj Musix Tamil (1080p),https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/Raj_Musix/master_1.m3u8
+Raj Musix Telugu (720p),https://cdn.pishow.tv/ott/live/1213/master.m3u8
+Sana Plus (1080p),https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
+Sangeet Bangla (720p),https://cdn.pishow.tv/ott/live/1143/master.m3u8
+Sangeet Bhojpuri (576p),https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8
+Sangeet Marathi (720p),https://cdn.pishow.tv/ott/live/1229/master.m3u8
+Songdew TV (396p),https://yuppnimrestreammum.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+Steelbird Music (720p) [Not 24/7],https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
+Stingray Classic Rock (1080p),https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+Stingray DJAZZ (1080p),https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+Stingray Easy Listening (1080p),https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
+Stingray Naturescape (1080p),https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+Stingray The Spa (1080p),https://lotus.stingray.com/manifest/ose-122ads-montreal/samsungtvplus/master.m3u8
+Stingray Today's K-Pop (1080p),https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
+Tabbar Hits (1080p),https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e11b0319-52e8-4190-ab03-3931cc68eac9/index.m3u8
+Tarang Music (720p),https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
+Ultimate TV (1080p),https://stream.ottlive.co.in/utvtamil/index.m3u8
+Vaanavil TV (720p),https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
+YET Max (720p),https://live.yettelevision.com:5443/LiveApp/streams/yettv2.m3u8
+YRF Music (1080p),https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+YRF Music Nepal,https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
+ZB Music (720p),https://server.zillarbarta.com/zbmusic/index.m3u8
+Zing! (576p),http://107.167.16.138/zing/index.m3u8?token=test
+Zoom (India) (720p),https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+Zoom (India) Nepal (720p),https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
