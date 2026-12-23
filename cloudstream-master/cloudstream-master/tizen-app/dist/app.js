@@ -912,6 +912,14 @@
         parts: (env.data.parts || []).map(mapV4ItemToCard)
       };
     }
+    async getLiveChannelsV4(group) {
+      const url = "/api/v4/live/channels" + (group ? "?group=" + encodeURIComponent(group) : "");
+      const env = await this.request(url);
+      return env.data || {
+        groups: [],
+        channels: []
+      };
+    }
     async getTitleSourcesV4(canonicalId) {
       const env = await this.request("/api/v4/titles/" + encodeURIComponent(canonicalId) + "/sources");
       return (env.data || []).map(s3 => ({
@@ -3301,6 +3309,12 @@
   }
 
   // src/components/BrowseView.tsx
+  function formatClockTime(epochMs) {
+    const d3 = new Date(epochMs);
+    const hh = d3.getHours();
+    const mm = d3.getMinutes();
+    return (hh < 10 ? "0" : "") + hh + ":" + (mm < 10 ? "0" : "") + mm;
+  }
   var MOVIE_GENRES = ["", "Action", "Comedy", "Drama", "Sci-Fi", "Documentary"];
   var SERIES_GENRES = ["", "Drama", "Comedy", "Action", "Sci-Fi", "Documentary"];
   var ANIME_GENRES = ["", "Action", "Adventure", "Fantasy", "Comedy", "Sci-Fi", "Drama"];
@@ -3328,6 +3342,7 @@
       region,
       health,
       onSelectTitle,
+      onPlayLiveChannel,
       onOpenSettings
     } = props;
     const [genre, setGenre] = d2("");
@@ -3336,12 +3351,28 @@
     const [showMoreFilters, setShowMoreFilters] = d2(false);
     const [page, setPage] = d2(1);
     const [items, setItems] = d2([]);
+    const [liveGroups, setLiveGroups] = d2([]);
+    const [liveChannels, setLiveChannels] = d2([]);
+    const [selectedLiveGroup, setSelectedLiveGroup] = d2("");
     const [hasMore, setHasMore] = d2(false);
     const [loading, setLoading] = d2(false);
     const [error, setError] = d2(null);
-    const loadBrowse = q2((targetPage, targetGenre, targetYear, targetProvider) => {
+    const loadBrowse = q2((targetPage, targetGenre, targetYear, targetProvider, targetLiveGroup = "") => {
       setLoading(true);
       setError(null);
+      if (mediaType === "LIVE") {
+        apiClient.getLiveChannelsV4(targetLiveGroup || void 0).then(res => {
+          setLiveGroups(res.groups || []);
+          setLiveChannels(res.channels || []);
+          setItems([]);
+          setHasMore(false);
+          setLoading(false);
+        }).catch(err => {
+          setError(err instanceof Error ? err.message : String(err));
+          setLoading(false);
+        });
+        return;
+      }
       apiClient.browseV4({
         type: mediaType,
         genre: targetGenre,
@@ -3363,9 +3394,10 @@
       setGenre("");
       setYear("");
       setProviderId("");
+      setSelectedLiveGroup("");
       setShowMoreFilters(false);
       setPage(1);
-      loadBrowse(1, "", "", "");
+      loadBrowse(1, "", "", "", "");
     }, [mediaType, region, loadBrowse]);
     const enabledProviders = health && health.providers ? health.providers.filter(p3 => p3.enabled && String(p3.kind || "").toUpperCase() !== "METADATA") : [];
     const isLive = mediaType === "LIVE";
@@ -3394,11 +3426,31 @@
     }, showMoreFilters ? "Hide Filters" : "Filters") : null, /* @__PURE__ */k("button", {
       type: "button",
       class: "focusable secondary-btn btn-with-icon",
-      onClick: () => loadBrowse(page, genre, year, providerId)
+      onClick: () => loadBrowse(page, genre, year, providerId, selectedLiveGroup)
     }, /* @__PURE__ */k(Icon, {
       name: "refresh",
       size: 18
-    }), /* @__PURE__ */k("span", null, "Refresh")))), !isLive ? /* @__PURE__ */k("div", {
+    }), /* @__PURE__ */k("span", null, "Refresh")))), isLive && liveGroups.length > 0 ? /* @__PURE__ */k("div", {
+      class: "filter-bar"
+    }, /* @__PURE__ */k("div", {
+      class: "chip-row",
+      "aria-label": "Live channel categories"
+    }, /* @__PURE__ */k("button", {
+      type: "button",
+      class: "focusable chip-btn" + (selectedLiveGroup === "" ? " selected" : ""),
+      onClick: () => {
+        setSelectedLiveGroup("");
+        loadBrowse(1, "", "", "", "");
+      }
+    }, "All Channels"), liveGroups.map(grp => /* @__PURE__ */k("button", {
+      key: grp,
+      type: "button",
+      class: "focusable chip-btn" + (selectedLiveGroup === grp ? " selected" : ""),
+      onClick: () => {
+        setSelectedLiveGroup(grp);
+        loadBrowse(1, "", "", "", grp);
+      }
+    }, grp)))) : null, !isLive ? /* @__PURE__ */k("div", {
       class: "filter-bar"
     }, /* @__PURE__ */k("div", {
       class: "chip-row",
@@ -3475,7 +3527,7 @@
       class: "skeleton-line skeleton-shimmer"
     }), /* @__PURE__ */k("div", {
       class: "skeleton-line short skeleton-shimmer"
-    })))) : null, !loading && !error && items.length === 0 ? /* @__PURE__ */k("div", {
+    })))) : null, !loading && !error && (isLive && liveChannels.length === 0 || !isLive && items.length === 0) ? /* @__PURE__ */k("div", {
       class: "empty-state-card empty-state-rich"
     }, /* @__PURE__ */k("div", {
       class: "empty-icon-circle",
@@ -3500,7 +3552,55 @@
       type: "button",
       class: "focusable secondary-btn",
       onClick: onOpenSettings
-    }, "Server Settings"))) : null, !loading && !error && items.length > 0 ? /* @__PURE__ */k("div", null, /* @__PURE__ */k("div", {
+    }, "Server Settings"))) : null, !loading && !error && isLive && liveChannels.length > 0 ? /* @__PURE__ */k("div", {
+      class: "live-channel-grid"
+    }, liveChannels.map(ch => /* @__PURE__ */k("button", {
+      key: ch.canonicalId,
+      type: "button",
+      class: "focusable live-channel-card",
+      onClick: () => {
+        if (onPlayLiveChannel) {
+          onPlayLiveChannel(ch, liveChannels);
+        } else {
+          onSelectTitle(ch.canonicalId);
+        }
+      }
+    }, /* @__PURE__ */k("div", {
+      class: "live-channel-top"
+    }, /* @__PURE__ */k("div", {
+      class: "live-channel-logo-wrap"
+    }, ch.logoUrl ? /* @__PURE__ */k("img", {
+      src: ch.logoUrl,
+      alt: ch.name,
+      class: "live-channel-logo"
+    }) : /* @__PURE__ */k(Icon, {
+      name: "live",
+      size: 24
+    })), /* @__PURE__ */k("div", {
+      class: "live-channel-meta"
+    }, /* @__PURE__ */k("div", {
+      class: "live-channel-badges"
+    }, /* @__PURE__ */k("span", {
+      class: "live-pill"
+    }, "LIVE"), /* @__PURE__ */k("span", {
+      class: "live-group-pill"
+    }, ch.group)), /* @__PURE__ */k("div", {
+      class: "live-channel-name"
+    }, ch.name))), /* @__PURE__ */k("div", {
+      class: "live-epg-block"
+    }, ch.nowPlaying ? /* @__PURE__ */k("div", {
+      class: "live-epg-now"
+    }, /* @__PURE__ */k("span", {
+      class: "live-epg-label"
+    }, "NOW"), /* @__PURE__ */k("span", {
+      class: "live-epg-title"
+    }, ch.nowPlaying.title), /* @__PURE__ */k("span", {
+      class: "live-epg-time"
+    }, formatClockTime(ch.nowPlaying.startMs), " - ", formatClockTime(ch.nowPlaying.stopMs))) : /* @__PURE__ */k("div", {
+      class: "live-epg-now muted"
+    }, "Live Stream Ready"), ch.upNext ? /* @__PURE__ */k("div", {
+      class: "live-epg-next muted"
+    }, "Next: ", ch.upNext.title, " (", formatClockTime(ch.upNext.startMs), ")") : null)))) : null, !loading && !error && !isLive && items.length > 0 ? /* @__PURE__ */k("div", null, /* @__PURE__ */k("div", {
       class: "grid-area"
     }, items.map(item => /* @__PURE__ */k(MediaCard, {
       key: item.canonicalId + ":" + item.id,
@@ -4372,6 +4472,7 @@
       onRetryPlayback,
       onChooseSourceFromError,
       onPlayNextEpisode,
+      onZapChannel,
       onClose,
       onUserActivity,
       onBindVideoRef,
@@ -4670,7 +4771,23 @@
     }, /* @__PURE__ */k(Icon, {
       name: "layers",
       size: 16
-    }), /* @__PURE__ */k("span", null, "Source (", allSources.length || 1, ")")), snapshot.nextEpisode ? /* @__PURE__ */k("button", {
+    }), /* @__PURE__ */k("span", null, "Source (", allSources.length || 1, ")")), onZapChannel ? /* @__PURE__ */k("button", {
+      id: "btn-prev-ch",
+      type: "button",
+      class: "focusable hud-btn btn-with-icon",
+      onClick: () => onZapChannel(-1)
+    }, /* @__PURE__ */k(Icon, {
+      name: "rewind",
+      size: 16
+    }), /* @__PURE__ */k("span", null, "Prev CH")) : null, onZapChannel ? /* @__PURE__ */k("button", {
+      id: "btn-next-ch",
+      type: "button",
+      class: "focusable hud-btn btn-with-icon",
+      onClick: () => onZapChannel(1)
+    }, /* @__PURE__ */k(Icon, {
+      name: "forward",
+      size: 16
+    }), /* @__PURE__ */k("span", null, "Next CH")) : null, snapshot.nextEpisode ? /* @__PURE__ */k("button", {
       id: "btn-next-ep",
       type: "button",
       class: "focusable hud-btn btn-with-icon",
@@ -5944,6 +6061,8 @@
     const [details, setDetails] = d2(null);
     const [detailsLoading, setDetailsLoading] = d2(false);
     const [detailsError, setDetailsError] = d2(null);
+    const [liveChannelQueue, setLiveChannelQueue] = d2([]);
+    const [activeLiveChannelIndex, setActiveLiveChannelIndex] = d2(-1);
     const [sourcePickerDetails, setSourcePickerDetails] = d2(null);
     const [settingsMsg, setSettingsMsg] = d2("");
     const [externalModal, setExternalModal] = d2(null);
@@ -6591,6 +6710,26 @@
       region: preferences.region,
       health,
       onSelectTitle: openTitleDetails,
+      onPlayLiveChannel: (channel, allChannels) => {
+        const idx = allChannels.findIndex(c3 => c3.canonicalId === channel.canonicalId);
+        setLiveChannelQueue(allChannels);
+        setActiveLiveChannelIndex(idx >= 0 ? idx : 0);
+        if (playerControllerRef.current) {
+          playerControllerRef.current.playTitle({
+            id: channel.canonicalId,
+            canonicalId: channel.canonicalId,
+            providerId: channel.providerId,
+            mediaId: channel.id,
+            title: channel.name + (channel.nowPlaying ? " \u2014 " + channel.nowPlaying.title : ""),
+            mediaType: "LIVE",
+            tags: [channel.group],
+            inWatchlist: false,
+            resumePositionMs: 0,
+            episodes: [],
+            providers: []
+          }).catch(err => showToast(err instanceof Error ? err.message : String(err)));
+        }
+      },
       onOpenSettings: () => navigateTo("settings")
     }) : null, view === "library" ? /* @__PURE__ */k(LibraryView, {
       apiClient: apiClientRef.current,
@@ -6688,7 +6827,32 @@
       onRetryPlayback: handleRetryPlayback,
       onChooseSourceFromError: handleChooseSourceFromError,
       onPlayNextEpisode: handlePlayNextEpisode,
-      onClose: handleClosePlayer,
+      onZapChannel: liveChannelQueue.length > 1 && activeLiveChannelIndex >= 0 ? delta => {
+        const len = liveChannelQueue.length;
+        const nextIdx = (activeLiveChannelIndex + delta + len) % len;
+        const nextCh = liveChannelQueue[nextIdx];
+        setActiveLiveChannelIndex(nextIdx);
+        if (playerControllerRef.current && nextCh) {
+          playerControllerRef.current.playTitle({
+            id: nextCh.canonicalId,
+            canonicalId: nextCh.canonicalId,
+            providerId: nextCh.providerId,
+            mediaId: nextCh.id,
+            title: nextCh.name + (nextCh.nowPlaying ? " \u2014 " + nextCh.nowPlaying.title : ""),
+            mediaType: "LIVE",
+            tags: [nextCh.group],
+            inWatchlist: false,
+            resumePositionMs: 0,
+            episodes: [],
+            providers: []
+          }).catch(err => showToast(err instanceof Error ? err.message : String(err)));
+        }
+      } : void 0,
+      onClose: () => {
+        setLiveChannelQueue([]);
+        setActiveLiveChannelIndex(-1);
+        handleClosePlayer();
+      },
       onUserActivity: () => wakeHud(),
       onBindVideoRef: handleBindVideoRef,
       onBindSubtitleRef: handleBindSubtitleRef

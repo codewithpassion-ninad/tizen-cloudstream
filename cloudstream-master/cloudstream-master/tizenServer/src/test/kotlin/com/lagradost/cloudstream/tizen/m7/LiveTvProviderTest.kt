@@ -361,7 +361,7 @@ class LiveTvProviderTest {
             header(HttpHeaders.Cookie, "tizen_admin_session=$cookieValue")
             header(HttpHeaders.Accept, "text/html")
         }.bodyAsText()
-        assertTrue(adminHtml.contains("Configure Live TV (Authorized M3U Playlist)"))
+        assertTrue(adminHtml.contains("Configure Live TV (Authorized M3U or Xtream + XMLTV EPG)"))
         assertTrue(adminHtml.contains("action=\"/admin/providers/livetv\""))
 
         val csrfMatch = Regex("""name="csrfToken" value="([^"]+)"""").find(adminHtml)
@@ -559,5 +559,87 @@ class LiveTvProviderTest {
         assertTrue(rewrittenPlaylist.contains("#EXTM3U"))
         assertTrue(rewrittenPlaylist.contains("/gateway/${v4Resolved.sessionToken}/hls/seg?ref="))
         assertFalse(rewrittenPlaylist.contains("https://cdn.public.test/live/seg100.ts"))
+    }
+
+    @Test
+    fun `XmltvEpgParser computes Now Playing and Up Next windows and blocks XXE`() {
+        val nowMs = com.lagradost.cloudstream.tizen.providers.XmltvEpgParser.parseXmltvTimestamp("20261222121500 +0000")!!
+        val xml = """
+            <?xml version="1.0" encoding="UTF-8"?>
+            <tv>
+              <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="news1">
+                <title>Midday Bulletin</title>
+                <desc>Top world headlines.</desc>
+              </programme>
+              <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="news1">
+                <title>Afternoon Analysis</title>
+              </programme>
+            </tv>
+        """.trimIndent()
+
+        val parsed = com.lagradost.cloudstream.tizen.providers.XmltvEpgParser.parse(xml, nowMs)
+        val win = parsed["news1"]
+        assertNotNull(win)
+        assertEquals("Midday Bulletin", win.nowPlaying?.title)
+        assertEquals("Afternoon Analysis", win.upNext?.title)
+
+        val xxeXml = """<!DOCTYPE foo [<!ENTITY xxe SYSTEM "file:///etc/passwd">]><tv><programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="news1"><title>&xxe;</title></programme></tv>"""
+        assertTrue(com.lagradost.cloudstream.tizen.providers.XmltvEpgParser.parse(xxeXml, nowMs).isEmpty())
+    }
+
+    @Test
+    fun `LiveTvProvider loads user-configured Xtream Codes categories, streams, EPG, and health`() = runBlocking {
+        val validator = testSsrfValidator()
+        val mockHttp = OkHttpClient.Builder()
+            .addInterceptor(Interceptor { chain ->
+                val url = chain.request().url.toString()
+                val body = when {
+                    url.contains("action=get_live_categories") ->
+                        """[{"category_id":"10","category_name":"Sports"},{"category_id":"20","category_name":"News"}]"""
+                    url.contains("action=get_live_streams") ->
+                        """[{"stream_id":101,"name":"Open Sports HD","category_id":"10","stream_icon":"https://cdn.public.test/s.png"},{"stream_id":102,"name":"Open News HD","category_id":"20"}]"""
+                    url.endsWith("/epg.xml") ->
+                        """<tv><programme start="20200101000000 +0000" stop="20990101000000 +0000" channel="xtream-101"><title>Live Match</title></programme></tv>"""
+                    else -> "#EXTM3U"
+                }
+                val code = if (chain.request().method == "HEAD" && url.contains("102.m3u8")) 404 else 200
+                Response.Builder()
+                    .request(chain.request())
+                    .protocol(Protocol.HTTP_1_1)
+                    .code(code)
+                    .message(if (code == 200) "OK" else "Not Found")
+                    .body(body.toResponseBody("application/json".toMediaType()))
+                    .build()
+            })
+            .build()
+
+        val provider = LiveTvProvider(
+            configProvider = {
+                LiveTvConfig(
+                    name = "Authorized Xtream",
+                    epgUrl = "https://cdn.public.test/epg.xml",
+                    xtreamServerUrl = "https://xtream.public.test:8080",
+                    xtreamUsername = "demo_user",
+                    xtreamPassword = "demo_password"
+                )
+            },
+            okHttpClient = mockHttp,
+            ssrfValidator = validator
+        )
+
+        val grouped = provider.getGroupedChannels()
+        assertEquals(listOf("News", "Sports"), grouped.groups)
+        assertEquals(2, grouped.channels.size)
+        val sportsCh = grouped.channels.first { it.id == "xtream-101" }
+        assertEquals("Sports", sportsCh.group)
+        assertEquals("Live Match", sportsCh.nowPlaying?.title)
+
+        val filtered = provider.getGroupedChannels("Sports")
+        assertEquals(1, filtered.channels.size)
+
+        val health = provider.checkChannelHealth(10)
+        assertEquals(2, health.size)
+        assertTrue(health.first { it.channelId == "xtream-101" }.healthy)
+        assertFalse(health.first { it.channelId == "xtream-102" }.healthy)
     }
 }

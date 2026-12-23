@@ -3,13 +3,25 @@ package com.lagradost.cloudstream.tizen.providers
 import com.lagradost.cloudstream.tizen.security.SsrfValidator
 import com.lagradost.cloudstream.tizen.security.readTextCancellable
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.intOrNull
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import java.net.URLEncoder
+import java.nio.charset.StandardCharsets
 
 @Serializable
 data class LiveTvConfig(
-    val playlistUrl: String,
-    val name: String = "Live TV"
+    val playlistUrl: String = "",
+    val name: String = "Live TV",
+    val epgUrl: String? = null,
+    val xtreamServerUrl: String? = null,
+    val xtreamUsername: String? = null,
+    val xtreamPassword: String? = null
 )
 
 data class LiveChannelEntry(
@@ -18,6 +30,33 @@ data class LiveChannelEntry(
     val group: String,
     val logoUrl: String?,
     val streamUrl: String
+)
+
+@Serializable
+data class V4LiveChannelDto(
+    val id: String,
+    val canonicalId: String,
+    val providerId: String,
+    val name: String,
+    val group: String,
+    val logoUrl: String? = null,
+    val nowPlaying: EpgProgramInfo? = null,
+    val upNext: EpgProgramInfo? = null
+)
+
+@Serializable
+data class V4LiveChannelsResponse(
+    val groups: List<String> = emptyList(),
+    val channels: List<V4LiveChannelDto> = emptyList()
+)
+
+@Serializable
+data class ChannelHealthResult(
+    val channelId: String,
+    val name: String,
+    val healthy: Boolean,
+    val httpStatus: Int? = null,
+    val error: String? = null
 )
 
 /**
@@ -51,44 +90,202 @@ class LiveTvProvider(
     )
 
     private val cacheLock = Any()
+    private val json = Json { ignoreUnknownKeys = true; isLenient = true }
 
     @Volatile
     private var cachedChannels: List<LiveChannelEntry> = emptyList()
 
     @Volatile
-    private var cachedPlaylistUrl: String? = null
+    private var cachedSourceKey: String? = null
+
+    @Volatile
+    private var cachedEpg: Map<String, ChannelEpgWindow> = emptyMap()
+
+    @Volatile
+    private var cachedEpgUrl: String? = null
+
+    @Volatile
+    private var cachedEpgFetchedAtMs: Long = 0L
 
     fun invalidateCache() {
         synchronized(cacheLock) {
             cachedChannels = emptyList()
-            cachedPlaylistUrl = null
+            cachedSourceKey = null
+            cachedEpg = emptyMap()
+            cachedEpgUrl = null
+            cachedEpgFetchedAtMs = 0L
         }
     }
 
     private suspend fun loadChannels(): List<LiveChannelEntry> {
-        val cfg = configProvider()?.takeIf { it.playlistUrl.isNotBlank() } ?: return emptyList()
-        val targetUrl = cfg.playlistUrl.trim()
+        val cfg = configProvider() ?: return emptyList()
+        val playlistUrl = cfg.playlistUrl.trim()
+        val xtreamServer = cfg.xtreamServerUrl?.trim()?.trimEnd('/').orEmpty()
+        val xtreamUser = cfg.xtreamUsername?.trim().orEmpty()
+        val xtreamPass = cfg.xtreamPassword?.trim().orEmpty()
+
+        val useXtream = xtreamServer.isNotBlank() && xtreamUser.isNotBlank() && xtreamPass.isNotBlank()
+        if (!useXtream && playlistUrl.isBlank()) return emptyList()
+
+        val sourceKey = if (useXtream) "xtream:$xtreamServer:$xtreamUser" else "m3u:$playlistUrl"
         synchronized(cacheLock) {
-            if (cachedPlaylistUrl == targetUrl && cachedChannels.isNotEmpty()) {
+            if (cachedSourceKey == sourceKey && cachedChannels.isNotEmpty()) {
                 return cachedChannels
             }
         }
-        ssrfValidator.validate(targetUrl)
-        val req = Request.Builder()
-            .url(targetUrl)
-            .header("User-Agent", "CloudStreamTizen/4.1")
-            .get()
-            .build()
-        val text = ssrfValidator.executeWithSsrfGuardSuspend(okHttpClient, req).use { resp ->
-            if (!resp.isSuccessful) throw IllegalStateException("Live TV playlist HTTP ${resp.code}")
-            resp.readTextCancellable()
+
+        val parsed = if (useXtream) {
+            loadXtreamChannels(xtreamServer, xtreamUser, xtreamPass)
+        } else {
+            ssrfValidator.validate(playlistUrl)
+            val req = Request.Builder()
+                .url(playlistUrl)
+                .header("User-Agent", "CloudStreamTizen/4.1")
+                .get()
+                .build()
+            val text = ssrfValidator.executeWithSsrfGuardSuspend(okHttpClient, req).use { resp ->
+                if (!resp.isSuccessful) throw IllegalStateException("Live TV playlist HTTP ${resp.code}")
+                resp.readTextCancellable()
+            }
+            parseM3uPlaylist(text, ssrfValidator)
         }
-        val parsed = parseM3uPlaylist(text, ssrfValidator)
+
         synchronized(cacheLock) {
-            cachedPlaylistUrl = targetUrl
+            cachedSourceKey = sourceKey
             cachedChannels = parsed
         }
         return parsed
+    }
+
+    private suspend fun loadXtreamChannels(
+        serverBase: String,
+        username: String,
+        password: String
+    ): List<LiveChannelEntry> {
+        ssrfValidator.validate(serverBase)
+        val encUser = URLEncoder.encode(username, StandardCharsets.UTF_8.name())
+        val encPass = URLEncoder.encode(password, StandardCharsets.UTF_8.name())
+
+        val catUrl = "$serverBase/player_api.php?username=$encUser&password=$encPass&action=get_live_categories"
+        val catNames = runCatching {
+            val req = Request.Builder().url(catUrl).header("Accept", "application/json").get().build()
+            ssrfValidator.executeWithSsrfGuardSuspend(okHttpClient, req).use { resp ->
+                if (!resp.isSuccessful) emptyMap()
+                else {
+                    json.parseToJsonElement(resp.readTextCancellable()).jsonArray.associate { el ->
+                        val obj = el.jsonObject
+                        val cid = obj["category_id"]?.jsonPrimitive?.contentOrNull.orEmpty()
+                        val cname = obj["category_name"]?.jsonPrimitive?.contentOrNull ?: "General"
+                        cid to cname
+                    }
+                }
+            }
+        }.getOrDefault(emptyMap())
+
+        val streamsUrl = "$serverBase/player_api.php?username=$encUser&password=$encPass&action=get_live_streams"
+        val req = Request.Builder().url(streamsUrl).header("Accept", "application/json").get().build()
+        val streamsBody = ssrfValidator.executeWithSsrfGuardSuspend(okHttpClient, req).use { resp ->
+            if (!resp.isSuccessful) throw IllegalStateException("Xtream live streams HTTP ${resp.code}")
+            resp.readTextCancellable()
+        }
+
+        return json.parseToJsonElement(streamsBody).jsonArray.mapNotNull { el ->
+            val obj = el.jsonObject
+            val streamId = obj["stream_id"]?.jsonPrimitive?.intOrNull?.toString()
+                ?: obj["stream_id"]?.jsonPrimitive?.contentOrNull
+                ?: return@mapNotNull null
+            val chName = obj["name"]?.jsonPrimitive?.contentOrNull?.trim()?.takeIf { it.isNotEmpty() }
+                ?: return@mapNotNull null
+            val catId = obj["category_id"]?.jsonPrimitive?.contentOrNull.orEmpty()
+            val group = catNames[catId] ?: "General"
+            val logo = obj["stream_icon"]?.jsonPrimitive?.contentOrNull?.takeIf { it.isNotBlank() }
+            val streamUrl = "$serverBase/live/$encUser/$encPass/$streamId.m3u8"
+            if (runCatching { ssrfValidator.validate(streamUrl) }.isFailure) return@mapNotNull null
+            LiveChannelEntry(
+                id = "xtream-$streamId",
+                name = chName,
+                group = group,
+                logoUrl = logo,
+                streamUrl = streamUrl
+            )
+        }
+    }
+
+    private suspend fun loadEpgMap(): Map<String, ChannelEpgWindow> {
+        val epgUrl = configProvider()?.epgUrl?.trim()?.takeIf { it.isNotBlank() } ?: return emptyMap()
+        val now = System.currentTimeMillis()
+        synchronized(cacheLock) {
+            if (cachedEpgUrl == epgUrl && (now - cachedEpgFetchedAtMs) < EPG_CACHE_TTL_MS && cachedEpg.isNotEmpty()) {
+                return cachedEpg
+            }
+        }
+        ssrfValidator.validate(epgUrl)
+        val req = Request.Builder().url(epgUrl).header("User-Agent", "CloudStreamTizen/4.1").get().build()
+        val xmlText = runCatching {
+            ssrfValidator.executeWithSsrfGuardSuspend(okHttpClient, req).use { resp ->
+                if (!resp.isSuccessful) return emptyMap()
+                resp.readTextCancellable()
+            }
+        }.getOrNull() ?: return emptyMap()
+
+        val parsed = XmltvEpgParser.parse(xmlText, now)
+        synchronized(cacheLock) {
+            cachedEpgUrl = epgUrl
+            cachedEpg = parsed
+            cachedEpgFetchedAtMs = now
+        }
+        return parsed
+    }
+
+    suspend fun getGroupedChannels(groupFilter: String? = null): V4LiveChannelsResponse {
+        val all = loadChannels()
+        val epgMap = loadEpgMap()
+        val groups = all.map { it.group }.distinct().sorted()
+        val trimmedGroup = groupFilter?.trim()?.takeIf { it.isNotEmpty() && !it.equals("all", ignoreCase = true) }
+        val filtered = if (trimmedGroup == null) {
+            all
+        } else {
+            all.filter { it.group.equals(trimmedGroup, ignoreCase = true) }
+        }
+        val channels = filtered.map { ch ->
+            val epg = epgMap[ch.id]
+            V4LiveChannelDto(
+                id = ch.id,
+                canonicalId = CanonicalId.format(id, ch.id),
+                providerId = id,
+                name = ch.name,
+                group = ch.group,
+                logoUrl = ch.logoUrl,
+                nowPlaying = epg?.nowPlaying,
+                upNext = epg?.upNext
+            )
+        }
+        return V4LiveChannelsResponse(groups = groups, channels = channels)
+    }
+
+    suspend fun checkChannelHealth(limit: Int = 20): List<ChannelHealthResult> {
+        val sample = loadChannels().take(limit.coerceIn(1, 50))
+        return sample.map { ch ->
+            try {
+                ssrfValidator.validate(ch.streamUrl)
+                val req = Request.Builder().url(ch.streamUrl).head().build()
+                ssrfValidator.executeWithSsrfGuardSuspend(okHttpClient, req).use { resp ->
+                    ChannelHealthResult(
+                        channelId = ch.id,
+                        name = ch.name,
+                        healthy = resp.isSuccessful || resp.code == 405,
+                        httpStatus = resp.code
+                    )
+                }
+            } catch (t: Throwable) {
+                ChannelHealthResult(
+                    channelId = ch.id,
+                    name = ch.name,
+                    healthy = false,
+                    error = t.message ?: t::class.java.simpleName
+                )
+            }
+        }
     }
 
     override suspend fun listCatalogCategories(): List<CatalogCategory> {
@@ -182,6 +379,7 @@ class LiveTvProvider(
 
     companion object {
         const val PROVIDER_ID = "livetv-m3u"
+        private const val EPG_CACHE_TTL_MS = 15L * 60L * 1000L
         private val LOGO_REGEX = Regex("""tvg-logo="([^"]*)"""")
         private val GROUP_REGEX = Regex("""group-title="([^"]*)"""")
         private val ID_REGEX = Regex("""tvg-id="([^"]*)"""")

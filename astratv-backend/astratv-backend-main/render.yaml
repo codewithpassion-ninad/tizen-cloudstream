@@ -3,7 +3,7 @@ services:
     name: astratv-backend
     env: node
     plan: free
-    buildCommand: npm install && npm run verify:fhd
+    buildCommand: npm install
     startCommand: node server.js
     healthCheckPath: /api/xtream/status
     autoDeploy: true

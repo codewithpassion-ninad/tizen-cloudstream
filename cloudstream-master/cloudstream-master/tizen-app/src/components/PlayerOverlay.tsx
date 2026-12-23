@@ -27,6 +27,7 @@ interface PlayerOverlayProps {
   onRetryPlayback: () => void;
   onChooseSourceFromError: () => void;
   onPlayNextEpisode: () => void;
+  onZapChannel?: (delta: -1 | 1) => void;
   onClose: () => void;
   onUserActivity: () => void;
   onBindVideoRef: (el: HTMLVideoElement | null) => void;
@@ -70,6 +71,7 @@ export function PlayerOverlay(props: PlayerOverlayProps) {
     onRetryPlayback,
     onChooseSourceFromError,
     onPlayNextEpisode,
+    onZapChannel,
     onClose,
     onUserActivity,
     onBindVideoRef,
@@ -472,6 +474,28 @@ export function PlayerOverlay(props: PlayerOverlayProps) {
                 <Icon name="layers" size={16} />
                 <span>Source ({allSources.length || 1})</span>
               </button>
+              {onZapChannel ? (
+                <button
+                  id="btn-prev-ch"
+                  type="button"
+                  class="focusable hud-btn btn-with-icon"
+                  onClick={() => onZapChannel(-1)}
+                >
+                  <Icon name="rewind" size={16} />
+                  <span>Prev CH</span>
+                </button>
+              ) : null}
+              {onZapChannel ? (
+                <button
+                  id="btn-next-ch"
+                  type="button"
+                  class="focusable hud-btn btn-with-icon"
+                  onClick={() => onZapChannel(1)}
+                >
+                  <Icon name="forward" size={16} />
+                  <span>Next CH</span>
+                </button>
+              ) : null}
               {snapshot.nextEpisode ? (
                 <button
                   id="btn-next-ep"

@@ -202,6 +202,29 @@ export interface V4CollectionDetails {
   parts: MediaCardDto[];
 }
 
+export interface V4LiveEpgProgramDto {
+  title: string;
+  description?: string | null;
+  startMs: number;
+  stopMs: number;
+}
+
+export interface V4LiveChannelDto {
+  id: string;
+  canonicalId: string;
+  providerId: string;
+  name: string;
+  group: string;
+  logoUrl?: string | null;
+  nowPlaying?: V4LiveEpgProgramDto | null;
+  upNext?: V4LiveEpgProgramDto | null;
+}
+
+export interface V4LiveChannelsResponse {
+  groups: string[];
+  channels: V4LiveChannelDto[];
+}
+
 export interface V4CastMember {
   name: string;
   character?: string | null;

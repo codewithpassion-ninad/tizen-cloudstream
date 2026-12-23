@@ -26,6 +26,7 @@ import {
   V4CollectionDetails,
   V4Envelope,
   V4LibraryResponse,
+  V4LiveChannelsResponse,
   V4OfferItem,
   V4PersonDetails,
   V4PersonResult,
@@ -652,6 +653,13 @@ export class ApiClient {
       backdropArtworkUrl: env.data.backdropArtworkUrl || null,
       parts: (env.data.parts || []).map(mapV4ItemToCard)
     };
+  }
+
+  public async getLiveChannelsV4(group?: string): Promise<V4LiveChannelsResponse> {
+    const url =
+      "/api/v4/live/channels" + (group ? "?group=" + encodeURIComponent(group) : "");
+    const env = await this.request<V4Envelope<V4LiveChannelsResponse>>(url);
+    return env.data || { groups: [], channels: [] };
   }
 
   public async getTitleSourcesV4(canonicalId: string): Promise<V4TitleSourceDto[]> {

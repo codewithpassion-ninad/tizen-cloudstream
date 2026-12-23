@@ -18,6 +18,7 @@ import {
   SourceSummaryDto,
   SubtitleAppearance,
   TitleDetailsResponse,
+  V4LiveChannelDto,
   V4TitleSourceDto,
   WatchlistItemDto
 } from "../api/types";
@@ -94,6 +95,8 @@ export function App() {
   const [details, setDetails] = useState<TitleDetailsResponse | null>(null);
   const [detailsLoading, setDetailsLoading] = useState<boolean>(false);
   const [detailsError, setDetailsError] = useState<string | null>(null);
+  const [liveChannelQueue, setLiveChannelQueue] = useState<V4LiveChannelDto[]>([]);
+  const [activeLiveChannelIndex, setActiveLiveChannelIndex] = useState<number>(-1);
   const [sourcePickerDetails, setSourcePickerDetails] = useState<TitleDetailsResponse | null>(null);
 
   const [settingsMsg, setSettingsMsg] = useState<string>("");
@@ -913,6 +916,28 @@ export function App() {
             region={preferences.region}
             health={health}
             onSelectTitle={openTitleDetails}
+            onPlayLiveChannel={(channel, allChannels) => {
+              const idx = allChannels.findIndex((c) => c.canonicalId === channel.canonicalId);
+              setLiveChannelQueue(allChannels);
+              setActiveLiveChannelIndex(idx >= 0 ? idx : 0);
+              if (playerControllerRef.current) {
+                playerControllerRef.current
+                  .playTitle({
+                    id: channel.canonicalId,
+                    canonicalId: channel.canonicalId,
+                    providerId: channel.providerId,
+                    mediaId: channel.id,
+                    title: channel.name + (channel.nowPlaying ? " — " + channel.nowPlaying.title : ""),
+                    mediaType: "LIVE",
+                    tags: [channel.group],
+                    inWatchlist: false,
+                    resumePositionMs: 0,
+                    episodes: [],
+                    providers: []
+                  })
+                  .catch((err) => showToast(err instanceof Error ? err.message : String(err)));
+              }
+            }}
             onOpenSettings={() => navigateTo("settings")}
           />
         ) : null}
@@ -1042,7 +1067,38 @@ export function App() {
         onRetryPlayback={handleRetryPlayback}
         onChooseSourceFromError={handleChooseSourceFromError}
         onPlayNextEpisode={handlePlayNextEpisode}
-        onClose={handleClosePlayer}
+        onZapChannel={
+          liveChannelQueue.length > 1 && activeLiveChannelIndex >= 0
+            ? (delta) => {
+                const len = liveChannelQueue.length;
+                const nextIdx = (activeLiveChannelIndex + delta + len) % len;
+                const nextCh = liveChannelQueue[nextIdx];
+                setActiveLiveChannelIndex(nextIdx);
+                if (playerControllerRef.current && nextCh) {
+                  playerControllerRef.current
+                    .playTitle({
+                      id: nextCh.canonicalId,
+                      canonicalId: nextCh.canonicalId,
+                      providerId: nextCh.providerId,
+                      mediaId: nextCh.id,
+                      title: nextCh.name + (nextCh.nowPlaying ? " — " + nextCh.nowPlaying.title : ""),
+                      mediaType: "LIVE",
+                      tags: [nextCh.group],
+                      inWatchlist: false,
+                      resumePositionMs: 0,
+                      episodes: [],
+                      providers: []
+                    })
+                    .catch((err) => showToast(err instanceof Error ? err.message : String(err)));
+                }
+              }
+            : undefined
+        }
+        onClose={() => {
+          setLiveChannelQueue([]);
+          setActiveLiveChannelIndex(-1);
+          handleClosePlayer();
+        }}
         onUserActivity={() => wakeHud()}
         onBindVideoRef={handleBindVideoRef}
         onBindSubtitleRef={handleBindSubtitleRef}

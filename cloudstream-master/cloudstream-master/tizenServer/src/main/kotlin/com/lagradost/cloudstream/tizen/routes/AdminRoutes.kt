@@ -988,19 +988,39 @@ fun Route.adminRoutes(
             LiveTvConfigRequest(
                 playlistUrl = params["playlistUrl"].orEmpty(),
                 name = params["name"]?.takeIf { it.isNotBlank() } ?: "Live TV",
-                enabled = params["enabled"]?.let { it == "true" || it == "on" || it == "1" } ?: false
+                enabled = params["enabled"]?.let { it == "true" || it == "on" || it == "1" } ?: false,
+                epgUrl = params["epgUrl"]?.trim()?.takeIf { it.isNotBlank() },
+                xtreamServerUrl = params["xtreamServerUrl"]?.trim()?.takeIf { it.isNotBlank() },
+                xtreamUsername = params["xtreamUsername"]?.trim()?.takeIf { it.isNotBlank() },
+                xtreamPassword = params["xtreamPassword"]?.trim()?.takeIf { it.isNotBlank() }
             )
         } else {
             call.receive<LiveTvConfigRequest>()
         }
 
         val normalizedUrl = req.playlistUrl.trim()
-        val parsedUri = runCatching { URI(normalizedUrl) }.getOrNull()
-        val scheme = parsedUri?.scheme?.lowercase()
-        if (normalizedUrl.isEmpty() || parsedUri == null || (scheme != "http" && scheme != "https") || parsedUri.host.isNullOrBlank()) {
+        val normalizedEpg = req.epgUrl?.trim()?.takeIf { it.isNotBlank() }
+        val normalizedXtream = req.xtreamServerUrl?.trim()?.trimEnd('/')?.takeIf { it.isNotBlank() }
+        val normalizedUser = req.xtreamUsername?.trim()?.takeIf { it.isNotBlank() }
+        val normalizedPass = req.xtreamPassword?.trim()?.takeIf { it.isNotBlank() }
+        val hasXtream = normalizedXtream != null && normalizedUser != null && normalizedPass != null
+
+        fun isValidHttpUrl(raw: String): Boolean {
+            val uri = runCatching { URI(raw) }.getOrNull() ?: return false
+            val scheme = uri.scheme?.lowercase()
+            return (scheme == "http" || scheme == "https") && !uri.host.isNullOrBlank()
+        }
+
+        if ((!hasXtream && !isValidHttpUrl(normalizedUrl)) || (hasXtream && !isValidHttpUrl(normalizedXtream!!))) {
             return@post call.respond(
                 HttpStatusCode.BadRequest,
-                ErrorResponse("Valid http/https Live TV playlistUrl is required", "INVALID_LIVETV_URL")
+                ErrorResponse("Valid http/https Live TV playlistUrl or Xtream serverUrl is required", "INVALID_LIVETV_URL")
+            )
+        }
+        if (normalizedEpg != null && !isValidHttpUrl(normalizedEpg)) {
+            return@post call.respond(
+                HttpStatusCode.BadRequest,
+                ErrorResponse("Valid http/https XMLTV epgUrl is required", "INVALID_LIVETV_URL")
             )
         }
 
@@ -1008,7 +1028,9 @@ fun Route.adminRoutes(
             allowlistedLocalHosts = { config.allowlistedLocalHosts }
         )
         try {
-            validator.validate(normalizedUrl)
+            if (normalizedUrl.isNotBlank()) validator.validate(normalizedUrl)
+            if (normalizedXtream != null) validator.validate(normalizedXtream)
+            if (normalizedEpg != null) validator.validate(normalizedEpg)
         } catch (se: SsrfException) {
             return@post call.respond(
                 HttpStatusCode.Forbidden,
@@ -1020,7 +1042,11 @@ fun Route.adminRoutes(
         val payloadJson = adminJson.encodeToString(
             LiveTvConfig(
                 playlistUrl = normalizedUrl,
-                name = effectiveName
+                name = effectiveName,
+                epgUrl = normalizedEpg,
+                xtreamServerUrl = normalizedXtream,
+                xtreamUsername = normalizedUser,
+                xtreamPassword = normalizedPass
             )
         )
 
@@ -1050,6 +1076,20 @@ fun Route.adminRoutes(
                 )
             )
         }
+    }
+
+    post("/admin/providers/livetv/health") {
+        if (!call.requireAdminAccess(config)) return@post
+        val liveProv = providerManager?.getEnabledCatalogProviders()
+            ?.filterIsInstance<LiveTvProvider>()
+            ?.firstOrNull()
+            ?: return@post call.respond(
+                HttpStatusCode.ServiceUnavailable,
+                ErrorResponse("Live TV provider is not enabled", "LIVETV_UNAVAILABLE")
+            )
+        val limit = call.request.queryParameters["limit"]?.toIntOrNull() ?: 20
+        val results = liveProv.checkChannelHealth(limit)
+        call.respond(HttpStatusCode.OK, results)
     }
 
     post("/admin/providers/jellyfin/sync") {
@@ -1739,14 +1779,22 @@ private fun renderAdminHtml(
     <button type="submit">Sync Jellyfin Library</button>
   </form>
 
-  <h2>Configure Live TV (Authorized M3U Playlist)</h2>
+  <h2>Configure Live TV (Authorized M3U or Xtream + XMLTV EPG)</h2>
   <form method="post" action="/admin/providers/livetv">
     <input type="hidden" name="csrfToken" value="${escapeHtml(csrfToken)}" />
-    <p><label>Authorized M3U Playlist URL:<br/><input type="url" name="playlistUrl" value="${escapeHtml(liveTvPlaylistUrl)}" placeholder="https://example.com/authorized-playlist.m3u" required/></label></p>
+    <p><label>Authorized M3U Playlist URL:<br/><input type="url" name="playlistUrl" value="${escapeHtml(liveTvPlaylistUrl)}" placeholder="https://example.com/authorized-playlist.m3u"/></label></p>
+    <p><label>XMLTV EPG URL (optional):<br/><input type="url" name="epgUrl" value="" placeholder="https://example.com/epg.xml"/></label></p>
+    <p><label>Xtream Server URL (optional, overrides M3U when filled):<br/><input type="url" name="xtreamServerUrl" value="" placeholder="https://example.com:8080"/></label></p>
+    <p><label>Xtream Username (optional):<br/><input type="text" name="xtreamUsername" value=""/></label></p>
+    <p><label>Xtream Password (optional, stored encrypted):<br/><input type="password" name="xtreamPassword" value=""/></label></p>
     <p><label>Display Name:<br/><input type="text" name="name" value="${escapeHtml(liveTvName)}" placeholder="Live TV"/></label></p>
     <p><label><input type="checkbox" name="enabled" $liveTvCheckedAttr/> Enabled</label></p>
-    <p><small>Note: Requires <code>TIZEN_FF_LIVE_TV=true</code> to activate; <code>SsrfValidator</code> is enforced on playlist and stream URLs.</small></p>
+    <p><small>Note: Requires <code>TIZEN_FF_LIVE_TV=true</code> to activate; <code>SsrfValidator</code> is enforced on playlist, EPG, Xtream, and stream URLs.</small></p>
     <button type="submit">Save Live TV Config</button>
+  </form>
+  <form method="post" action="/admin/providers/livetv/health" style="margin-top:8px">
+    <input type="hidden" name="csrfToken" value="${escapeHtml(csrfToken)}" />
+    <button type="submit">Check Live Channel Health</button>
   </form>
 
   <h2>Feature Flags</h2>

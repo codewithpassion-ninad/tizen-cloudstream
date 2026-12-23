@@ -305,9 +305,13 @@ data class JellyfinConfigRequest(
 
 @Serializable
 data class LiveTvConfigRequest(
-    val playlistUrl: String,
+    val playlistUrl: String = "",
     val name: String = "Live TV",
-    val enabled: Boolean = true
+    val enabled: Boolean = true,
+    val epgUrl: String? = null,
+    val xtreamServerUrl: String? = null,
+    val xtreamUsername: String? = null,
+    val xtreamPassword: String? = null
 )
 
 @Serializable

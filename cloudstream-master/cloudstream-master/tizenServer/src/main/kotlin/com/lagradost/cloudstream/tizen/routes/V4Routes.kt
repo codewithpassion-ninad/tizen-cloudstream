@@ -1152,6 +1152,17 @@ fun Route.v4Routes(
         call.respond(HttpStatusCode.OK, V4Envelope(data = collection, meta = V4Meta(requestId = call.reqId())))
     }
 
+    get("/api/v4/live/channels") {
+        if (!call.requireConsumerAccess(config, repositories)) return@get
+        val group = call.request.queryParameters["group"]?.takeIf { it.isNotBlank() }
+        val liveProv = providerManager.getEnabledCatalogProviders()
+            .filterIsInstance<com.lagradost.cloudstream.tizen.providers.LiveTvProvider>()
+            .firstOrNull()
+        val payload = liveProv?.getGroupedChannels(group)
+            ?: com.lagradost.cloudstream.tizen.providers.V4LiveChannelsResponse()
+        call.respond(HttpStatusCode.OK, V4Envelope(data = payload, meta = V4Meta(requestId = call.reqId())))
+    }
+
     val traktService = com.lagradost.cloudstream.tizen.catalog.TraktSyncService(
         config = config,
         repositories = repositories,

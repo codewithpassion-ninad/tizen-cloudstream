@@ -1,7 +1,7 @@
 import { h } from "preact";
 import { useCallback, useEffect, useState } from "preact/hooks";
 import { ApiClient } from "../api/client";
-import { HealthResponse, MediaCardDto } from "../api/types";
+import { HealthResponse, MediaCardDto, V4LiveChannelDto } from "../api/types";
 import { Icon } from "./Icons";
 import { MediaCard } from "./MediaCard";
 
@@ -12,7 +12,15 @@ interface BrowseViewProps {
   region: string;
   health: HealthResponse | null;
   onSelectTitle: (id: string) => void;
+  onPlayLiveChannel?: (channel: V4LiveChannelDto, allChannels: V4LiveChannelDto[]) => void;
   onOpenSettings: () => void;
+}
+
+function formatClockTime(epochMs: number): string {
+  const d = new Date(epochMs);
+  const hh = d.getHours();
+  const mm = d.getMinutes();
+  return (hh < 10 ? "0" : "") + hh + ":" + (mm < 10 ? "0" : "") + mm;
 }
 
 const MOVIE_GENRES = ["", "Action", "Comedy", "Drama", "Sci-Fi", "Documentary"];
@@ -27,21 +35,40 @@ const YEAR_OPTIONS = [
 ];
 
 export function BrowseView(props: BrowseViewProps) {
-  const { apiClient, mediaType, title, region, health, onSelectTitle, onOpenSettings } = props;
+  const { apiClient, mediaType, title, region, health, onSelectTitle, onPlayLiveChannel, onOpenSettings } = props;
   const [genre, setGenre] = useState("");
   const [year, setYear] = useState("");
   const [providerId, setProviderId] = useState("");
   const [showMoreFilters, setShowMoreFilters] = useState(false);
   const [page, setPage] = useState(1);
   const [items, setItems] = useState<MediaCardDto[]>([]);
+  const [liveGroups, setLiveGroups] = useState<string[]>([]);
+  const [liveChannels, setLiveChannels] = useState<V4LiveChannelDto[]>([]);
+  const [selectedLiveGroup, setSelectedLiveGroup] = useState("");
   const [hasMore, setHasMore] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const loadBrowse = useCallback(
-    (targetPage: number, targetGenre: string, targetYear: string, targetProvider: string) => {
+    (targetPage: number, targetGenre: string, targetYear: string, targetProvider: string, targetLiveGroup = "") => {
       setLoading(true);
       setError(null);
+      if (mediaType === "LIVE") {
+        apiClient
+          .getLiveChannelsV4(targetLiveGroup || undefined)
+          .then((res) => {
+            setLiveGroups(res.groups || []);
+            setLiveChannels(res.channels || []);
+            setItems([]);
+            setHasMore(false);
+            setLoading(false);
+          })
+          .catch((err) => {
+            setError(err instanceof Error ? err.message : String(err));
+            setLoading(false);
+          });
+        return;
+      }
       apiClient
         .browseV4({
           type: mediaType,
@@ -69,9 +96,10 @@ export function BrowseView(props: BrowseViewProps) {
     setGenre("");
     setYear("");
     setProviderId("");
+    setSelectedLiveGroup("");
     setShowMoreFilters(false);
     setPage(1);
-    loadBrowse(1, "", "", "");
+    loadBrowse(1, "", "", "", "");
   }, [mediaType, region, loadBrowse]);
 
   const enabledProviders =
@@ -126,13 +154,43 @@ export function BrowseView(props: BrowseViewProps) {
             <button
               type="button"
               class="focusable secondary-btn btn-with-icon"
-              onClick={() => loadBrowse(page, genre, year, providerId)}
+              onClick={() => loadBrowse(page, genre, year, providerId, selectedLiveGroup)}
             >
               <Icon name="refresh" size={18} />
               <span>Refresh</span>
             </button>
           </div>
         </div>
+
+        {isLive && liveGroups.length > 0 ? (
+          <div class="filter-bar">
+            <div class="chip-row" aria-label="Live channel categories">
+              <button
+                type="button"
+                class={"focusable chip-btn" + (selectedLiveGroup === "" ? " selected" : "")}
+                onClick={() => {
+                  setSelectedLiveGroup("");
+                  loadBrowse(1, "", "", "", "");
+                }}
+              >
+                All Channels
+              </button>
+              {liveGroups.map((grp) => (
+                <button
+                  key={grp}
+                  type="button"
+                  class={"focusable chip-btn" + (selectedLiveGroup === grp ? " selected" : "")}
+                  onClick={() => {
+                    setSelectedLiveGroup(grp);
+                    loadBrowse(1, "", "", "", grp);
+                  }}
+                >
+                  {grp}
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : null}
 
         {!isLive ? (
           <div class="filter-bar">
@@ -237,7 +295,7 @@ export function BrowseView(props: BrowseViewProps) {
           </div>
         ) : null}
 
-        {!loading && !error && items.length === 0 ? (
+        {!loading && !error && ((isLive && liveChannels.length === 0) || (!isLive && items.length === 0)) ? (
           <div class="empty-state-card empty-state-rich">
             <div class="empty-icon-circle" aria-hidden="true">
               <Icon
@@ -277,7 +335,61 @@ export function BrowseView(props: BrowseViewProps) {
           </div>
         ) : null}
 
-        {!loading && !error && items.length > 0 ? (
+        {!loading && !error && isLive && liveChannels.length > 0 ? (
+          <div class="live-channel-grid">
+            {liveChannels.map((ch) => (
+              <button
+                key={ch.canonicalId}
+                type="button"
+                class="focusable live-channel-card"
+                onClick={() => {
+                  if (onPlayLiveChannel) {
+                    onPlayLiveChannel(ch, liveChannels);
+                  } else {
+                    onSelectTitle(ch.canonicalId);
+                  }
+                }}
+              >
+                <div class="live-channel-top">
+                  <div class="live-channel-logo-wrap">
+                    {ch.logoUrl ? (
+                      <img src={ch.logoUrl} alt={ch.name} class="live-channel-logo" />
+                    ) : (
+                      <Icon name="live" size={24} />
+                    )}
+                  </div>
+                  <div class="live-channel-meta">
+                    <div class="live-channel-badges">
+                      <span class="live-pill">LIVE</span>
+                      <span class="live-group-pill">{ch.group}</span>
+                    </div>
+                    <div class="live-channel-name">{ch.name}</div>
+                  </div>
+                </div>
+                <div class="live-epg-block">
+                  {ch.nowPlaying ? (
+                    <div class="live-epg-now">
+                      <span class="live-epg-label">NOW</span>
+                      <span class="live-epg-title">{ch.nowPlaying.title}</span>
+                      <span class="live-epg-time">
+                        {formatClockTime(ch.nowPlaying.startMs)} - {formatClockTime(ch.nowPlaying.stopMs)}
+                      </span>
+                    </div>
+                  ) : (
+                    <div class="live-epg-now muted">Live Stream Ready</div>
+                  )}
+                  {ch.upNext ? (
+                    <div class="live-epg-next muted">
+                      Next: {ch.upNext.title} ({formatClockTime(ch.upNext.startMs)})
+                    </div>
+                  ) : null}
+                </div>
+              </button>
+            ))}
+          </div>
+        ) : null}
+
+        {!loading && !error && !isLive && items.length > 0 ? (
           <div>
             <div class="grid-area">
               {items.map((item) => (

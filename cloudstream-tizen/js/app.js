@@ -12,6 +12,28 @@
   var backendError = "";
   var ottItems = [];
   var musicItems = [];
+  var freeSportsChannels = [];
+  var freeSportsLoaded = false;
+  var freeSportsLoading = false;
+  var freeSportsError = "";
+  var freeIndiaChannels = [];
+  var freeIndiaLoaded = false;
+  var freeIndiaLoading = false;
+  var freeIndiaError = "";
+
+  var supremeSportsChannels = [
+    { name: "Sony Sports Ten 1", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8" },
+    { name: "Sony Sports Ten 2", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8" },
+    { name: "Sony Sports Ten 2 (Backup)", network: "Sony Sports", format: "HLS", url: "http://103.16.24.4:8083/6.m3u8" },
+    { name: "Sony Sports Ten 3", network: "Sony Sports", format: "MPEG-TS", url: "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts" },
+    { name: "Sony Sports Ten 5", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8" },
+    { name: "Sony Six HD (1080p)", network: "Sony Sports", format: "HLS", url: "https://pubads.g.doubleclick.net/ssai/event/DD7fA-HgSUaLyZp9AjRYxQ/master.m3u8" },
+    { name: "Star Sports 1 Hindi (720p)", network: "Star Sports", format: "HLS", url: "https://starsportshindiii.pages.dev/720p.m3u8" },
+    { name: "Star Sports 1 Hindi (Auto)", network: "Star Sports", format: "HLS", url: "https://starsportshindiii.pages.dev/index.m3u8" },
+    { name: "Star Sports 1 HD", network: "Star Sports", format: "MPEG-TS", url: "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts" },
+    { name: "Star Sports 2", network: "Star Sports", format: "HLS", url: "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8" },
+    { name: "Star Sports Khel (1080p)", network: "Star Sports", format: "HLS", url: "http://103.175.73.12:8080/live/151/151_0.m3u8" }
+  ];
 
   var m3uPlaylists = [
     {
@@ -189,9 +211,11 @@
       if (line.indexOf("#EXTINF:") === 0) {
         var nameMatch = line.match(/,(.+)$/);
         var grpMatch = line.match(/group-title="([^"]*)"/i);
+        var logoMatch = line.match(/tvg-logo="([^"]*)"/i);
         cur = {
           name: nameMatch ? nameMatch[1].trim() : "Channel " + (items.length + 1),
           group: grpMatch ? grpMatch[1].trim() : "Live TV",
+          logo: logoMatch ? logoMatch[1].trim() : "",
           url: ""
         };
       } else if (line.charAt(0) !== "#") {
@@ -529,7 +553,8 @@
           '<h1 class="hero-title">CloudStream TV Hub</h1>' +
           '<p class="hero-desc">Live Indian &amp; Sports TV via AstraTV Backend (Sanskaar, Zee/Colors/Sony Marathi, Sony SAB, Star &amp; Sony Sports, Cartoons), OTT Movies &amp; Series Catalog, Music &amp; Radio, and CloudStream Repositories in one place.</p>' +
           '<div class="hero-actions">' +
-            '<button id="heroLiveBtn" class="btn btn-primary focusable">&#128250; Watch Live TV (' + backendChannels.length + ')</button>' +
+            '<button id="heroSupremeSportsBtn" class="btn btn-primary focusable">&#127942; Supreme Sports (' + supremeSportsChannels.length + ')</button>' +
+            '<button id="heroLiveBtn" class="btn btn-secondary focusable">&#128250; Watch Live TV (' + backendChannels.length + ')</button>' +
             '<button id="heroMoviesBtn" class="btn btn-secondary focusable">&#127916; Movies &amp; Series</button>' +
             '<button id="heroMusicBtn" class="btn btn-secondary focusable">&#127925; Music &amp; Radio</button>' +
             '<button id="heroReposBtn" class="btn btn-secondary focusable">&#128230; Repositories</button>' +
@@ -565,6 +590,10 @@
 
     main.innerHTML = html;
 
+    document.getElementById("heroSupremeSportsBtn").onclick = function () {
+      activeTvFilter = "supremesports";
+      navigateTo("streams");
+    };
     document.getElementById("heroLiveBtn").onclick = function () { navigateTo("streams"); };
     document.getElementById("heroMoviesBtn").onclick = function () { navigateTo("movies"); };
     document.getElementById("heroMusicBtn").onclick = function () { navigateTo("music"); };
@@ -588,9 +617,12 @@
 
   function renderStreams(main) {
     var filters = [
+      { id: "supremesports", label: "Supreme Sports" },
       { id: "requested", label: "Requested Picks" },
       { id: "marathi", label: "Marathi" },
-      { id: "sports", label: "Sports (EN & HI)" },
+      { id: "sports", label: "Sports (Backend)" },
+      { id: "freesports", label: "Free Sports (IPTV-Org)" },
+      { id: "freeindia", label: "Free India (IPTV-Org)" },
       { id: "kids", label: "Kids / Cartoons" },
       { id: "hindi", label: "Hindi / Sony / Zee" },
       { id: "devotional", label: "Devotional (Sanskaar)" },
@@ -607,7 +639,97 @@
     var contentHtml = "";
     var visibleList = [];
 
-    if (activeTvFilter === "m3u") {
+    if (activeTvFilter === "supremesports") {
+      visibleList = supremeSportsChannels;
+      contentHtml = '<div class="cards-grid">';
+      for (var ss = 0; ss < visibleList.length; ss++) {
+        var sch = visibleList[ss];
+        contentHtml += '<div class="card focusable supreme-sports-card" data-ssidx="' + ss + '" tabindex="0">' +
+          '<div class="card-top">' +
+            '<div class="card-title">' + escHtml(sch.name) + '</div>' +
+            '<span class="card-badge">' + escHtml(sch.format) + '</span>' +
+          '</div>' +
+          '<div class="card-meta">' + escHtml(sch.network) + ' &bull; Live TV</div>' +
+        '</div>';
+      }
+      contentHtml += '</div>';
+    } else if (activeTvFilter === "freesports") {
+      if (!freeSportsLoaded && !freeSportsLoading) {
+        freeSportsLoading = true;
+        freeSportsError = "";
+        httpGet("https://iptv-org.github.io/iptv/categories/sports.m3u", function (err, raw) {
+          freeSportsLoading = false;
+          if (err) {
+            freeSportsError = err.message;
+          } else {
+            freeSportsChannels = parseM3U(raw);
+            freeSportsLoaded = true;
+          }
+          if (currentView === "streams" && activeTvFilter === "freesports") {
+            renderStreams(main);
+          }
+        });
+      }
+      if (freeSportsLoading) {
+        contentHtml = '<div class="card"><div class="card-title">Loading Free Legal Sports Channels...</div><div class="card-desc">Fetching https://iptv-org.github.io/iptv/categories/sports.m3u</div></div>';
+      } else if (freeSportsError) {
+        contentHtml = '<div class="card"><div class="card-title">Failed to load IPTV-Org Sports</div><div class="card-desc">' + escHtml(freeSportsError) + '</div></div>';
+      } else {
+        visibleList = freeSportsChannels.slice(0, 120);
+        contentHtml = '<div class="cards-grid">';
+        for (var fs = 0; fs < visibleList.length; fs++) {
+          var fch = visibleList[fs];
+          contentHtml += '<div class="card focusable free-sports-card" data-fsidx="' + fs + '" tabindex="0">' +
+            '<div class="media-row">' +
+              (fch.logo ? '<img src="' + escHtml(fch.logo) + '" class="ch-logo" />' : '') +
+              '<div style="min-width:0; flex:1;">' +
+                '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(fch.name) + '</div>' +
+                '<div class="card-meta">IPTV-Org Sports &bull; Free Legal</div>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }
+        contentHtml += '</div>';
+      }
+    } else if (activeTvFilter === "freeindia") {
+      if (!freeIndiaLoaded && !freeIndiaLoading) {
+        freeIndiaLoading = true;
+        freeIndiaError = "";
+        httpGet("https://iptv-org.github.io/iptv/countries/in.m3u", function (err, raw) {
+          freeIndiaLoading = false;
+          if (err) {
+            freeIndiaError = err.message;
+          } else {
+            freeIndiaChannels = parseM3U(raw);
+            freeIndiaLoaded = true;
+          }
+          if (currentView === "streams" && activeTvFilter === "freeindia") {
+            renderStreams(main);
+          }
+        });
+      }
+      if (freeIndiaLoading) {
+        contentHtml = '<div class="card"><div class="card-title">Loading Free India Channels...</div><div class="card-desc">Fetching https://iptv-org.github.io/iptv/countries/in.m3u</div></div>';
+      } else if (freeIndiaError) {
+        contentHtml = '<div class="card"><div class="card-title">Failed to load IPTV-Org India</div><div class="card-desc">' + escHtml(freeIndiaError) + '</div></div>';
+      } else {
+        visibleList = freeIndiaChannels.slice(0, 150);
+        contentHtml = '<div class="cards-grid">';
+        for (var fi = 0; fi < visibleList.length; fi++) {
+          var ich = visibleList[fi];
+          contentHtml += '<div class="card focusable free-india-card" data-fiidx="' + fi + '" tabindex="0">' +
+            '<div class="media-row">' +
+              (ich.logo ? '<img src="' + escHtml(ich.logo) + '" class="ch-logo" />' : '') +
+              '<div style="min-width:0; flex:1;">' +
+                '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(ich.name) + '</div>' +
+                '<div class="card-meta">' + escHtml(ich.group || "India") + ' &bull; IPTV-Org</div>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        }
+        contentHtml += '</div>';
+      }
+    } else if (activeTvFilter === "m3u") {
       var pl = m3uPlaylists[0];
       contentHtml += '<div class="input-row">' +
         '<input id="directStreamInput" class="tv-input focusable" type="text" placeholder="Paste stream URL (.m3u8, .mp4) or M3U playlist URL..." />' +
@@ -655,7 +777,31 @@
       };
     }
 
-    if (activeTvFilter === "m3u") {
+    if (activeTvFilter === "supremesports") {
+      var ssCards = main.querySelectorAll(".supreme-sports-card");
+      for (var ssi = 0; ssi < ssCards.length; ssi++) {
+        ssCards[ssi].onclick = function () {
+          var item = visibleList[parseInt(this.getAttribute("data-ssidx"), 10)];
+          playStream({ name: item.name, group: "Supreme Sports", url: item.url });
+        };
+      }
+    } else if (activeTvFilter === "freesports") {
+      var fsCards = main.querySelectorAll(".free-sports-card");
+      for (var fsi = 0; fsi < fsCards.length; fsi++) {
+        fsCards[fsi].onclick = function () {
+          var item = visibleList[parseInt(this.getAttribute("data-fsidx"), 10)];
+          playStream({ name: item.name, group: "Sports (IPTV-Org)", url: item.url });
+        };
+      }
+    } else if (activeTvFilter === "freeindia") {
+      var fiCards = main.querySelectorAll(".free-india-card");
+      for (var fii = 0; fii < fiCards.length; fii++) {
+        fiCards[fii].onclick = function () {
+          var item = visibleList[parseInt(this.getAttribute("data-fiidx"), 10)];
+          playStream({ name: item.name, group: item.group || "India (IPTV-Org)", url: item.url });
+        };
+      }
+    } else if (activeTvFilter === "m3u") {
       document.getElementById("btnPlayDirect").onclick = function () {
         var u = document.getElementById("directStreamInput").value.trim();
         if (!u) { showToast("Enter a stream URL first"); return; }
