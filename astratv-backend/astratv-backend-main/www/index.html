@@ -1,923 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="theme-color" content="#05070f">
-    <meta name="description" content="AstraTV - Premium IPTV Player for Android TV with Live EPG Guide, JioTV, AI Clarity Boost and Multi-View">
-    <title>AstraTV — Live TV</title>
-
-    <!-- HLS.js & Shaka Player (bundled locally - works offline in APK) -->
-    <script src="js/hls.min.js"></script>
-    <script src="js/shaka-player.compiled.js"></script>
-
-    <!-- CRITICAL: Prevent black/white flash on startup -->
-    <style>
-        html, body {
-            margin: 0; padding: 0;
-            background: #000 !important;
-            color: #fff !important;
-            width: 100%; height: 100%;
-            overflow: hidden;
-        }
-        #app-viewport {
-            position: fixed;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: #05070f;
-            width: 100%; height: 100%;
-        }
-        /* Splash safety: hide everything until app is ready */
-        #app-splash-guard {
-            position: fixed;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: #05070f;
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            gap: 16px;
-            transition: opacity 0.5s ease;
-        }
-        #app-splash-guard.hidden { opacity: 0; pointer-events: none; }
-        .splash-logo {
-            width: 72px; height: 72px;
-            background: linear-gradient(135deg, #4f6ef7, #7c3aed);
-            border-radius: 20px;
-            display: flex; align-items: center; justify-content: center;
-            font-size: 36px;
-            box-shadow: 0 0 40px rgba(79,110,247,0.5);
-        }
-        .splash-title {
-            font-family: system-ui, sans-serif;
-            font-size: 28px; font-weight: 800;
-            color: #fff; letter-spacing: -1px;
-        }
-        .splash-title span { color: #818cf8; }
-        .splash-dots {
-            display: flex; gap: 8px; margin-top: 8px;
-        }
-        .splash-dots div {
-            width: 8px; height: 8px; border-radius: 50%;
-            background: #4f6ef7;
-            animation: sdot 1.2s ease infinite;
-        }
-        .splash-dots div:nth-child(2) { animation-delay: 0.2s; }
-        .splash-dots div:nth-child(3) { animation-delay: 0.4s; }
-        @keyframes sdot {
-            0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
-            40% { transform: scale(1); opacity: 1; }
-        }
-    </style>
-
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/tivimate-core.css">
-    <link rel="stylesheet" href="css/player.css">
-    <link rel="stylesheet" href="css/epg-grid.css">
-    <link rel="stylesheet" href="css/remote-control.css">
-
-    <style>
-        /* ===== PREMIUM ANDROID TV APP SHELL ===== */
-
-        /* Top Navigation Bar */
-        #app-topbar {
-            position: absolute;
-            top: 0; left: 0; right: 0;
-            height: 64px;
-            z-index: 90;
-            display: flex;
-            align-items: center;
-            gap: 0;
-            padding: 0 32px;
-            background: linear-gradient(to bottom, rgba(5,7,15,0.98) 0%, rgba(5,7,15,0.7) 70%, transparent 100%);
-            pointer-events: none;
-            opacity: 0;
-            transform: translateY(-8px);
-            transition: opacity 0.3s ease, transform 0.3s ease;
-        }
-
-        #app-topbar.visible {
-            opacity: 1;
-            transform: translateY(0);
-            pointer-events: auto;
-        }
-
-        .topbar-brand {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-right: 32px;
-        }
-
-        .brand-logo-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 10px;
-            background: linear-gradient(135deg, #4f6ef7 0%, #7c3aed 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 18px;
-            box-shadow: 0 4px 16px rgba(79,110,247,0.4);
-        }
-
-        .brand-name {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 20px;
-            font-weight: 800;
-            color: #fff;
-            letter-spacing: -0.5px;
-        }
-
-        .brand-name span {
-            background: linear-gradient(135deg, #818cf8 0%, #06b6d4 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .topbar-live-badge {
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            padding: 4px 10px;
-            border-radius: 99px;
-            background: rgba(239,68,68,0.15);
-            border: 1px solid rgba(239,68,68,0.3);
-            color: #f87171;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
-
-        .live-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: #ef4444;
-            box-shadow: 0 0 8px rgba(239,68,68,0.8);
-            animation: live-pulse 1.5s ease infinite;
-        }
-
-        @keyframes live-pulse {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.6; transform: scale(0.85); }
-        }
-
-        .topbar-spacer { flex: 1; }
-
-        .topbar-clock {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 16px;
-            font-weight: 700;
-            color: rgba(255,255,255,0.7);
-            letter-spacing: 1px;
-        }
-
-        /* ===== CHANNEL ZAPPING HINT BAR (Interactive TV & Desktop) ===== */
-        #idle-hint-bar {
-            position: absolute;
-            bottom: 0; left: 0; right: 0;
-            height: 56px;
-            z-index: 35;
-            display: flex;
-            align-items: center;
-            padding: 0 32px;
-            gap: 16px;
-            background: linear-gradient(to top, rgba(5,7,15,0.92) 0%, transparent 100%);
-            opacity: 1;
-            transition: opacity 0.3s ease;
-            pointer-events: auto;
-        }
-
-        .hint-item {
-            display: flex;
-            align-items: center;
-            gap: 7px;
-            font-size: 13px;
-            color: rgba(255,255,255,0.65);
-            cursor: pointer;
-            padding: 6px 12px;
-            border-radius: 8px;
-            background: rgba(255,255,255,0.03);
-            border: 1px solid rgba(255,255,255,0.06);
-            transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease;
-        }
-
-        .hint-item:hover, .hint-item:active {
-            background: rgba(99,102,241,0.2);
-            border-color: rgba(99,102,241,0.5);
-            color: #fff;
-            transform: translateY(-1px);
-        }
-
-        .hint-key {
-            padding: 3px 8px;
-            border-radius: 5px;
-            background: rgba(255,255,255,0.12);
-            border: 1px solid rgba(255,255,255,0.2);
-            color: #818cf8;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>CloudStream TV</title>
+  <link rel="stylesheet" href="css/app.css">
+  <!-- Samsung TV WebAPIs (present on real Tizen TVs, harmlessly ignored in browser) -->
+  <script type="text/javascript" src="$WEBAPIS/webapis/webapis.js"></script>
+  <!-- HLS.js for PC browser preview of .m3u8 live channels -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
 </head>
-<body class="low-spec-mode">
-<!-- ===== APP SPLASH GUARD ===== -->
-<div id="app-splash-guard">
-    <img src="assets/icon.png" style="width:84px;height:84px;object-fit:cover;border-radius:22px;box-shadow:0 0 35px rgba(124,58,237,0.6);" alt="AstraTV">
-    <div class="splash-title">Astra<span>TV</span></div>
-    <div class="splash-dots"><div></div><div></div><div></div></div>
-</div>
-<script>
-/* CRITICAL: This is independent of ALL other JS - fires even if app.js crashes */
-(function() {
-    function dismissSplashNow() {
-        var s = document.getElementById('app-splash-guard');
-        if (!s || s._dismissed) return;
-        s._dismissed = true;
-        s.style.opacity = '0';
-        s.style.transition = 'opacity 0.5s ease';
-        setTimeout(function() { if (s && s.parentNode) s.parentNode.removeChild(s); }, 600);
-    }
-    // Expose globally so app.js can call it early
-    window._astraHideSplash = dismissSplashNow;
-    // ABSOLUTE GUARANTEE: dismiss after 4 seconds regardless of everything
-    setTimeout(dismissSplashNow, 4000);
-    // Global JS error handler: if anything crashes, still show the UI
-    window.onerror = function(msg, src, line, col, err) {
-        console.error('[AstraTV] JS Error:', msg, 'at', src, line);
-        setTimeout(dismissSplashNow, 1500);
-        return false; // allow default browser error handling
-    };
-    window.addEventListener('unhandledrejection', function(e) {
-        console.warn('[AstraTV] Unhandled promise rejection:', e.reason);
-        setTimeout(dismissSplashNow, 1500);
-    });
-})();
-</script>
-<div id="app-viewport">
-
-    <!-- ===== SVG FILTERS: AI Clarity & HDR (Zero RAM) ===== -->
-    <svg style="position:absolute;width:0;height:0;pointer-events:none;overflow:hidden;" aria-hidden="true">
-        <defs>
-            <filter id="ai-clarity-low" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
-                <feConvolveMatrix order="3" divisor="1" bias="0" preserveAlpha="true"
-                    kernelMatrix="0 -0.25 0 -0.25 2.0 -0.25 0 -0.25 0"/>
-            </filter>
-            <filter id="ai-clarity-med" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
-                <feConvolveMatrix order="3" divisor="1" bias="0" preserveAlpha="true"
-                    kernelMatrix="0 -0.45 0 -0.45 2.8 -0.45 0 -0.45 0"/>
-            </filter>
-            <filter id="ai-clarity-high" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
-                <feConvolveMatrix order="3" divisor="1" bias="0" preserveAlpha="true"
-                    kernelMatrix="-0.15 -0.55 -0.15 -0.55 3.8 -0.55 -0.15 -0.55 -0.15"/>
-            </filter>
-        </defs>
-    </svg>
-
-    <!-- ===== 1. VIDEO PLAYER SURFACE ===== -->
-    <main id="player-container">
-        <video id="main-video" autoplay playsinline muted poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></video>
-        <div id="multiview-surface"></div>
-
-        <!-- Buffering -->
-        <div id="player-buffering-spinner">
-            <div class="spinner-ring"></div>
-            <div class="spinner-label">Loading Stream</div>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Left Sidebar Rail -->
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">CS</div>
+        <div class="brand-text">
+          <div class="brand-title">CloudStream</div>
+          <div class="brand-sub">Tizen TV Hub</div>
         </div>
+      </div>
 
-        <!-- Error Toast -->
-        <div id="player-error-toast" class="modal-card"
-             style="display:none;position:absolute;bottom:120px;left:50%;transform:translateX(-50%);width:auto;padding:14px 24px;z-index:40;border-radius:10px;">
-            Stream unavailable. Switching to fallback...
-        </div>
+      <nav class="nav-list" id="navList">
+        <button class="nav-item focusable active" data-nav="home" data-focus-group="nav">
+          <span class="nav-icon">&#8962;</span>
+          <span class="nav-label">Home</span>
+        </button>
+        <button class="nav-item focusable" data-nav="streams" data-focus-group="nav">
+          <span class="nav-icon">&#128250;</span>
+          <span class="nav-label">Live TV / IPTV</span>
+        </button>
+        <button class="nav-item focusable" data-nav="movies" data-focus-group="nav">
+          <span class="nav-icon">&#127916;</span>
+          <span class="nav-label">Movies &amp; Series</span>
+        </button>
+        <button class="nav-item focusable" data-nav="music" data-focus-group="nav">
+          <span class="nav-icon">&#127925;</span>
+          <span class="nav-label">Music &amp; Radio</span>
+        </button>
+        <button class="nav-item focusable" data-nav="repos" data-focus-group="nav">
+          <span class="nav-icon">&#128230;</span>
+          <span class="nav-label">Repositories</span>
+        </button>
+        <button class="nav-item focusable" data-nav="search" data-focus-group="nav">
+          <span class="nav-icon">&#128269;</span>
+          <span class="nav-label">Search</span>
+        </button>
+        <button class="nav-item focusable" data-nav="library" data-focus-group="nav">
+          <span class="nav-icon">&#9733;</span>
+          <span class="nav-label">Library</span>
+        </button>
+        <button class="nav-item focusable" data-nav="settings" data-focus-group="nav">
+          <span class="nav-icon">&#9881;</span>
+          <span class="nav-label">Settings</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div id="tvStatusBadge" class="status-badge">Backend: Connecting...</div>
+      </div>
+    </aside>
+
+    <!-- Main Content Viewport -->
+    <main id="mainContent" class="main-content">
+      <!-- Dynamic view rendered by js/app.js -->
     </main>
+  </div>
 
-    <!-- ===== 2. TOP NAVIGATION BAR ===== -->
-    <header id="app-topbar">
-        <div class="topbar-brand">
-            <div class="brand-logo-icon" style="background:transparent;overflow:hidden;">
-                <img src="assets/icon.png" alt="AstraTV" style="width:100%;height:100%;object-fit:cover;border-radius:10px;">
-            </div>
-            <div class="brand-name">Astra<span>TV</span></div>
+  <!-- Repo / Movie Detail Modal -->
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div id="modalBox" class="modal-box">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle" class="modal-title">Details</h2>
+          <p id="modalSubtitle" class="modal-subtitle"></p>
         </div>
-        <div class="topbar-live-badge">
-            <span class="icon-live-dot"></span>
-            LIVE
-        </div>
-        <div class="topbar-spacer"></div>
-        <div class="topbar-clock" id="topbar-clock">00:00</div>
-    </header>
-
-    <!-- ===== 3. OSD CHANNEL NUMBER ZAP BADGE ===== -->
-    <div id="osd-zap-badge">01</div>
-
-    <!-- ===== 4. OSD CHANNEL BANNER (Bottom Overlay) ===== -->
-    <section id="osd-channel-banner" aria-label="Channel Info">
-        <div class="osd-top-row">
-            <div class="osd-ch-identity">
-                <span id="osd-ch-number" class="osd-ch-number">01</span>
-                <img id="osd-ch-logo" class="osd-ch-logo" src="assets/banner.jpg" alt="Logo" onerror="this.style.display='none'">
-                <div class="osd-ch-details">
-                    <h1 id="osd-ch-name" class="osd-ch-name">Loading Channel...</h1>
-                    <div class="osd-tech-badges">
-                        <button id="osd-btn-quality" class="badge badge-res badge-interactive" title="Select Video Quality">
-                            <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-                            <span id="osd-ch-res">Auto (1080p)</span>
-                        </button>
-                        <button id="osd-btn-hdr" class="badge badge-hdr badge-interactive" title="HDR Tone Mapping">
-                            <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-                            <span id="osd-ch-hdr">HDR10 Auto</span>
-                        </button>
-                        <button id="osd-btn-clarity" class="badge badge-clarity badge-interactive" title="AI Clarity Boost">
-                            <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
-                            <span id="osd-ch-clarity">AI: Med</span>
-                        </button>
-                        <button id="osd-btn-color" class="badge badge-color badge-interactive" title="Vibrance">
-                            <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.5-1.1-.3-.3-.5-.7-.5-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-5.5-4.5-10-10-10z"/></svg>
-                            <span id="osd-ch-color">Vivid HDR</span>
-                        </button>
-                        <button id="osd-btn-audio" class="badge badge-audio badge-interactive" title="Audio Track">
-                            <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                            <span id="osd-ch-audio">Stereo</span>
-                        </button>
-                        <button id="osd-btn-aspect" class="badge badge-aspect badge-interactive" title="Aspect Ratio">
-                            <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/></svg>
-                            <span id="osd-ch-aspect">16:9</span>
-                        </button>
-                        <span class="badge" style="background:rgba(239,68,68,0.12);border-color:rgba(239,68,68,0.3);color:#f87171;">
-                            <span class="icon-live-dot"></span>
-                            HLS LIVE
-                        </span>
-                        <span id="osd-fps-badge" class="badge" style="background:rgba(16,185,129,0.12);border-color:rgba(16,185,129,0.3);color:#34d399;" title="Real-Time V-Sync Cadence & Frame Rate">
-                            <span class="icon-live-dot" style="background:#34d399;"></span>
-                            <span id="osd-fps-val">60 FPS</span>
-                        </span>
-                    </div>
-                </div>
-            </div>
-            <div class="osd-clock" id="osd-system-clock">00:00</div>
-        </div>
-
-        <div class="osd-prog-row">
-            <div class="osd-prog-meta">
-                <span id="osd-prog-title" class="osd-prog-title">Loading Program Info...</span>
-                <div class="osd-prog-time-group">
-                    <span id="osd-prog-time" class="osd-prog-time">--:-- - --:--</span>
-                    <span id="osd-prog-left" class="osd-prog-left"></span>
-                </div>
-            </div>
-            <div class="osd-progress-track">
-                <div id="osd-prog-progress" class="osd-progress-fill"></div>
-            </div>
-            <div id="osd-next-prog" class="osd-next-prog">Next: —</div>
-        </div>
-    </section>
-
-    <!-- ===== 5. IDLE HINT BAR (Interactive TV & Desktop) ===== -->
-    <div id="idle-hint-bar" class="visible">
-        <div id="hint-btn-channels" class="hint-item"><span class="hint-key">◀</span> Channels</div>
-        <div id="hint-btn-menu" class="hint-item"><span class="hint-key">▶</span> Quick Menu</div>
-        <div id="hint-btn-info" class="hint-item"><span class="hint-key">OK</span> Show Info</div>
-        <div id="hint-btn-guide" class="hint-item"><span class="hint-key">GUIDE</span> TV Guide</div>
-        <div id="hint-btn-zap-prev" class="hint-item"><span class="hint-key">▲</span> Prev CH</div>
-        <div id="hint-btn-zap-next" class="hint-item"><span class="hint-key">▼</span> Next CH</div>
+        <button id="modalCloseBtn" class="btn btn-secondary focusable" data-focus-group="modal">Close (Return)</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
     </div>
+  </div>
 
-    <!-- ===== 6. 2D EPG TV GUIDE ===== -->
-    <section id="epg-overlay" aria-label="TV Guide">
-        <div class="epg-detail-pane">
-            <div class="epg-detail-left">
-                <img id="epg-detail-ch-logo" class="epg-detail-ch-logo" src="assets/banner.jpg" alt="" onerror="this.style.display='none'">
-                <div class="epg-detail-content">
-                    <div class="epg-detail-channel-meta">
-                        <span id="epg-detail-ch-name" class="epg-detail-ch-name">Channel Name</span>
-                        <span id="epg-detail-category" class="epg-detail-category-badge">Live</span>
-                        <span id="epg-detail-time" class="epg-detail-time-range">--:-- - --:--</span>
-                    </div>
-                    <h2 id="epg-detail-title" class="epg-detail-title">Program Title</h2>
-                    <p id="epg-detail-desc" class="epg-detail-desc">Select a program to see its details here.</p>
-                </div>
-            </div>
-            <div class="epg-detail-right">
-                <div class="epg-detail-clock" id="epg-live-clock">00:00</div>
-                <div class="epg-shortcuts-hint">
-                    <span><span class="key-hint">D-PAD</span> Navigate</span>
-                    <span><span class="key-hint">OK</span> Watch</span>
-                    <span><span class="key-hint">BACK</span> Exit</span>
-                </div>
-            </div>
+  <!-- Fullscreen Video / Audio Player Overlay -->
+  <div id="playerOverlay" class="player-overlay hidden">
+    <video id="html5Video" class="video-element" playsinline></video>
+    <object id="avplayContainer" type="application/avplayer" class="avplay-element hidden"></object>
+
+    <div id="playerHud" class="player-hud">
+      <div class="player-top">
+        <div class="player-title-wrap">
+          <div id="playerTitle" class="player-title">Now Playing</div>
+          <div id="playerMeta" class="player-meta">Initializing...</div>
         </div>
-        <div class="epg-grid-container">
-            <div id="epg-channels-column"></div>
-            <div id="epg-scroll-area">
-                <div id="epg-timeline-header"></div>
-                <div id="epg-programs-matrix"></div>
-                <div id="epg-current-time-marker"></div>
-            </div>
+        <button id="playerBackBtn" class="btn btn-secondary focusable" data-focus-group="player">Back (Return)</button>
+      </div>
+
+      <div class="player-center-status" id="playerCenterStatus"></div>
+
+      <div class="player-bottom">
+        <div class="progress-track">
+          <div id="playerProgressFill" class="progress-fill"></div>
         </div>
-    </section>
-
-    <!-- ===== 7. CHANNEL LIST LEFT DRAWER ===== -->
-    <aside id="channel-list-drawer" aria-label="Live Channels">
-        <div class="drawer-header">
-            <div class="drawer-title-row">
-                <div class="drawer-title-wrap">
-                    <svg class="ui-icon ui-icon-sm drawer-title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
-                    <h3>Live Channels</h3>
-                </div>
-                <span id="drawer-provider-badge" class="drawer-provider-badge">FHD IPTV</span>
-            </div>
-
-            <!-- Provider Switcher Full-Width Segmented Bar -->
-            <div class="provider-switch-pill" id="provider-switch-pill">
-                <button id="provider-btn-elitestreams" class="provider-pill-btn active" data-provider="elitestreams" title="Highest Quality 1080p FHD Broadcast Streams (JioTV+, Sony LIV, FanCode)"><span class="provider-dot"></span>EliteStreams 💎</button>
-                <button id="provider-btn-sonyzeestar" class="provider-pill-btn" data-provider="sonyzeestar"><span class="provider-dot"></span>Sony · Zee · Star</button>
-                <button id="provider-btn-livebox" class="provider-pill-btn" data-provider="livebox"><span class="provider-dot"></span>Livebox</button>
-                <button id="provider-btn-jioplus" class="provider-pill-btn" data-provider="jioplus" title="Unofficial community Clearkey scraper"><span class="provider-dot"></span>Jio TV Plus</button>
-            </div>
-
-            <!-- EliteStreams Highest Quality 1080p FHD Status & Sync Banner -->
-            <div id="drawer-elitestreams-banner" class="drawer-provider-banner" style="display:none; background: linear-gradient(135deg, rgba(236,72,153,0.18) 0%, rgba(139,92,246,0.18) 100%); border-color: rgba(236,72,153,0.4);">
-                <div class="jio-banner-content">
-                    <div class="jio-banner-icon-wrap" style="background: rgba(236,72,153,0.3); color: #f472b6;">
-                        <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    </div>
-                    <div class="jio-banner-info">
-                        <strong id="drawer-elitestreams-user">EliteStreams (1080p FHD Broadcast)</strong>
-                        <span id="drawer-elitestreams-sub">Direct OTT CDN · 50/60fps Sports Feeds</span>
-                    </div>
-                </div>
-                <button id="btn-elitestreams-refresh" class="jio-banner-btn" style="background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff;">🔄 Sync Now</button>
-            </div>
-
-            <!-- Jio TV Plus (Community Relay) Auto-Refresh & Token Sync Banner -->
-            <div id="drawer-jioplus-banner" class="drawer-provider-banner" style="display:none; background: linear-gradient(135deg, rgba(79,110,247,0.15) 0%, rgba(124,58,237,0.15) 100%); border-color: rgba(79,110,247,0.35);">
-                <div class="jio-banner-content">
-                    <div class="jio-banner-icon-wrap" style="background: rgba(79,110,247,0.25); color: #818cf8;">
-                        <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    </div>
-                    <div class="jio-banner-info">
-                        <strong id="drawer-jioplus-user">Jio TV Plus (Community)</strong>
-                        <span id="drawer-jioplus-sub">Auto-Refreshed: Every 6 Hours</span>
-                    </div>
-                </div>
-                <button id="btn-jioplus-refresh" class="jio-banner-btn" style="background: #4f6ef7; color: #fff;">🔄 Sync Now</button>
-            </div>
-
-
-
-            <div class="cat-tabs-scroll">
-                <!-- Category tabs populated dynamically -->
-            </div>
+        <div class="player-controls-row">
+          <div class="player-buttons">
+            <button id="btnRew" class="btn btn-control focusable" data-focus-group="player">&#9664;&#9664; 10s</button>
+            <button id="btnPlayPause" class="btn btn-primary focusable" data-focus-group="player">Pause</button>
+            <button id="btnFwd" class="btn btn-control focusable" data-focus-group="player">10s &#9654;&#9654;</button>
+            <button id="btnStop" class="btn btn-control focusable" data-focus-group="player">&#9632; Stop</button>
+          </div>
+          <div id="playerTime" class="player-time">00:00 / 00:00</div>
         </div>
-        <div id="drawer-channels-list">
-            <!-- Channel items populated dynamically -->
-        </div>
-    </aside>
-
-    <!-- ===== 8. QUICK ACTIONS RIGHT DRAWER ===== -->
-    <aside id="quick-menu-drawer" aria-label="Quick Actions">
-        <div class="quick-menu-title">
-            <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>Quick Actions</span>
-        </div>
-
-        <div class="quick-menu-group">
-            <span class="quick-menu-section-label">Playback Controls</span>
-            <button id="action-guide" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                </span> TV Guide (EPG)
-            </button>
-            <button id="action-fav" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                </span> Toggle Favorite
-            </button>
-            <button id="action-hdr-open" class="menu-btn">
-                <span class="menu-icon icon-hdr">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-                </span> HDR Tone Mapping
-            </button>
-            <button id="action-clarity-open" class="menu-btn">
-                <span class="menu-icon icon-clarity">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
-                </span> AI Clarity Boost
-            </button>
-            <button id="action-color-open" class="menu-btn">
-                <span class="menu-icon icon-color">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.5-1.1-.3-.3-.5-.7-.5-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-5.5-4.5-10-10-10z"/></svg>
-                </span> Vibrance & Color
-            </button>
-            <button id="action-quality-open" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-                </span> Video Quality
-            </button>
-            <button id="action-aspect-open" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/></svg>
-                </span> Aspect Ratio
-            </button>
-            <button id="action-audio-open" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                </span> Audio Track
-            </button>
-            <button id="action-pip" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="10" width="8" height="8" rx="1"/></svg>
-                </span> Picture in Picture
-            </button>
-        </div>
-
-        <div class="quick-menu-group">
-            <span class="quick-menu-section-label">Multi-View</span>
-            <button id="action-mv-1" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
-                </span> Solo Screen (1×1)
-            </button>
-            <button id="action-mv-2" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="18" rx="2"/><rect x="13" y="3" width="8" height="18" rx="2"/></svg>
-                </span> Dual Screen (50/50)
-            </button>
-            <button id="action-mv-4" class="menu-btn">
-                <span class="menu-icon">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>
-                </span> Quad Screen (2×2)
-            </button>
-        </div>
-
-        <div class="quick-menu-group">
-            <span class="quick-menu-section-label">Providers</span>
-            <button id="btn-open-elitestreams" class="menu-btn active-provider-btn" style="background:linear-gradient(135deg,rgba(236,72,153,0.2),rgba(139,92,246,0.2));border:1px solid rgba(255,255,255,0.25);">
-                <span class="menu-icon" style="border:none;background:linear-gradient(135deg,#ec4899,#8b5cf6);color:#fff;">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                </span> EliteStreams (Highest Quality 1080p)
-            </button>
-            <button id="btn-open-sonyzeestar" class="menu-btn" style="background:linear-gradient(135deg,rgba(239,68,68,0.2),rgba(59,130,246,0.2));border:1px solid rgba(255,255,255,0.2);">
-                <span class="menu-icon" style="border:none;background:linear-gradient(135deg,#ef4444,#3b82f6);color:#fff;">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                </span> Sony · Zee · Star (1080p FHD)
-            </button>
-            <button id="btn-open-jioplus" class="menu-btn" title="Unofficial community Clearkey scraper">
-                <span class="menu-icon icon-jioplus" style="border:none;background:linear-gradient(135deg,#0284c7,#0369a1);color:#fff;">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                </span> Jio TV Plus (Community Scraper)
-            </button>
-            <button id="btn-open-xtream" class="menu-btn">
-                <span class="menu-icon icon-xtream">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                </span> Xtream Codes
-            </button>
-            <button id="btn-open-m3u" class="menu-btn">
-                <span class="menu-icon icon-m3u">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-                </span> Load M3U Playlist
-            </button>
-        </div>
-
-        <div class="quick-menu-group">
-            <span class="quick-menu-section-label">Device & Hardware</span>
-            <button id="action-performance-open" class="menu-btn">
-                <span class="menu-icon icon-perf">
-                    <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-                </span> 1GB RAM & TV Optimizer
-            </button>
-        </div>
-    </aside>
-
-    <!-- ===== 9. MODAL: HDR TONE MAPPING ===== -->
-    <div id="modal-hdr" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-hdr">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-                </div>
-                <div>
-                    <h2>HDR Tone Mapping</h2>
-                    <p>Simulates wide color gamut (BT.2020) and expands highlight luminance. Zero RAM — GPU shader only.</p>
-                </div>
-            </div>
-            <div id="hdr-options-list" class="options-selection-grid"></div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Close</button>
-            </div>
-        </div>
+      </div>
     </div>
+  </div>
 
-    <!-- ===== 10. MODAL: AI CLARITY BOOST ===== -->
-    <div id="modal-clarity" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-clarity">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
-                </div>
-                <div>
-                    <h2>AI Clarity Boost (CAS)</h2>
-                    <p>Sharpens edges and removes IPTV compression artifacts. AMD CAS algorithm — Zero extra RAM.</p>
-                </div>
-            </div>
-            <div id="clarity-options-list" class="options-selection-grid"></div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Close</button>
-            </div>
-        </div>
-    </div>
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
 
-    <!-- ===== 11. MODAL: VIBRANCE & COLOR ===== -->
-    <div id="modal-color" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-color">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.5-1.1-.3-.3-.5-.7-.5-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-5.5-4.5-10-10-10z"/></svg>
-                </div>
-                <div>
-                    <h2>Fast Luma Peaking & Vibrance</h2>
-                    <p>Fixes washed-out broadcast colors, restores dynamic contrast and boosts vibrant sports tones. Zero RAM.</p>
-                </div>
-            </div>
-            <div id="color-options-list" class="options-selection-grid"></div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Close</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===== 12. MODAL: VIDEO QUALITY ===== -->
-    <div id="modal-quality" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-quality">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-                </div>
-                <div>
-                    <h2>Video Quality & Resolution</h2>
-                    <p>Choose an adaptive bitrate profile or lock to a specific resolution for stable playback.</p>
-                </div>
-            </div>
-            <div id="quality-options-list" class="options-selection-grid"></div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Close</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===== 13. MODAL: ASPECT RATIO ===== -->
-    <div id="modal-aspect" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-aspect">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/></svg>
-                </div>
-                <div>
-                    <h2>Aspect Ratio Mode</h2>
-                    <p>Format video to match your TV display and eliminate black bars or letterboxing.</p>
-                </div>
-            </div>
-            <div id="aspect-options-list" class="options-selection-grid"></div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Close</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===== 14. MODAL: AUDIO TRACK ===== -->
-    <div id="modal-audio" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-audio">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                </div>
-                <div>
-                    <h2>Audio Track & Language</h2>
-                    <p>Switch between multi-language broadcasts, stereo, and surround sound audio tracks.</p>
-                </div>
-            </div>
-            <div id="audio-options-list" class="options-selection-grid"></div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Close</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===== 15. MODAL: XTREAM CODES ===== -->
-    <div id="modal-xtream" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-xtream">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                </div>
-                <div>
-                    <h2>Xtream Codes Provider</h2>
-                    <p>Connect to your Xtream Codes IPTV provider for live channels, categories and EPG.</p>
-                </div>
-            </div>
-            <div class="modal-input-group">
-                <input type="text" id="xtream-server" class="modal-input" placeholder="Server URL (e.g. http://my-iptv.com)">
-                <input type="text" id="xtream-user" class="modal-input" placeholder="Username">
-                <input type="password" id="xtream-pass" class="modal-input" placeholder="Password">
-            </div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Cancel</button>
-                <button id="xtream-submit-btn" class="btn-primary">Connect & Sync</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===== 16. MODAL: M3U PLAYLIST ===== -->
-    <div id="modal-m3u" class="modal-overlay">
-        <div class="modal-card">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-m3u">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
-                </div>
-                <div>
-                    <h2>Load M3U Playlist</h2>
-                    <p>Upload a local .m3u file or paste raw M3U text with tvg-id and group-title tags.</p>
-                </div>
-            </div>
-            <div class="modal-input-group">
-                <input type="file" id="m3u-file-input" class="modal-input" accept=".m3u,.m3u8,.txt">
-                <textarea id="m3u-textarea" class="modal-input" rows="4" placeholder="Or paste #EXTM3U content here..."></textarea>
-            </div>
-            <div class="modal-actions">
-                <button class="btn-secondary modal-close-btn">Cancel</button>
-                <button id="m3u-submit-btn" class="btn-primary">Import Playlist</button>
-            </div>
-        </div>
-    </div>
-
-
-    <!-- ===== 18. MODAL: 1GB RAM & HARDWARE OPTIMIZER ===== -->
-    <div id="modal-performance" class="modal-overlay">
-        <div class="modal-card" style="max-width:540px;">
-            <button class="modal-close-btn" aria-label="Close">
-                <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-            </button>
-            <div class="modal-header-row">
-                <div class="modal-header-icon icon-perf">
-                    <svg class="ui-icon ui-icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-                </div>
-                <div>
-                    <h2>1GB RAM & TV Optimizer</h2>
-                    <p>Hardware buffer, CPU throttle & Mali GPU fill-rate management.</p>
-                </div>
-            </div>
-
-            <!-- Live Hardware & RAM Telemetry -->
-            <div class="perf-gauge-card">
-                <div class="perf-gauge-header">
-                    <span>JS Heap Memory Pressure</span>
-                    <span id="perf-ram-text" style="color:var(--brand-accent);">-- MB / -- MB</span>
-                </div>
-                <div class="perf-gauge-bar-track">
-                    <div id="perf-ram-bar" class="perf-gauge-bar-fill" style="width: 25%;"></div>
-                </div>
-                <div class="perf-info-chips">
-                    <span class="perf-chip">Profile: <strong id="perf-detected-profile">1GB Android TV</strong></span>
-                    <span class="perf-chip">CPU: <strong id="perf-detected-cores">4 Cores</strong></span>
-                    <span class="perf-chip">GPU Fill: <strong id="perf-detected-gpu">Mali Optimized</strong></span>
-                </div>
-            </div>
-
-            <!-- Optimization Profiles Selection -->
-            <div id="perf-options-list" class="options-selection-grid"></div>
-
-            <!-- Server Connection Configuration -->
-            <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:12px 14px;margin-top:14px;">
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-                    <span style="font-size:12px;font-weight:700;color:rgba(255,255,255,0.7);text-transform:uppercase;letter-spacing:0.8px;">Backend Server (LAN / IP)</span>
-                    <span id="perf-server-status" style="font-size:11px;color:#10b981;font-weight:600;">● Ready</span>
-                </div>
-                <div style="display:flex;gap:8px;">
-                    <input type="text" id="input-api-server" class="modal-input" placeholder="http://192.168.1.7:3000" style="margin-bottom:0;flex:1;font-size:13px;padding:8px 12px;">
-                    <button id="btn-save-server" class="btn-primary" style="padding:8px 14px;font-size:12px;white-space:nowrap;">Save & Connect</button>
-                </div>
-                <div style="margin-top:8px;">
-                    <button id="btn-auto-detect-server" class="btn-secondary" style="width:100%;font-size:12px;padding:8px 12px;display:flex;align-items:center;justify-content:center;gap:6px;border-color:rgba(99,102,241,0.4);color:#a5b4fc;background:rgba(99,102,241,0.08);">
-                        <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                        <span>🔍 Auto-Scan Wi-Fi for PC (Zero Typing)</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Actions -->
-            <div class="modal-actions" style="margin-top:16px;display:flex;justify-content:space-between;align-items:center;">
-                <button id="btn-purge-ram" class="btn-secondary" style="border-color:rgba(16,185,129,0.3);color:#34d399;display:flex;align-items:center;gap:6px;">
-                    <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
-                    Purge RAM & Buffers
-                </button>
-                <button class="btn-secondary modal-close-btn">Close</button>
-            </div>
-        </div>
-    </div>
-
-
-    <!-- ===== 20. NOTIFICATION TOAST ===== -->
-    <div id="app-toast">Notification</div>
-
-</div><!-- #app-viewport -->
-
-<!-- Application Scripts -->
-<script>
-    window.getAstraApiBase = function() {
-        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.port === '3000') {
-            return '';
-        }
-        var saved = localStorage.getItem('astratv_api_server');
-        if (saved) return saved.replace(/\/+$/, '');
-        // Default to live cloud backend on Render
-        return 'https://astratv-backend.onrender.com';
-    };
-    if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.port === '3000') {
-        window.addEventListener('error', function(e) {
-            try {
-                fetch('/test_log_receiver', { method: 'POST', body: JSON.stringify({ type: 'window_error', msg: e.message, file: e.filename, line: e.lineno }) }).catch(function(){});
-            } catch(_) {}
-        });
-        window.addEventListener('unhandledrejection', function(e) {
-            try {
-                fetch('/test_log_receiver', { method: 'POST', body: JSON.stringify({ type: 'unhandled_rejection', reason: String(e.reason) }) }).catch(function(){});
-            } catch(_) {}
-        });
-    }
-    window.resolveAstraUrl = function(url) {
-        if (!url) return '';
-        if (url.startsWith('http://') || url.startsWith('https://') || url.startsWith('data:') || url.startsWith('blob:')) {
-            return url;
-        }
-        var base = window.getAstraApiBase();
-        if (!base) return url;
-        return base + (url.startsWith('/') ? '' : '/') + url;
-    };
-</script>
-<script defer src="js/icons.js"></script>
-<script defer src="js/performance-manager.js"></script>
-<script defer src="js/discovery-service.js"></script>
-<script defer src="js/sample-data.js"></script>
-<script defer src="js/player-engine.js"></script>
-<script defer src="js/epg-manager.js"></script>
-<script defer src="js/playlist-service.js"></script>
-<script defer src="js/multiview-manager.js"></script>
-<script defer src="js/dpad-controller.js"></script>
-<script defer src="js/app.js"></script>
-
-<script>
-    // Low-CPU Live clock update — cached DOM elements & visibility-aware
-    (function() {
-        let cachedEls = null;
-        let lastMinute = -1;
-
-        function updateClocks() {
-            if (document.hidden) return; // Save CPU when TV is idle or in standby
-            const now = new Date();
-            const min = now.getMinutes();
-            if (min === lastMinute && cachedEls) return;
-            lastMinute = min;
-
-            if (!cachedEls) {
-                cachedEls = ['osd-system-clock', 'epg-live-clock', 'topbar-clock']
-                    .map(id => document.getElementById(id))
-                    .filter(Boolean);
-            }
-
-            const timeStr = now.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', hour12: false });
-            cachedEls.forEach(el => { el.textContent = timeStr; });
-        }
-        setInterval(updateClocks, 2500);
-        updateClocks();
-    })();
-</script>
+  <script type="text/javascript" src="js/repos-data.js"></script>
+  <script type="text/javascript" src="js/player.js"></script>
+  <script type="text/javascript" src="js/remote.js"></script>
+  <script type="text/javascript" src="js/app.js"></script>
 </body>
 </html>

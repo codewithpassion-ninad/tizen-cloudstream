@@ -52,8 +52,11 @@
       var saved = localStorage.getItem("cs_backend_url");
       if (saved) return saved;
     } catch (e) {}
-    if (window.location && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
+    if (window.location && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") && window.location.port === "8080") {
       return "http://localhost:3000";
+    }
+    if (window.location && (window.location.protocol === "http:" || window.location.protocol === "https:")) {
+      return window.location.origin;
     }
     return "http://192.168.0.103:3000";
   }
