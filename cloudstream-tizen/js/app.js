@@ -21,6 +21,15 @@
   var freeIndiaLoading = false;
   var freeIndiaError = "";
 
+  function getRestreamBaseUrl() {
+    try {
+      if (window.location && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
+        return "http://localhost:3000";
+      }
+    } catch (e) {}
+    return "http://192.168.0.108:3000";
+  }
+
   var supremeSportsUpdatedAt = 0;
   var supremeSportsSyncing = false;
   // Verified over 120s continuous segment-by-segment streaming check (200 OK, zero stalls/EOF)
@@ -30,7 +39,8 @@
     { name: "Sony Sports Ten 5", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8" },
     { name: "Star Sports 2", network: "Star Sports", format: "HLS", url: "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8" },
     { name: "Star Sports Khel (1080p)", network: "Star Sports", format: "HLS", url: "http://103.175.73.12:8080/live/151/151_0.m3u8" },
-    { name: "Star Sports 1 HD", network: "Star Sports", format: "MPEG-TS", url: "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts" }
+    { name: "Star Sports 1 HD (PC HLS Restream)", network: "Star Sports", format: "HLS", url: getRestreamBaseUrl() + "/api/restream/star_sports_1_hd/stream.m3u8" },
+    { name: "Star Sports 1 HD (Direct TS)", network: "Star Sports", format: "MPEG-TS", url: "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts" }
   ];
   var supremeSportsChannels = VERIFIED_SUPREME_SPORTS.slice();
 
@@ -49,7 +59,7 @@
       if (isTs) {
         if (xhr.readyState >= 2) {
           var ok = xhr.status === 200;
-          try { xhr.abort(); } catch (e) {}
+          try { xhr.abort(); } catch (e) { }
           finish(ok);
         }
       } else if (xhr.readyState === 4) {
@@ -159,7 +169,7 @@
     try {
       var saved = localStorage.getItem("cs_backend_url");
       if (saved) return saved;
-    } catch (e) {}
+    } catch (e) { }
     if (window.location && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") && window.location.port === "8080") {
       return "http://localhost:3000";
     }
@@ -190,22 +200,22 @@
         var extra = JSON.parse(m3u);
         for (var i = 0; i < extra.length; i++) m3uPlaylists.push(extra[i]);
       }
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function saveFavorites() {
-    try { localStorage.setItem("cs_favorites", JSON.stringify(favorites)); } catch (e) {}
+    try { localStorage.setItem("cs_favorites", JSON.stringify(favorites)); } catch (e) { }
   }
 
   function saveCustomRepos() {
-    try { localStorage.setItem("cs_custom_repos", JSON.stringify(customRepos)); } catch (e) {}
+    try { localStorage.setItem("cs_custom_repos", JSON.stringify(customRepos)); } catch (e) { }
   }
 
   function addHistory(item) {
     historyList = historyList.filter(function (h) { return h.url !== item.url; });
     historyList.unshift({ name: item.name, url: item.url, group: item.group || "Stream", ts: Date.now() });
     if (historyList.length > 20) historyList = historyList.slice(0, 20);
-    try { localStorage.setItem("cs_history", JSON.stringify(historyList)); } catch (e) {}
+    try { localStorage.setItem("cs_history", JSON.stringify(historyList)); } catch (e) { }
   }
 
   function showToast(msg) {
@@ -297,7 +307,7 @@
                   merged.push(c2);
                 }
               }
-            } catch (je2) {}
+            } catch (je2) { }
           }
           backendChannels = merged;
           backendLoaded = true;
@@ -424,23 +434,23 @@
 
     bodyEl.innerHTML =
       '<div style="display:flex; gap:20px; margin-bottom:18px;">' +
-        (item.poster ? '<img src="' + escHtml(item.poster) + '" class="poster-thumb" style="width:120px; height:175px;" />' : '') +
-        '<div>' +
-          '<p style="color:#d1d1f0; line-height:1.5; margin-bottom:12px;">' + escHtml(item.description || "No description available.") + '</p>' +
-          '<div class="card-meta">Genres: ' + escHtml((item.genres || []).join(", ") || "General") + ' | ID: ' + escHtml(item.id) + '</div>' +
-        '</div>' +
+      (item.poster ? '<img src="' + escHtml(item.poster) + '" class="poster-thumb" style="width:120px; height:175px;" />' : '') +
+      '<div>' +
+      '<p style="color:#d1d1f0; line-height:1.5; margin-bottom:12px;">' + escHtml(item.description || "No description available.") + '</p>' +
+      '<div class="card-meta">Genres: ' + escHtml((item.genres || []).join(", ") || "General") + ' | ID: ' + escHtml(item.id) + '</div>' +
+      '</div>' +
       '</div>' +
       '<div class="section-title" style="margin-top:8px;">Watch Options</div>' +
       '<div class="hero-actions" style="margin-bottom:16px;">' +
-        '<button id="btnLaunchNetflix" class="btn btn-secondary focusable">Open Netflix App</button>' +
-        '<button id="btnLaunchPrime" class="btn btn-secondary focusable">Open Prime Video App</button>' +
-        '<button id="btnLaunchHotstar" class="btn btn-secondary focusable">Open JioHotstar App</button>' +
-        '<button id="btnLaunchYouTube" class="btn btn-secondary focusable">Open YouTube App</button>' +
+      '<button id="btnLaunchNetflix" class="btn btn-secondary focusable">Open Netflix App</button>' +
+      '<button id="btnLaunchPrime" class="btn btn-secondary focusable">Open Prime Video App</button>' +
+      '<button id="btnLaunchHotstar" class="btn btn-secondary focusable">Open JioHotstar App</button>' +
+      '<button id="btnLaunchYouTube" class="btn btn-secondary focusable">Open YouTube App</button>' +
       '</div>' +
       '<div id="addonStreamsBox">' +
-        (addonUrl
-          ? '<div style="color:#a78bfa;">Querying configured addon (' + escHtml(addonUrl) + ')...</div>'
-          : '<div style="color:#a3a3c2; font-size:14px;">Tip: Configure a Stremio-compatible addon URL in <b>Settings</b> to resolve playable streams directly here, or launch the official TV app above.</div>') +
+      (addonUrl
+        ? '<div style="color:#a78bfa;">Querying configured addon (' + escHtml(addonUrl) + ')...</div>'
+        : '<div style="color:#a3a3c2; font-size:14px;">Tip: Configure a Stremio-compatible addon URL in <b>Settings</b> to resolve playable streams directly here, or launch the official TV app above.</div>') +
       '</div>';
 
     document.getElementById("btnLaunchNetflix").onclick = function () { launchTizenApp("3201907018807", "Netflix"); };
@@ -472,7 +482,7 @@
             sHtml += '<div class="plugin-item focusable addon-stream-btn" data-url="' + escHtml(st.url) + '" data-title="' + escHtml(item.name + " - " + (st.title || st.name || "Stream")) + '" tabindex="0">' +
               '<div class="plugin-name">' + escHtml(st.name || "Stream " + (i + 1)) + '</div>' +
               '<div class="plugin-info">' + escHtml(st.title || st.url) + '</div>' +
-            '</div>';
+              '</div>';
           }
           sHtml += '</div>';
           box.innerHTML = sHtml;
@@ -507,8 +517,8 @@
     var pinned = isRepoPinned(repo.id);
     bodyEl.innerHTML =
       '<div class="hero-actions" style="margin-bottom:16px;">' +
-        '<button id="btnPinRepo" class="btn btn-primary focusable">' + (pinned ? "Unpin Repo" : "Pin Repo") + '</button>' +
-        '<button id="btnRefreshRepo" class="btn btn-secondary focusable">Fetch Live repo.json</button>' +
+      '<button id="btnPinRepo" class="btn btn-primary focusable">' + (pinned ? "Unpin Repo" : "Pin Repo") + '</button>' +
+      '<button id="btnRefreshRepo" class="btn btn-secondary focusable">Fetch Live repo.json</button>' +
       '</div>' +
       '<p style="color:#a3a3c2; margin-bottom:10px;">' + escHtml(repo.description || "") + '</p>' +
       '<div class="card-meta" style="margin-bottom:16px; word-break:break-all;">Manifest: ' + escHtml(repo.directInstall) + '</div>' +
@@ -552,7 +562,7 @@
                     if (Array.isArray(arr)) {
                       for (var k = 0; k < arr.length; k++) collected.push(arr[k]);
                     }
-                  } catch (je) {}
+                  } catch (je) { }
                 }
                 if (doneCount === lists.length) {
                   if (collected.length > 0) {
@@ -588,7 +598,7 @@
       html += '<div class="plugin-item focusable" tabindex="0">' +
         '<div class="plugin-name">' + escHtml(p.name) + '</div>' +
         '<div class="plugin-info">' + (p.disabled ? "Disabled" : "Directory Entry") + '</div>' +
-      '</div>';
+        '</div>';
     }
     container.innerHTML = html || '<div style="color:#6c6c8a;">No plugins listed.</div>';
   }
@@ -603,7 +613,7 @@
       html += '<div class="plugin-item focusable" tabindex="0">' +
         '<div class="plugin-name">' + escHtml(p.name || p.internalName || "Plugin") + '</div>' +
         '<div class="plugin-info">' + escHtml(langs + " " + ver) + (p.authors && p.authors.length ? " | " + escHtml(p.authors[0]) : "") + '</div>' +
-      '</div>';
+        '</div>';
     }
     container.innerHTML = html;
   }
@@ -659,18 +669,18 @@
 
     var html =
       '<div class="hero-card">' +
-        '<div>' +
-          '<span class="hero-badge">CLOUDSTREAM + ASTRATV UNIFIED HUB</span>' +
-          '<h1 class="hero-title">CloudStream TV Hub</h1>' +
-          '<p class="hero-desc">Live Indian &amp; Sports TV via AstraTV Backend (Sanskaar, Zee/Colors/Sony Marathi, Sony SAB, Star &amp; Sony Sports, Cartoons), OTT Movies &amp; Series Catalog, Music &amp; Radio, and CloudStream Repositories in one place.</p>' +
-          '<div class="hero-actions">' +
-            '<button id="heroSupremeSportsBtn" class="btn btn-primary focusable">&#127942; Supreme Sports (' + supremeSportsChannels.length + ')</button>' +
-            '<button id="heroLiveBtn" class="btn btn-secondary focusable">&#128250; Watch Live TV (' + backendChannels.length + ')</button>' +
-            '<button id="heroMoviesBtn" class="btn btn-secondary focusable">&#127916; Movies &amp; Series</button>' +
-            '<button id="heroMusicBtn" class="btn btn-secondary focusable">&#127925; Music &amp; Radio</button>' +
-            '<button id="heroReposBtn" class="btn btn-secondary focusable">&#128230; Repositories</button>' +
-          '</div>' +
-        '</div>' +
+      '<div>' +
+      '<span class="hero-badge">CLOUDSTREAM + ASTRATV UNIFIED HUB</span>' +
+      '<h1 class="hero-title">CloudStream TV Hub</h1>' +
+      '<p class="hero-desc">Live Indian &amp; Sports TV via AstraTV Backend (Sanskaar, Zee/Colors/Sony Marathi, Sony SAB, Star &amp; Sony Sports, Cartoons), OTT Movies &amp; Series Catalog, Music &amp; Radio, and CloudStream Repositories in one place.</p>' +
+      '<div class="hero-actions">' +
+      '<button id="heroSupremeSportsBtn" class="btn btn-primary focusable">&#127942; Supreme Sports (' + supremeSportsChannels.length + ')</button>' +
+      '<button id="heroLiveBtn" class="btn btn-secondary focusable">&#128250; Watch Live TV (' + backendChannels.length + ')</button>' +
+      '<button id="heroMoviesBtn" class="btn btn-secondary focusable">&#127916; Movies &amp; Series</button>' +
+      '<button id="heroMusicBtn" class="btn btn-secondary focusable">&#127925; Music &amp; Radio</button>' +
+      '<button id="heroReposBtn" class="btn btn-secondary focusable">&#128230; Repositories</button>' +
+      '</div>' +
+      '</div>' +
       '</div>';
 
     if (reqCh.length > 0) {
@@ -679,10 +689,10 @@
         var ch = reqCh[c];
         html += '<div class="card focusable home-ch-card" data-cidx="' + c + '" tabindex="0">' +
           '<div class="media-row">' +
-            (ch.logo ? '<img src="' + escHtml(ch.logo) + '" class="ch-logo" />' : '') +
-            '<div><div class="card-title">' + escHtml(ch.name) + '</div><div class="card-meta">' + escHtml(ch.category || "Live TV") + ' &bull; ' + escHtml(ch.resolution || "HD") + '</div></div>' +
+          (ch.logo ? '<img src="' + escHtml(ch.logo) + '" class="ch-logo" />' : '') +
+          '<div><div class="card-title">' + escHtml(ch.name) + '</div><div class="card-meta">' + escHtml(ch.category || "Live TV") + ' &bull; ' + escHtml(ch.resolution || "HD") + '</div></div>' +
           '</div>' +
-        '</div>';
+          '</div>';
       }
       html += '</div>';
     }
@@ -694,7 +704,7 @@
         html += '<div class="card focusable recent-stream-card" data-idx="' + h + '" tabindex="0">' +
           '<div class="card-top"><div class="card-title">' + escHtml(hs.name) + '</div><span class="card-badge">' + escHtml(hs.group) + '</span></div>' +
           '<div class="card-meta" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + escHtml(hs.url) + '</div>' +
-        '</div>';
+          '</div>';
       }
       html += '</div>';
     }
@@ -756,16 +766,16 @@
       contentHtml = '<div style="margin-bottom:14px; display:flex; align-items:center; gap:14px;">' +
         '<button id="btnRefreshSupreme" class="btn btn-secondary focusable">Refresh Live Sports URLs</button>' +
         '<span style="color:#a3a3c2; font-size:14px;">Auto-synced from iqbal8846/sports-iptv (' + visibleList.length + ' channels, HLS prioritized)</span>' +
-      '</div><div class="cards-grid">';
+        '</div><div class="cards-grid">';
       for (var ss = 0; ss < visibleList.length; ss++) {
         var sch = visibleList[ss];
         contentHtml += '<div class="card focusable supreme-sports-card" data-ssidx="' + ss + '" tabindex="0">' +
           '<div class="card-top">' +
-            '<div class="card-title">' + escHtml(sch.name) + '</div>' +
-            '<span class="card-badge">' + escHtml(sch.format) + '</span>' +
+          '<div class="card-title">' + escHtml(sch.name) + '</div>' +
+          '<span class="card-badge">' + escHtml(sch.format) + '</span>' +
           '</div>' +
           '<div class="card-meta">' + escHtml(sch.network) + ' &bull; Live TV</div>' +
-        '</div>';
+          '</div>';
       }
       contentHtml += '</div>';
     } else if (activeTvFilter === "freesports") {
@@ -796,13 +806,13 @@
           var fch = visibleList[fs];
           contentHtml += '<div class="card focusable free-sports-card" data-fsidx="' + fs + '" tabindex="0">' +
             '<div class="media-row">' +
-              (fch.logo ? '<img src="' + escHtml(fch.logo) + '" class="ch-logo" />' : '') +
-              '<div style="min-width:0; flex:1;">' +
-                '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(fch.name) + '</div>' +
-                '<div class="card-meta">IPTV-Org Sports &bull; Free Legal</div>' +
-              '</div>' +
+            (fch.logo ? '<img src="' + escHtml(fch.logo) + '" class="ch-logo" />' : '') +
+            '<div style="min-width:0; flex:1;">' +
+            '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(fch.name) + '</div>' +
+            '<div class="card-meta">IPTV-Org Sports &bull; Free Legal</div>' +
             '</div>' +
-          '</div>';
+            '</div>' +
+            '</div>';
         }
         contentHtml += '</div>';
       }
@@ -834,13 +844,13 @@
           var ich = visibleList[fi];
           contentHtml += '<div class="card focusable free-india-card" data-fiidx="' + fi + '" tabindex="0">' +
             '<div class="media-row">' +
-              (ich.logo ? '<img src="' + escHtml(ich.logo) + '" class="ch-logo" />' : '') +
-              '<div style="min-width:0; flex:1;">' +
-                '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(ich.name) + '</div>' +
-                '<div class="card-meta">' + escHtml(ich.group || "India") + ' &bull; IPTV-Org</div>' +
-              '</div>' +
+            (ich.logo ? '<img src="' + escHtml(ich.logo) + '" class="ch-logo" />' : '') +
+            '<div style="min-width:0; flex:1;">' +
+            '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(ich.name) + '</div>' +
+            '<div class="card-meta">' + escHtml(ich.group || "India") + ' &bull; IPTV-Org</div>' +
             '</div>' +
-          '</div>';
+            '</div>' +
+            '</div>';
         }
         contentHtml += '</div>';
       }
@@ -849,13 +859,13 @@
       contentHtml += '<div class="input-row">' +
         '<input id="directStreamInput" class="tv-input focusable" type="text" placeholder="Paste stream URL (.m3u8, .mp4) or M3U playlist URL..." />' +
         '<button id="btnPlayDirect" class="btn btn-primary focusable">Play URL</button>' +
-      '</div><div class="cards-grid">';
+        '</div><div class="cards-grid">';
       for (var m = 0; m < pl.items.length; m++) {
         var it = pl.items[m];
         contentHtml += '<div class="card focusable m3u-card" data-midx="' + m + '" tabindex="0">' +
           '<div class="card-top"><div class="card-title">' + escHtml(it.name) + '</div><span class="card-badge">' + escHtml(it.group) + '</span></div>' +
           '<div class="card-meta">' + escHtml(it.url) + '</div>' +
-        '</div>';
+          '</div>';
       }
       contentHtml += '</div>';
     } else if (!backendLoaded) {
@@ -867,13 +877,13 @@
         var ch = visibleList[i];
         contentHtml += '<div class="card focusable live-ch-card" data-lidx="' + i + '" tabindex="0">' +
           '<div class="media-row">' +
-            (ch.logo ? '<img src="' + escHtml(ch.logo) + '" class="ch-logo" />' : '') +
-            '<div style="min-width:0; flex:1;">' +
-              '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(ch.name) + '</div>' +
-              '<div class="card-meta">' + escHtml(ch.category || "Live TV") + ' &bull; ' + escHtml(ch.resolution || "HD") + '</div>' +
-            '</div>' +
+          (ch.logo ? '<img src="' + escHtml(ch.logo) + '" class="ch-logo" />' : '') +
+          '<div style="min-width:0; flex:1;">' +
+          '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(ch.name) + '</div>' +
+          '<div class="card-meta">' + escHtml(ch.category || "Live TV") + ' &bull; ' + escHtml(ch.resolution || "HD") + '</div>' +
           '</div>' +
-        '</div>';
+          '</div>' +
+          '</div>';
       }
       contentHtml += '</div>';
     }
@@ -964,9 +974,9 @@
     main.innerHTML =
       '<div class="view-header"><div><h1 class="view-title">Movies &amp; Series Hub</h1><p class="view-subtitle">Browse &amp; search OTT catalogs (Netflix, Prime Video, JioHotstar, SonyLIV, Apple TV+)</p></div></div>' +
       '<div class="input-row">' +
-        '<input id="ottSearchInput" class="tv-input focusable" type="text" placeholder="Search any movie or series across platforms..." />' +
-        '<button id="btnOttSearch" class="btn btn-primary focusable">Search</button>' +
-        '<button id="btnToggleType" class="btn btn-secondary focusable">' + (activeMovieType === "movie" ? "Switch to Series" : "Switch to Movies") + '</button>' +
+      '<input id="ottSearchInput" class="tv-input focusable" type="text" placeholder="Search any movie or series across platforms..." />' +
+      '<button id="btnOttSearch" class="btn btn-primary focusable">Search</button>' +
+      '<button id="btnToggleType" class="btn btn-secondary focusable">' + (activeMovieType === "movie" ? "Switch to Series" : "Switch to Movies") + '</button>' +
       '</div>' +
       '<div class="pills-row">' + pHtml + '</div>' +
       '<div id="ottGrid" class="cards-grid"><div style="color:#a78bfa;">Loading catalog...</div></div>';
@@ -979,14 +989,14 @@
         var m = list[i];
         html += '<div class="card focusable ott-card" data-oidx="' + i + '" tabindex="0">' +
           '<div class="media-row">' +
-            (m.poster ? '<img src="' + escHtml(m.poster) + '" class="poster-thumb" />' : '') +
-            '<div style="min-width:0; flex:1;">' +
-              '<div class="card-title">' + escHtml(m.name) + '</div>' +
-              '<div class="card-meta">' + escHtml(m.releaseInfo || "") + (m.imdbRating ? " &bull; &#9733; " + escHtml(m.imdbRating) : "") + '</div>' +
-              '<div class="card-desc" style="margin-top:6px;">' + escHtml(m.description || "") + '</div>' +
-            '</div>' +
+          (m.poster ? '<img src="' + escHtml(m.poster) + '" class="poster-thumb" />' : '') +
+          '<div style="min-width:0; flex:1;">' +
+          '<div class="card-title">' + escHtml(m.name) + '</div>' +
+          '<div class="card-meta">' + escHtml(m.releaseInfo || "") + (m.imdbRating ? " &bull; &#9733; " + escHtml(m.imdbRating) : "") + '</div>' +
+          '<div class="card-desc" style="margin-top:6px;">' + escHtml(m.description || "") + '</div>' +
           '</div>' +
-        '</div>';
+          '</div>' +
+          '</div>';
       }
       grid.innerHTML = html || '<div style="color:#6c6c8a;">No titles found.</div>';
       var cards = grid.querySelectorAll(".ott-card");
@@ -1011,7 +1021,7 @@
           var data = JSON.parse(raw);
           ottItems = data.metas || [];
           drawOtt(ottItems);
-        } catch (e) {}
+        } catch (e) { }
       });
     }
 
@@ -1043,9 +1053,9 @@
     main.innerHTML =
       '<div class="view-header"><div><h1 class="view-title">Music &amp; Radio</h1><p class="view-subtitle">Search tracks (Apple Music / iTunes catalog) &amp; watch Live Music TV channels</p></div></div>' +
       '<div class="input-row">' +
-        '<input id="musicSearchInput" class="tv-input focusable" type="text" placeholder="Search song, artist, or album (e.g. Arijit Singh, Marathi, Coldplay)..." />' +
-        '<button id="btnMusicSearch" class="btn btn-primary focusable">Search Music</button>' +
-        '<button id="btnLaunchSpotify" class="btn btn-secondary focusable">Open Spotify App</button>' +
+      '<input id="musicSearchInput" class="tv-input focusable" type="text" placeholder="Search song, artist, or album (e.g. Arijit Singh, Marathi, Coldplay)..." />' +
+      '<button id="btnMusicSearch" class="btn btn-primary focusable">Search Music</button>' +
+      '<button id="btnLaunchSpotify" class="btn btn-secondary focusable">Open Spotify App</button>' +
       '</div>' +
       '<div id="musicResults" class="cards-grid"></div>' +
       (liveMusic.length > 0 ? '<div class="section-title">Live Music TV Channels</div><div id="liveMusicGrid" class="cards-grid"></div>' : '');
@@ -1067,13 +1077,13 @@
             if (!tr.previewUrl) continue;
             html += '<div class="card focusable music-track-card" data-tidx="' + i + '" tabindex="0">' +
               '<div class="media-row">' +
-                (tr.artworkUrl100 ? '<img src="' + escHtml(tr.artworkUrl100) + '" class="media-thumb" />' : '') +
-                '<div style="min-width:0; flex:1;">' +
-                  '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(tr.trackName || tr.collectionName) + '</div>' +
-                  '<div class="card-meta">' + escHtml(tr.artistName) + '</div>' +
-                '</div>' +
+              (tr.artworkUrl100 ? '<img src="' + escHtml(tr.artworkUrl100) + '" class="media-thumb" />' : '') +
+              '<div style="min-width:0; flex:1;">' +
+              '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(tr.trackName || tr.collectionName) + '</div>' +
+              '<div class="card-meta">' + escHtml(tr.artistName) + '</div>' +
               '</div>' +
-            '</div>';
+              '</div>' +
+              '</div>';
           }
           box.innerHTML = html || '<div style="color:#6c6c8a;">No tracks found.</div>';
           var cards = box.querySelectorAll(".music-track-card");
@@ -1083,7 +1093,7 @@
               playStream({ name: tr.trackName + " - " + tr.artistName, group: "Music", url: tr.previewUrl });
             };
           }
-        } catch (e) {}
+        } catch (e) { }
       });
     }
 
@@ -1094,10 +1104,10 @@
         var ch = liveMusic[j];
         lmHtml += '<div class="card focusable live-music-card" data-lmidx="' + j + '" tabindex="0">' +
           '<div class="media-row">' +
-            (ch.logo ? '<img src="' + escHtml(ch.logo) + '" class="ch-logo" />' : '') +
-            '<div><div class="card-title">' + escHtml(ch.name) + '</div><div class="card-meta">Live Music TV</div></div>' +
+          (ch.logo ? '<img src="' + escHtml(ch.logo) + '" class="ch-logo" />' : '') +
+          '<div><div class="card-title">' + escHtml(ch.name) + '</div><div class="card-meta">Live Music TV</div></div>' +
           '</div>' +
-        '</div>';
+          '</div>';
       }
       lmg.innerHTML = lmHtml;
       var lmCards = lmg.querySelectorAll(".live-music-card");
@@ -1125,12 +1135,12 @@
     var pCount = r.plugins ? r.plugins.length : 0;
     return '<div class="card focusable repo-card" data-repoid="' + escHtml(r.id) + '" tabindex="0">' +
       '<div class="card-top">' +
-        '<div class="card-title">' + escHtml(r.name) + '</div>' +
-        '<span class="card-badge">' + escHtml(r.badge || "Repo") + '</span>' +
+      '<div class="card-title">' + escHtml(r.name) + '</div>' +
+      '<span class="card-badge">' + escHtml(r.badge || "Repo") + '</span>' +
       '</div>' +
       '<div class="card-desc">' + escHtml(r.description || "") + '</div>' +
       '<div class="card-meta">Code: ' + escHtml(sc) + ' &bull; ' + pCount + ' plugins</div>' +
-    '</div>';
+      '</div>';
   }
 
   function bindRepoCardClicks(root) {
@@ -1178,8 +1188,8 @@
     main.innerHTML =
       '<div class="view-header"><div><h1 class="view-title">Repositories</h1><p class="view-subtitle">Directory synced from cloudstreamrepo.com (' + filtered.length + ' shown)</p></div></div>' +
       '<div class="input-row">' +
-        '<input id="repoShortcodeInput" class="tv-input focusable" type="text" placeholder="Enter shortcode (e.g. csx, 3670, 0094, 864) or repo.json URL..." />' +
-        '<button id="btnAddRepo" class="btn btn-primary focusable">Open / Add Repo</button>' +
+      '<input id="repoShortcodeInput" class="tv-input focusable" type="text" placeholder="Enter shortcode (e.g. csx, 3670, 0094, 864) or repo.json URL..." />' +
+      '<button id="btnAddRepo" class="btn btn-primary focusable">Open / Add Repo</button>' +
       '</div>' +
       '<div class="pills-row">' + pillsHtml + '</div>' +
       '<div class="cards-grid">' + gridHtml + '</div>';
@@ -1204,8 +1214,8 @@
     main.innerHTML =
       '<div class="view-header"><div><h1 class="view-title">Global Search</h1><p class="view-subtitle">Search across Live TV channels and CloudStream repositories</p></div></div>' +
       '<div class="input-row">' +
-        '<input id="globalSearchInput" class="tv-input focusable" type="text" placeholder="Search channel (e.g. Sanskar, Zee Marathi, Sony) or repo..." />' +
-        '<button id="btnDoSearch" class="btn btn-primary focusable">Search</button>' +
+      '<input id="globalSearchInput" class="tv-input focusable" type="text" placeholder="Search channel (e.g. Sanskar, Zee Marathi, Sony) or repo..." />' +
+      '<button id="btnDoSearch" class="btn btn-primary focusable">Search</button>' +
       '</div>' +
       '<div id="searchResults" class="cards-grid"></div>';
 
@@ -1233,7 +1243,7 @@
         html += '<div class="card focusable search-ch-card" data-sidx="' + i + '" tabindex="0">' +
           '<div class="card-top"><div class="card-title">' + escHtml(ch.name) + '</div><span class="card-badge">Live TV</span></div>' +
           '<div class="card-meta">' + escHtml(ch.category || "Live") + '</div>' +
-        '</div>';
+          '</div>';
       }
       for (var j = 0; j < repoMatches.length; j++) html += repoCardHtml(repoMatches[j]);
 
@@ -1277,7 +1287,7 @@
         html += '<div class="card focusable lib-hist-card" data-idx="' + j + '" tabindex="0">' +
           '<div class="card-top"><div class="card-title">' + escHtml(hs.name) + '</div><span class="card-badge">' + escHtml(hs.group) + '</span></div>' +
           '<div class="card-meta" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + escHtml(hs.url) + '</div>' +
-        '</div>';
+          '</div>';
       }
     }
     html += '</div>';
@@ -1294,44 +1304,44 @@
 
   function renderSettings(main) {
     var engine = "auto";
-    try { engine = localStorage.getItem("cs_player_engine") || "auto"; } catch (e) {}
+    try { engine = localStorage.getItem("cs_player_engine") || "auto"; } catch (e) { }
 
     main.innerHTML =
       '<div class="view-header"><div><h1 class="view-title">Settings</h1><p class="view-subtitle">Configure AstraTV Backend URL, Stremio Addon URL, and Player Engine</p></div></div>' +
       '<div class="section-title">AstraTV Backend URL</div>' +
       '<div class="input-row">' +
-        '<input id="backendUrlInput" class="tv-input focusable" type="text" value="' + escHtml(getDefaultBackendUrl()) + '" />' +
-        '<button id="btnSaveBackend" class="btn btn-primary focusable">Save &amp; Reconnect</button>' +
+      '<input id="backendUrlInput" class="tv-input focusable" type="text" value="' + escHtml(getDefaultBackendUrl()) + '" />' +
+      '<button id="btnSaveBackend" class="btn btn-primary focusable">Save &amp; Reconnect</button>' +
       '</div>' +
       '<div class="section-title">Optional Stremio Addon Manifest URL (for Movies/Series streams)</div>' +
       '<div class="input-row">' +
-        '<input id="addonUrlInput" class="tv-input focusable" type="text" value="' + escHtml(getStremioAddonUrl()) + '" placeholder="https://your-addon.example.com/manifest.json" />' +
-        '<button id="btnSaveAddon" class="btn btn-primary focusable">Save Addon</button>' +
+      '<input id="addonUrlInput" class="tv-input focusable" type="text" value="' + escHtml(getStremioAddonUrl()) + '" placeholder="https://your-addon.example.com/manifest.json" />' +
+      '<button id="btnSaveAddon" class="btn btn-primary focusable">Save Addon</button>' +
       '</div>' +
       '<div class="section-title">Video Player Engine</div>' +
       '<div class="pills-row">' +
-        '<button class="pill focusable ' + (engine === "auto" ? "active" : "") + '" data-eng="auto">Auto (AVPlay &rarr; HTML5)</button>' +
-        '<button class="pill focusable ' + (engine === "avplay" ? "active" : "") + '" data-eng="avplay">Samsung AVPlay</button>' +
-        '<button class="pill focusable ' + (engine === "html5" ? "active" : "") + '" data-eng="html5">HTML5 / HLS.js</button>' +
+      '<button class="pill focusable ' + (engine === "auto" ? "active" : "") + '" data-eng="auto">Auto (AVPlay &rarr; HTML5)</button>' +
+      '<button class="pill focusable ' + (engine === "avplay" ? "active" : "") + '" data-eng="avplay">Samsung AVPlay</button>' +
+      '<button class="pill focusable ' + (engine === "html5" ? "active" : "") + '" data-eng="html5">HTML5 / HLS.js</button>' +
       '</div>' +
       '<div style="margin-top:22px;">' +
-        '<button id="btnClearStorage" class="btn btn-secondary focusable">Clear Saved History &amp; Custom Data</button>' +
+      '<button id="btnClearStorage" class="btn btn-secondary focusable">Clear Saved History &amp; Custom Data</button>' +
       '</div>';
 
     document.getElementById("btnSaveBackend").onclick = function () {
       var val = document.getElementById("backendUrlInput").value.trim();
       if (val) {
-        try { localStorage.setItem("cs_backend_url", val); } catch (e) {}
+        try { localStorage.setItem("cs_backend_url", val); } catch (e) { }
         showToast("Reconnecting to " + val + "...");
         loadSupremeSportsLive(true);
-    setInterval(function () { loadSupremeSportsLive(true); }, 6 * 3600 * 1000);
-    loadBackendChannels(function () { renderSettings(main); });
+        setInterval(function () { loadSupremeSportsLive(true); }, 6 * 3600 * 1000);
+        loadBackendChannels(function () { renderSettings(main); });
       }
     };
 
     document.getElementById("btnSaveAddon").onclick = function () {
       var val = document.getElementById("addonUrlInput").value.trim();
-      try { localStorage.setItem("cs_stremio_addon", val); } catch (e) {}
+      try { localStorage.setItem("cs_stremio_addon", val); } catch (e) { }
       showToast("Stremio addon URL saved");
     };
 
@@ -1339,7 +1349,7 @@
     for (var i = 0; i < engBtns.length; i++) {
       engBtns[i].onclick = function () {
         var val = this.getAttribute("data-eng");
-        try { localStorage.setItem("cs_player_engine", val); } catch (e) {}
+        try { localStorage.setItem("cs_player_engine", val); } catch (e) { }
         showToast("Player engine set to " + val);
         renderSettings(main);
         focusMainFirst();
@@ -1347,7 +1357,7 @@
     }
 
     document.getElementById("btnClearStorage").onclick = function () {
-      try { localStorage.clear(); } catch (e) {}
+      try { localStorage.clear(); } catch (e) { }
       customRepos = [];
       favorites = { repos: [], streams: [] };
       historyList = [];
@@ -1394,7 +1404,7 @@
         if (typeof tizen !== "undefined" && tizen.application) {
           tizen.application.getCurrentApplication().exit();
         }
-      } catch (e) {}
+      } catch (e) { }
     }
   }
 

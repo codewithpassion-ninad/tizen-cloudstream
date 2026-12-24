@@ -21,6 +21,15 @@
   var freeIndiaLoading = false;
   var freeIndiaError = "";
 
+  function getRestreamBaseUrl() {
+    try {
+      if (window.location && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
+        return "http://localhost:3000";
+      }
+    } catch (e) {}
+    return "http://192.168.0.108:3000";
+  }
+
   var supremeSportsUpdatedAt = 0;
   var supremeSportsSyncing = false;
   // Verified over 120s continuous segment-by-segment streaming check (200 OK, zero stalls/EOF)
@@ -30,7 +39,8 @@
     { name: "Sony Sports Ten 5", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8" },
     { name: "Star Sports 2", network: "Star Sports", format: "HLS", url: "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8" },
     { name: "Star Sports Khel (1080p)", network: "Star Sports", format: "HLS", url: "http://103.175.73.12:8080/live/151/151_0.m3u8" },
-    { name: "Star Sports 1 HD", network: "Star Sports", format: "MPEG-TS", url: "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts" }
+    { name: "Star Sports 1 HD (PC HLS Restream)", network: "Star Sports", format: "HLS", url: getRestreamBaseUrl() + "/api/restream/star_sports_1_hd/stream.m3u8" },
+    { name: "Star Sports 1 HD (Direct TS)", network: "Star Sports", format: "MPEG-TS", url: "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts" }
   ];
   var supremeSportsChannels = VERIFIED_SUPREME_SPORTS.slice();
 

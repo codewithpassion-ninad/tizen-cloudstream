@@ -3,6 +3,8 @@ const https = require('https');
 const fs = require('fs');
 const path = require('path');
 const url = require('url');
+const os = require('os');
+const { spawn } = require('child_process');
 
 const PORT = parseInt(process.env.PORT, 10) || 3000;
 
@@ -1329,6 +1331,133 @@ const server = http.createServer(async (req, res) => {
             'Cache-Control': 'public, max-age=180'
         });
         res.end();
+        return;
+    }
+
+    // ==================== FFMPEG HLS RESTREAMER (/api/restream/:id/...) ====================
+    if (pathname.startsWith('/api/restream/')) {
+        const parts = pathname.replace('/api/restream/', '').split('/').filter(Boolean);
+        const streamId = parts[0];
+        const fileName = parts[1] || 'stream.m3u8';
+        const RESTREAM_SOURCES = {
+            star_sports_1_hd: 'http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts',
+            star_sports_select_2: 'https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148801.ts',
+            sony_sports_ten_3: 'http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts'
+        };
+        const upstreamUrl = RESTREAM_SOURCES[streamId];
+        if (!upstreamUrl) {
+            res.writeHead(404, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+            res.end(JSON.stringify({ error: 'Unknown restream channel id' }));
+            return;
+        }
+        if (!global.__restreamJobs) global.__restreamJobs = {};
+        const jobMap = global.__restreamJobs;
+        const outDir = path.join(os.tmpdir(), 'astratv-restream', streamId);
+        fs.mkdirSync(outDir, { recursive: true });
+        const m3u8Path = path.join(outDir, 'stream.m3u8');
+
+        function startFfmpegJob() {
+            const existing = jobMap[streamId];
+            if (existing && existing.proc && !existing.proc.killed) {
+                existing.lastAccess = Date.now();
+                return existing;
+            }
+            try {
+                for (const f of fs.readdirSync(outDir)) {
+                    fs.unlinkSync(path.join(outDir, f));
+                }
+            } catch (e) {}
+            const args = [
+                '-hide_banner', '-loglevel', 'warning',
+                '-user_agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+                '-reconnect', '1',
+                '-reconnect_streamed', '1',
+                '-reconnect_at_eof', '1',
+                '-reconnect_delay_max', '2',
+                '-rw_timeout', '10000000',
+                '-i', upstreamUrl,
+                '-c', 'copy',
+                '-f', 'hls',
+                '-hls_time', '4',
+                '-hls_list_size', '8',
+                '-hls_flags', 'independent_segments+delete_segments+omit_endlist+temp_file',
+                '-hls_segment_filename', path.join(outDir, 'seg_%05d.ts'),
+                m3u8Path
+            ];
+            console.log(`[Restream] Starting FFmpeg HLS job for ${streamId} -> ${upstreamUrl}`);
+            const proc = spawn('ffmpeg', args, { windowsHide: true });
+            const job = { proc, lastAccess: Date.now(), stopping: false };
+            jobMap[streamId] = job;
+            proc.stderr.on('data', d => {
+                const msg = d.toString().trim();
+                if (msg) console.log(`[Restream:${streamId}] ${msg}`);
+            });
+            proc.on('exit', (code) => {
+                console.log(`[Restream] FFmpeg ${streamId} exited with code ${code}`);
+                if (jobMap[streamId] === job) delete jobMap[streamId];
+                if (!job.stopping && Date.now() - job.lastAccess < 60000) {
+                    setTimeout(startFfmpegJob, 1500);
+                }
+            });
+            if (!global.__restreamSweeper) {
+                global.__restreamSweeper = setInterval(() => {
+                    const now = Date.now();
+                    for (const id of Object.keys(jobMap)) {
+                        const j = jobMap[id];
+                        if (now - j.lastAccess > 5 * 60 * 1000) {
+                            console.log(`[Restream] Stopping idle job ${id}`);
+                            j.stopping = true;
+                            try { j.proc.kill('SIGTERM'); } catch (e) {}
+                            delete jobMap[id];
+                        }
+                    }
+                }, 30000);
+            }
+            return job;
+        }
+
+        const job = startFfmpegJob();
+        job.lastAccess = Date.now();
+
+        if (fileName === 'stream.m3u8') {
+            const waitStart = Date.now();
+            const trySendPlaylist = () => {
+                if (fs.existsSync(m3u8Path)) {
+                    const txt = fs.readFileSync(m3u8Path, 'utf8');
+                    if (txt.includes('.ts')) {
+                        res.writeHead(200, {
+                            'Content-Type': 'application/vnd.apple.mpegurl',
+                            'Access-Control-Allow-Origin': '*',
+                            'Cache-Control': 'no-cache, no-store, must-revalidate'
+                        });
+                        res.end(txt);
+                        return;
+                    }
+                }
+                if (Date.now() - waitStart > 15000) {
+                    res.writeHead(504, { 'Content-Type': 'text/plain', 'Access-Control-Allow-Origin': '*' });
+                    res.end('FFmpeg restream startup timed out');
+                    return;
+                }
+                setTimeout(trySendPlaylist, 400);
+            };
+            trySendPlaylist();
+            return;
+        }
+
+        const safeFile = path.basename(fileName);
+        const segPath = path.join(outDir, safeFile);
+        if (!safeFile.endsWith('.ts') || !fs.existsSync(segPath)) {
+            res.writeHead(404, { 'Content-Type': 'text/plain', 'Access-Control-Allow-Origin': '*' });
+            res.end('Segment not found');
+            return;
+        }
+        res.writeHead(200, {
+            'Content-Type': 'video/mp2t',
+            'Access-Control-Allow-Origin': '*',
+            'Cache-Control': 'no-cache'
+        });
+        fs.createReadStream(segPath).pipe(res);
         return;
     }
 
