@@ -470,6 +470,10 @@ html, body {
   z-index: 100;
 }
 
+.player-overlay.avplay-mode {
+  background: transparent !important;
+}
+
 .video-element,
 .avplay-element {
   width: 100vw;

@@ -183,9 +183,12 @@
     if (code === 40) { e.preventDefault(); moveFocus("down"); return; }
 
     // Enter / OK
-    if (code === 13 && currentFocus && document.activeElement !== currentFocus) {
-      e.preventDefault();
-      currentFocus.click();
+    if (code === 13 && currentFocus) {
+      if (currentFocus.tagName !== "INPUT") {
+        e.preventDefault();
+        currentFocus.click();
+      }
+      return;
     }
   }
 

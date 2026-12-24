@@ -1,42 +1,7 @@
 [
   {
     "id": "all",
-    "name": "⭐ ALL 1080p FHD (41)",
-    "count": 41
-  },
-  {
-    "id": "hindi",
-    "name": "🇮🇳 HINDI (27)",
-    "count": 27
-  },
-  {
-    "id": "marathi",
-    "name": "🚩 MARATHI (14)",
-    "count": 14
-  },
-  {
-    "id": "sports",
-    "name": "⚽ Sports (3)",
-    "count": 3
-  },
-  {
-    "id": "movies",
-    "name": "🎬 Movies (4)",
-    "count": 4
-  },
-  {
-    "id": "news",
-    "name": "📰 News (23)",
-    "count": 23
-  },
-  {
-    "id": "entertainment",
-    "name": "🎭 Entertainment (5)",
-    "count": 5
-  },
-  {
-    "id": "music",
-    "name": "🎵 Music (3)",
-    "count": 3
+    "name": "⭐ ALL 1080p FHD (0)",
+    "count": 0
   }
 ]

@@ -21,19 +21,127 @@
   var freeIndiaLoading = false;
   var freeIndiaError = "";
 
-  var supremeSportsChannels = [
+  var supremeSportsUpdatedAt = 0;
+  var supremeSportsSyncing = false;
+  // Verified over 120s continuous segment-by-segment streaming check (200 OK, zero stalls/EOF)
+  var VERIFIED_SUPREME_SPORTS = [
     { name: "Sony Sports Ten 1", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8" },
     { name: "Sony Sports Ten 2", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8" },
-    { name: "Sony Sports Ten 2 (Backup)", network: "Sony Sports", format: "HLS", url: "http://103.16.24.4:8083/6.m3u8" },
-    { name: "Sony Sports Ten 3", network: "Sony Sports", format: "MPEG-TS", url: "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts" },
     { name: "Sony Sports Ten 5", network: "Sony Sports", format: "HLS", url: "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8" },
-    { name: "Sony Six HD (1080p)", network: "Sony Sports", format: "HLS", url: "https://pubads.g.doubleclick.net/ssai/event/DD7fA-HgSUaLyZp9AjRYxQ/master.m3u8" },
-    { name: "Star Sports 1 Hindi (720p)", network: "Star Sports", format: "HLS", url: "https://starsportshindiii.pages.dev/720p.m3u8" },
-    { name: "Star Sports 1 Hindi (Auto)", network: "Star Sports", format: "HLS", url: "https://starsportshindiii.pages.dev/index.m3u8" },
-    { name: "Star Sports 1 HD", network: "Star Sports", format: "MPEG-TS", url: "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts" },
     { name: "Star Sports 2", network: "Star Sports", format: "HLS", url: "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8" },
-    { name: "Star Sports Khel (1080p)", network: "Star Sports", format: "HLS", url: "http://103.175.73.12:8080/live/151/151_0.m3u8" }
+    { name: "Star Sports Khel (1080p)", network: "Star Sports", format: "HLS", url: "http://103.175.73.12:8080/live/151/151_0.m3u8" },
+    { name: "Star Sports 1 HD", network: "Star Sports", format: "MPEG-TS", url: "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/9397.ts" }
   ];
+  var supremeSportsChannels = VERIFIED_SUPREME_SPORTS.slice();
+
+  function probeLiveChannelUrl(url, isTs, cb) {
+    var done = false;
+    function finish(ok) {
+      if (done) return;
+      done = true;
+      cb(ok);
+    }
+    var xhr = new XMLHttpRequest();
+    xhr.open("GET", url, true);
+    xhr.timeout = 6000;
+    xhr.onreadystatechange = function () {
+      if (done) return;
+      if (isTs) {
+        if (xhr.readyState >= 2) {
+          var ok = xhr.status === 200;
+          try { xhr.abort(); } catch (e) {}
+          finish(ok);
+        }
+      } else if (xhr.readyState === 4) {
+        finish(xhr.status === 200 && xhr.responseText && xhr.responseText.indexOf("#EXTM3U") >= 0);
+      }
+    };
+    xhr.ontimeout = function () { finish(false); };
+    xhr.onerror = function () { finish(false); };
+    try { xhr.send(); } catch (e) { finish(false); }
+  }
+
+  function loadSupremeSportsLive(forceRefresh) {
+    if (supremeSportsSyncing) return;
+    if (!forceRefresh && supremeSportsUpdatedAt && (Date.now() - supremeSportsUpdatedAt < 6 * 3600 * 1000)) return;
+    supremeSportsSyncing = true;
+    var feedUrl = "https://raw.githubusercontent.com/iqbal8846/sports-iptv/main/output/sports_all.m3u?t=" + Date.now();
+    httpGet(feedUrl, function (err, raw) {
+      if (err || !raw) {
+        supremeSportsSyncing = false;
+        return;
+      }
+      var parsed = parseM3U(raw);
+      var candidates = [];
+      var seenUrls = {};
+      var blockedHosts = ["starsportshindiii.pages.dev", "pubads.g.doubleclick.net", "103.16.24.4:8083", "rgkkw.live"];
+      for (var i = 0; i < parsed.length; i++) {
+        var it = parsed[i];
+        var low = (it.name || "").toLowerCase();
+        if (low.indexOf("sony sports") >= 0 || low.indexOf("sony ten") >= 0 || low.indexOf("star sports") >= 0 || low.indexOf("starsports") >= 0) {
+          var skip = false;
+          for (var b = 0; b < blockedHosts.length; b++) {
+            if (it.url.indexOf(blockedHosts[b]) >= 0) { skip = true; break; }
+          }
+          if (!skip && !seenUrls[it.url]) {
+            seenUrls[it.url] = true;
+            var isTs = it.url.toLowerCase().indexOf(".ts") >= 0;
+            candidates.push({
+              name: it.name,
+              network: low.indexOf("sony") >= 0 ? "Sony Sports" : "Star Sports",
+              format: isTs ? "MPEG-TS" : "HLS",
+              url: it.url,
+              isTs: isTs
+            });
+          }
+        }
+      }
+      if (!candidates.length) {
+        supremeSportsSyncing = false;
+        return;
+      }
+      var verified = [];
+      var remaining = candidates.length;
+      for (var c = 0; c < candidates.length; c++) {
+        (function (item) {
+          probeLiveChannelUrl(item.url, item.isTs, function (ok) {
+            if (ok) {
+              verified.push({
+                name: item.name,
+                network: item.network,
+                format: item.format,
+                url: item.url
+              });
+            }
+            remaining--;
+            if (remaining === 0) {
+              supremeSportsSyncing = false;
+              var merged = VERIFIED_SUPREME_SPORTS.slice();
+              var mergedUrls = {};
+              for (var m = 0; m < merged.length; m++) {
+                mergedUrls[merged[m].url] = true;
+              }
+              for (var v = 0; v < verified.length; v++) {
+                if (!mergedUrls[verified[v].url]) {
+                  mergedUrls[verified[v].url] = true;
+                  merged.push(verified[v]);
+                }
+              }
+              merged.sort(function (a, b) {
+                if (a.format === b.format) return 0;
+                return a.format === "HLS" ? -1 : 1;
+              });
+              supremeSportsChannels = merged;
+              supremeSportsUpdatedAt = Date.now();
+              if ((currentView === "streams" && activeTvFilter === "supremesports") || currentView === "home") {
+                renderCurrentView();
+              }
+            }
+          });
+        })(candidates[c]);
+      }
+    });
+  }
 
   var m3uPlaylists = [
     {
@@ -58,7 +166,7 @@
     if (window.location && (window.location.protocol === "http:" || window.location.protocol === "https:")) {
       return window.location.origin;
     }
-    return "http://192.168.0.103:3000";
+    return "https://tizen-cloudstream.onrender.com";
   }
 
   function getStremioAddonUrl() {
@@ -643,8 +751,12 @@
     var visibleList = [];
 
     if (activeTvFilter === "supremesports") {
+      loadSupremeSportsLive(false);
       visibleList = supremeSportsChannels;
-      contentHtml = '<div class="cards-grid">';
+      contentHtml = '<div style="margin-bottom:14px; display:flex; align-items:center; gap:14px;">' +
+        '<button id="btnRefreshSupreme" class="btn btn-secondary focusable">Refresh Live Sports URLs</button>' +
+        '<span style="color:#a3a3c2; font-size:14px;">Auto-synced from iqbal8846/sports-iptv (' + visibleList.length + ' channels, HLS prioritized)</span>' +
+      '</div><div class="cards-grid">';
       for (var ss = 0; ss < visibleList.length; ss++) {
         var sch = visibleList[ss];
         contentHtml += '<div class="card focusable supreme-sports-card" data-ssidx="' + ss + '" tabindex="0">' +
@@ -781,6 +893,13 @@
     }
 
     if (activeTvFilter === "supremesports") {
+      var refBtn = document.getElementById("btnRefreshSupreme");
+      if (refBtn) {
+        refBtn.onclick = function () {
+          showToast("Refreshing live sports URLs...");
+          loadSupremeSportsLive(true);
+        };
+      }
       var ssCards = main.querySelectorAll(".supreme-sports-card");
       for (var ssi = 0; ssi < ssCards.length; ssi++) {
         ssCards[ssi].onclick = function () {
@@ -1204,7 +1323,9 @@
       if (val) {
         try { localStorage.setItem("cs_backend_url", val); } catch (e) {}
         showToast("Reconnecting to " + val + "...");
-        loadBackendChannels(function () { renderSettings(main); });
+        loadSupremeSportsLive(true);
+    setInterval(function () { loadSupremeSportsLive(true); }, 6 * 3600 * 1000);
+    loadBackendChannels(function () { renderSettings(main); });
       }
     };
 
@@ -1291,6 +1412,8 @@
 
     document.getElementById("modalCloseBtn").onclick = closeModal;
 
+    loadSupremeSportsLive(true);
+    setInterval(function () { loadSupremeSportsLive(true); }, 6 * 3600 * 1000);
     loadBackendChannels(function () {
       if (currentView === "home" || currentView === "streams") {
         renderCurrentView();

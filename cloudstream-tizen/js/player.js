@@ -2,6 +2,7 @@
   var html5Video = null;
   var avplayObj = null;
   var hlsInstance = null;
+  var mpegtsPlayer = null;
   var overlay = null;
   var hud = null;
   var titleEl = null;
@@ -17,6 +18,28 @@
   var durationMs = 0;
   var currentMs = 0;
   var onCloseCallback = null;
+  var currentStreamUrl = "";
+  var isLiveTsStream = false;
+  var userStopped = false;
+  var reconnectTimer = null;
+
+  function isTsUrl(url) {
+    if (!url) return false;
+    var low = url.toLowerCase();
+    return low.indexOf(".m3u8") < 0 && low.indexOf("/api/live/") < 0 && /\.ts(\?|$)/i.test(url);
+  }
+
+  function scheduleLiveTsReconnect(delayMs, useAvPlay) {
+    if (!isLiveTsStream || userStopped || !currentStreamUrl) return;
+    if (reconnectTimer) clearTimeout(reconnectTimer);
+    statusEl.textContent = "Reconnecting live stream...";
+    reconnectTimer = setTimeout(function () {
+      reconnectTimer = null;
+      if (userStopped || !currentStreamUrl) return;
+      if (useAvPlay && hasAvPlay()) playWithAvPlay(currentStreamUrl);
+      else playWithHtml5(currentStreamUrl);
+    }, delayMs || 300);
+  }
 
   function formatTime(ms) {
     if (!ms || ms < 0 || !isFinite(ms)) return "00:00";
@@ -70,6 +93,13 @@
       try { hlsInstance.destroy(); } catch (e) {}
       hlsInstance = null;
     }
+    if (mpegtsPlayer) {
+      try { mpegtsPlayer.pause(); } catch (e) {}
+      try { mpegtsPlayer.unload(); } catch (e) {}
+      try { mpegtsPlayer.detachMediaElement(); } catch (e) {}
+      try { mpegtsPlayer.destroy(); } catch (e) {}
+      mpegtsPlayer = null;
+    }
   }
 
   function playWithAvPlay(url) {
@@ -77,6 +107,11 @@
     destroyHls();
     html5Video.classList.add("hidden");
     avplayObj.classList.remove("hidden");
+    overlay.classList.add("avplay-mode");
+    document.documentElement.style.background = "transparent";
+    document.body.style.background = "transparent";
+    var appShell = document.getElementById("app");
+    if (appShell) appShell.classList.add("hidden");
     metaEl.textContent = "Engine: Samsung AVPlay | " + url;
     statusEl.textContent = "Buffering...";
 
@@ -85,6 +120,9 @@
       try { webapis.avplay.close(); } catch (e1) {}
 
       webapis.avplay.open(url);
+      try {
+        webapis.avplay.setStreamingProperty("USER_AGENT", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36");
+      } catch (uaErr) {}
       webapis.avplay.setDisplayRect(0, 0, window.innerWidth || 1920, window.innerHeight || 1080);
       webapis.avplay.setDisplayMethod("PLAYER_DISPLAY_MODE_LETTER_BOX");
 
@@ -100,6 +138,10 @@
           statusEl.textContent = "";
         },
         onstreamcompleted: function () {
+          if (isLiveTsStream && !userStopped) {
+            scheduleLiveTsReconnect(300, true);
+            return;
+          }
           statusEl.textContent = "Playback Completed";
           stop();
         },
@@ -132,12 +174,18 @@
   function playWithHtml5(url) {
     activeEngine = "html5";
     destroyHls();
+    overlay.classList.remove("avplay-mode");
+    document.documentElement.style.background = "#0b0b12";
+    document.body.style.background = "#0b0b12";
+    var appShell = document.getElementById("app");
+    if (appShell) appShell.classList.remove("hidden");
     avplayObj.classList.add("hidden");
     html5Video.classList.remove("hidden");
     metaEl.textContent = "Engine: HTML5/HLS | " + url;
     statusEl.textContent = "Loading stream...";
 
     var isM3u8 = url.toLowerCase().indexOf(".m3u8") >= 0 || url.indexOf("/api/live/") >= 0;
+    var isTs = !isM3u8 && /\.ts(\?|$)/i.test(url);
 
     if (isM3u8 && typeof Hls !== "undefined" && Hls.isSupported()) {
       hlsInstance = new Hls({ enableWorker: true, lowLatencyMode: true });
@@ -150,6 +198,23 @@
       hlsInstance.on(Hls.Events.ERROR, function (event, data) {
         if (data && data.fatal) {
           statusEl.textContent = "Stream error (" + (data.details || "network/CORS") + ")";
+        }
+      });
+    } else if (isTs && typeof mpegts !== "undefined" && mpegts.isSupported()) {
+      metaEl.textContent = "Engine: HTML5/MPEG-TS (Auto-Reconnect) | " + url;
+      mpegtsPlayer = mpegts.createPlayer(
+        { type: "mpegts", isLive: true, url: url },
+        { enableWorker: true, enableStashBuffer: false, stashInitialSize: 128, liveBufferLatencyChasing: true }
+      );
+      mpegtsPlayer.attachMediaElement(html5Video);
+      mpegtsPlayer.load();
+      var pts = mpegtsPlayer.play();
+      if (pts && typeof pts.catch === "function") pts.catch(function () {});
+      mpegtsPlayer.on(mpegts.Events.ERROR, function (errType, errDetail) {
+        if (isLiveTsStream && !userStopped) {
+          scheduleLiveTsReconnect(1000, false);
+        } else {
+          statusEl.textContent = "MPEG-TS stream error (" + (errDetail || errType || "network/CORS") + ")";
         }
       });
     } else {
@@ -192,8 +257,13 @@
     html5Video.addEventListener("waiting", function () {
       statusEl.textContent = "Buffering...";
     });
+    html5Video.addEventListener("ended", function () {
+      if (isLiveTsStream && !userStopped) {
+        scheduleLiveTsReconnect(300, false);
+      }
+    });
     html5Video.addEventListener("error", function () {
-      if (!hlsInstance) {
+      if (!hlsInstance && !mpegtsPlayer) {
         statusEl.textContent = "Stream failed to load (check URL or codec)";
       }
     });
@@ -208,6 +278,13 @@
   function open(title, url, onClose) {
     if (!overlay) init();
     onCloseCallback = onClose || null;
+    currentStreamUrl = url || "";
+    isLiveTsStream = isTsUrl(currentStreamUrl);
+    userStopped = false;
+    if (reconnectTimer) {
+      clearTimeout(reconnectTimer);
+      reconnectTimer = null;
+    }
     titleEl.textContent = title || "Stream";
     currentMs = 0;
     durationMs = 0;
@@ -272,6 +349,13 @@
   }
 
   function stop() {
+    userStopped = true;
+    currentStreamUrl = "";
+    isLiveTsStream = false;
+    if (reconnectTimer) {
+      clearTimeout(reconnectTimer);
+      reconnectTimer = null;
+    }
     if (html5Timer) {
       clearInterval(html5Timer);
       html5Timer = null;
@@ -290,7 +374,14 @@
       html5Video.removeAttribute("src");
       html5Video.load();
     }
-    if (overlay) overlay.classList.add("hidden");
+    if (overlay) {
+      overlay.classList.remove("avplay-mode");
+      overlay.classList.add("hidden");
+    }
+    document.documentElement.style.background = "#0b0b12";
+    document.body.style.background = "#0b0b12";
+    var appShell = document.getElementById("app");
+    if (appShell) appShell.classList.remove("hidden");
     if (typeof onCloseCallback === "function") {
       var cb = onCloseCallback;
       onCloseCallback = null;
