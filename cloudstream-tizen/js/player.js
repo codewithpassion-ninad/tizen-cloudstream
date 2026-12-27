@@ -436,6 +436,10 @@
     showHud();
 
     var pref = getEnginePref();
+    if (options.hlsFallbackUrl && (pref === "avplay" || pref === "auto") && hasAvPlay()) {
+      playWithAvPlay(options.hlsFallbackUrl);
+      return;
+    }
     var needsShaka = !!(options.licenseKeyUrl || options.clearKeys || /\.mpd(\?|$)/i.test(url || "") || (url || "").indexOf("/api/jioplus/live/") >= 0);
     if (!needsShaka && (pref === "avplay" || pref === "auto") && hasAvPlay()) {
       playWithAvPlay(url);

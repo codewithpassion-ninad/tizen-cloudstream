@@ -34,7 +34,7 @@
       if (window.location && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
         return "http://localhost:3000";
       }
-    } catch (e) {}
+    } catch (e) { }
     return "http://192.168.0.108:3000";
   }
 
@@ -403,7 +403,8 @@
       renderCurrentView();
     }, {
       licenseKeyUrl: item.licenseKeyUrl || "",
-      clearKeys: item.clearKeys || null
+      clearKeys: item.clearKeys || null,
+      hlsFallbackUrl: item.hlsFallbackUrl || ""
     });
   }
 
@@ -1042,7 +1043,8 @@
             name: chItem.name,
             group: "JioTV Plus",
             url: baseJp + (chItem.streamUrl || ("/api/jioplus/live/" + chItem.channelId + ".mpd")),
-            licenseKeyUrl: baseJp + (chItem.licenseKeyUrl || ("/api/jioplus/key/" + chItem.channelId))
+            licenseKeyUrl: baseJp + (chItem.licenseKeyUrl || ("/api/jioplus/key/" + chItem.channelId)),
+            hlsFallbackUrl: baseJp + "/api/jioplus/hls/" + chItem.channelId + "/stream.m3u8"
           });
         };
       }

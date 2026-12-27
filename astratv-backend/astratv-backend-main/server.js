@@ -5,6 +5,8 @@ const path = require('path');
 const url = require('url');
 const os = require('os');
 const { spawn } = require('child_process');
+let FFMPEG_BIN = 'ffmpeg';
+try { FFMPEG_BIN = require('ffmpeg-static') || 'ffmpeg'; } catch (e) {}
 
 const PORT = parseInt(process.env.PORT, 10) || 3000;
 
@@ -1173,6 +1175,148 @@ const server = http.createServer(async (req, res) => {
             console.error(`[Jio TV Plus] Resolve error for ${channelId}:`, e.message);
             res.writeHead(502, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
             res.end(JSON.stringify({ error: e.message }));
+        }
+        return;
+    }
+
+    // ==================== JIO TV PLUS UNENCRYPTED HLS RELAY (FOR SAMSUNG TV AVPLAY) ====================
+    if (pathname.startsWith('/api/jioplus/hls/')) {
+        const parts = pathname.replace('/api/jioplus/hls/', '').split('/').filter(Boolean);
+        const channelId = String(parts[0] || '').replace(/^(jioplus|plustv)-/, '');
+        const fileName = parts[1] || 'stream.m3u8';
+        if (!channelId) {
+            res.writeHead(400, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+            res.end(JSON.stringify({ error: 'Missing channelId' }));
+            return;
+        }
+        if (!global.__jioHlsJobs) global.__jioHlsJobs = {};
+        const jobMap = global.__jioHlsJobs;
+        const outDir = path.join(os.tmpdir(), 'astratv-jio-hls', channelId);
+        fs.mkdirSync(outDir, { recursive: true });
+        const m3u8Path = path.join(outDir, 'stream.m3u8');
+
+        const ensureJioHlsJob = async () => {
+            const existing = jobMap[channelId];
+            if (existing && existing.proc && !existing.proc.killed) {
+                existing.lastAccess = Date.now();
+                return existing;
+            }
+            const resolved = await jioTvPlusProvider.resolveStream(channelId);
+            const sep = resolved.mpd_url.includes('?') ? '&' : '?';
+            const signedMpdUrl = resolved.cookie ? `${resolved.mpd_url}${sep}${resolved.cookie}` : resolved.mpd_url;
+            const keyMap = {};
+            if (typeof resolved.all_keys === 'string') {
+                for (const pair of resolved.all_keys.split(',')) {
+                    const [kid, k] = pair.split(':').map(s => s.trim().toLowerCase());
+                    if (/^[0-9a-f]{32}$/.test(kid) && /^[0-9a-f]{32}$/.test(k)) keyMap[kid] = k;
+                }
+            }
+            let aKey = resolved.key;
+            let vKey = resolved.key;
+            try {
+                const mpdXml = await new Promise((resolveXml, rejectXml) => {
+                    https.get(signedMpdUrl, { headers: { 'User-Agent': 'Mozilla/5.0' }, timeout: 8000 }, rXml => {
+                        let b = '';
+                        rXml.on('data', d => b += d);
+                        rXml.on('end', () => resolveXml(b));
+                    }).on('error', rejectXml);
+                });
+                const audioSet = mpdXml.match(/<AdaptationSet[^>]*contentType="audio"[\s\S]*?<\/AdaptationSet>/i);
+                const videoSet = mpdXml.match(/<AdaptationSet[^>]*contentType="video"[\s\S]*?<\/AdaptationSet>/i);
+                const aKidM = audioSet && audioSet[0].match(/cenc:default_KID="([^"]+)"/i);
+                const vKidM = videoSet && videoSet[0].match(/cenc:default_KID="([^"]+)"/i);
+                const aKid = aKidM ? aKidM[1].replace(/-/g, '').toLowerCase() : '';
+                const vKid = vKidM ? vKidM[1].replace(/-/g, '').toLowerCase() : '';
+                if (aKid && keyMap[aKid]) aKey = keyMap[aKid];
+                else {
+                    const vals = Object.values(keyMap);
+                    if (vals.length > 0) aKey = vals[vals.length - 1];
+                }
+                if (vKid && keyMap[vKid]) vKey = keyMap[vKid];
+            } catch (e) {}
+
+            try {
+                for (const f of fs.readdirSync(outDir)) fs.unlinkSync(path.join(outDir, f));
+            } catch (e) {}
+
+            const args = [
+                '-hide_banner', '-loglevel', 'warning',
+                '-cenc_decryption_key', aKey, '-i', signedMpdUrl,
+                '-cenc_decryption_key', vKey, '-i', signedMpdUrl,
+                '-map', '0:a:0', '-map', '1:v:0',
+                '-c', 'copy', '-f', 'hls',
+                '-hls_time', '4', '-hls_list_size', '8',
+                '-hls_flags', 'independent_segments+delete_segments+omit_endlist+temp_file',
+                '-hls_segment_filename', path.join(outDir, 'seg_%05d.ts'),
+                m3u8Path
+            ];
+            console.log(`[JioHLS] Starting FFmpeg decrypt+HLS for ${channelId}`);
+            const proc = spawn(FFMPEG_BIN, args, { windowsHide: true });
+            const job = { proc, lastAccess: Date.now(), stopping: false };
+            jobMap[channelId] = job;
+            proc.stderr.on('data', d => {
+                const msg = d.toString().trim();
+                if (msg) console.log(`[JioHLS:${channelId}] ${msg}`);
+            });
+            proc.on('exit', () => {
+                if (jobMap[channelId] === job) delete jobMap[channelId];
+            });
+            if (!global.__jioHlsSweeper) {
+                global.__jioHlsSweeper = setInterval(() => {
+                    const now = Date.now();
+                    for (const id of Object.keys(jobMap)) {
+                        const j = jobMap[id];
+                        if (now - j.lastAccess > 5 * 60 * 1000) {
+                            j.stopping = true;
+                            try { j.proc.kill('SIGTERM'); } catch (e) {}
+                            delete jobMap[id];
+                        }
+                    }
+                }, 30000);
+            }
+            return job;
+        };
+
+        try {
+            const job = await ensureJioHlsJob();
+            job.lastAccess = Date.now();
+            if (fileName === 'stream.m3u8') {
+                const waitStart = Date.now();
+                const trySend = () => {
+                    if (fs.existsSync(m3u8Path)) {
+                        const txt = fs.readFileSync(m3u8Path, 'utf8');
+                        if (txt.includes('.ts')) {
+                            res.writeHead(200, {
+                                'Content-Type': 'application/vnd.apple.mpegurl',
+                                'Access-Control-Allow-Origin': '*',
+                                'Cache-Control': 'no-cache, no-store, must-revalidate'
+                            });
+                            res.end(txt);
+                            return;
+                        }
+                    }
+                    if (Date.now() - waitStart > 20000) {
+                        res.writeHead(504, { 'Content-Type': 'text/plain', 'Access-Control-Allow-Origin': '*' });
+                        res.end('JioHLS startup timed out');
+                        return;
+                    }
+                    setTimeout(trySend, 400);
+                };
+                trySend();
+                return;
+            }
+            const safeFile = path.basename(fileName);
+            const segPath = path.join(outDir, safeFile);
+            if (!safeFile.endsWith('.ts') || !fs.existsSync(segPath)) {
+                res.writeHead(404, { 'Content-Type': 'text/plain', 'Access-Control-Allow-Origin': '*' });
+                res.end('Segment not found');
+                return;
+            }
+            res.writeHead(200, { 'Content-Type': 'video/mp2t', 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-cache' });
+            fs.createReadStream(segPath).pipe(res);
+        } catch (err) {
+            res.writeHead(502, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+            res.end(JSON.stringify({ error: err.message }));
         }
         return;
     }
