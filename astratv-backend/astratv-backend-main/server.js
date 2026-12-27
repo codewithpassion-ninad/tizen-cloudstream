@@ -1463,7 +1463,11 @@ const server = http.createServer(async (req, res) => {
                 res.end(`Server Error: ${err.code}`);
             }
         } else {
-            res.writeHead(200, { 'Content-Type': contentType });
+            const headers = { 'Content-Type': contentType };
+            if (ext === '.html' || ext === '.js' || ext === '.css') {
+                headers['Cache-Control'] = 'no-cache, no-store, must-revalidate';
+            }
+            res.writeHead(200, headers);
             res.end(content);
         }
     });
