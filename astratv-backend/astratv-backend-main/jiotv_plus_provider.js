@@ -199,7 +199,7 @@ class JioTvPlusProvider {
                 kid: hexToBase64Url(kid)
             }));
             if (keys.length > 0) {
-                return { keys, type: 'temporary' };
+                return { keys, type: 'temporary', hdnea: resolved.cookie || '' };
             }
         } catch (err) {
             console.warn(`[Jio TV Plus] Key resolve error for ${cleanId}:`, err.message);

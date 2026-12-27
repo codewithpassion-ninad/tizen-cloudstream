@@ -121,7 +121,7 @@
   }
 
   function fetchClearKeys(licenseKeyUrl, cb) {
-    if (!licenseKeyUrl) { cb(null, {}); return; }
+    if (!licenseKeyUrl) { cb(null, {}, ""); return; }
     var xhr = new XMLHttpRequest();
     xhr.open("GET", licenseKeyUrl, true);
     xhr.timeout = 10000;
@@ -139,15 +139,15 @@
                 }
               }
             }
-            cb(null, map);
-          } catch (e) { cb(e, {}); }
+            cb(null, map, (data && data.hdnea) ? String(data.hdnea) : "");
+          } catch (e) { cb(e, {}, ""); }
         } else {
-          cb(new Error("Key HTTP " + xhr.status), {});
+          cb(new Error("Key HTTP " + xhr.status), {}, "");
         }
       }
     };
-    xhr.ontimeout = function () { cb(new Error("Key timeout"), {}); };
-    xhr.onerror = function () { cb(new Error("Key network error"), {}); };
+    xhr.ontimeout = function () { cb(new Error("Key timeout"), {}, ""); };
+    xhr.onerror = function () { cb(new Error("Key network error"), {}, ""); };
     xhr.send();
   }
 
@@ -240,12 +240,31 @@
 
     if (isMpd && typeof shaka !== "undefined" && shaka.Player && shaka.Player.isBrowserSupported()) {
       metaEl.textContent = "Engine: Shaka/DASH (ClearKey) | " + url;
-      fetchClearKeys(options.licenseKeyUrl, function (kErr, keyMap) {
+      fetchClearKeys(options.licenseKeyUrl, function (kErr, keyMap, hdneaToken) {
         if (userStopped) return;
         var mergedKeys = Object.assign({}, options.clearKeys || {}, keyMap || {});
+        var activeHdnea = hdneaToken || "";
         try {
           if (shaka.polyfill && shaka.polyfill.installAll) shaka.polyfill.installAll();
           shakaPlayer = new shaka.Player(html5Video);
+          var netEngine = shakaPlayer.getNetworkingEngine();
+          if (netEngine) {
+            netEngine.registerResponseFilter(function (type, response) {
+              if (response && response.uri) {
+                var m = response.uri.match(/(__hdnea__=[^&]+)/);
+                if (m && m[1]) activeHdnea = m[1];
+              }
+            });
+            netEngine.registerRequestFilter(function (type, request) {
+              if (!activeHdnea || !request || !request.uris) return;
+              for (var ui = 0; ui < request.uris.length; ui++) {
+                var u = request.uris[ui];
+                if (u.indexOf("/api/") < 0 && u.indexOf("__hdnea__=") < 0) {
+                  request.uris[ui] = u + (u.indexOf("?") >= 0 ? "&" : "?") + activeHdnea;
+                }
+              }
+            });
+          }
           shakaPlayer.addEventListener("error", function (ev) {
             var det = ev && ev.detail ? (ev.detail.code || ev.detail.message || "DRM/Network") : "DASH error";
             statusEl.textContent = "DASH playback error (" + det + ")";
