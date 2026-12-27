@@ -249,20 +249,66 @@
           shakaPlayer = new shaka.Player(html5Video);
           var netEngine = shakaPlayer.getNetworkingEngine();
           if (netEngine) {
-            netEngine.registerResponseFilter(function (type, response) {
-              if (response && response.uri) {
-                var m = response.uri.match(/(__hdnea__=[^&]+)/);
-                if (m && m[1]) activeHdnea = m[1];
-              }
-            });
             netEngine.registerRequestFilter(function (type, request) {
               if (!activeHdnea || !request || !request.uris) return;
-              for (var ui = 0; ui < request.uris.length; ui++) {
-                var u = request.uris[ui];
-                if (u.indexOf("/api/") < 0 && u.indexOf("__hdnea__=") < 0) {
-                  request.uris[ui] = u + (u.indexOf("?") >= 0 ? "&" : "?") + activeHdnea;
+              if (type === shaka.net.NetworkingEngine.RequestType.SEGMENT || type === shaka.net.NetworkingEngine.RequestType.MANIFEST) {
+                for (var ui = 0; ui < request.uris.length; ui++) {
+                  var u = request.uris[ui];
+                  if (u.indexOf("/api/") < 0 && u.indexOf("__hdnea__=") < 0) {
+                    request.uris[ui] = u + (u.indexOf("?") >= 0 ? "&" : "?") + activeHdnea;
+                  }
                 }
               }
+            });
+            netEngine.registerResponseFilter(function (type, response) {
+              if (type !== shaka.net.NetworkingEngine.RequestType.MANIFEST || !response) return;
+              try {
+                if (response.uri) {
+                  var m = response.uri.match(/__hdnea__=([^;&\r\n\s]+)/);
+                  if (m && m[1]) activeHdnea = "__hdnea__=" + m[1];
+                }
+                var text = shaka.util.StringUtils.fromUTF8(response.data);
+                var modified = false;
+
+                // Rewrite Widevine UUID to W3C Common PSSH / ClearKey UUID so Shaka uses ClearKey (fixes 6001)
+                if (text.indexOf("EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED") >= 0 || text.indexOf("edef8ba9-79d6-4ace-a3c8-27dcd51d21ed") >= 0) {
+                  text = text.replace(/<ContentProtection schemeIdUri="urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED"[\s\S]*?<\/ContentProtection>/gi, '<ContentProtection schemeIdUri="urn:uuid:1077efec-c0b2-4d02-ace3-3c1e52e2fb4b"/>');
+                  text = text.replace(/urn:uuid:EDEF8BA9-79D6-4ACE-A3C8-27DCD51D21ED/gi, "urn:uuid:1077efec-c0b2-4d02-ace3-3c1e52e2fb4b");
+                  modified = true;
+                }
+
+                // Rewrite relative BaseURL to the authenticated Jio CDN path
+                var baseCdn = "";
+                var aclSource = activeHdnea + " " + (response.uri || "");
+                var aclMatch = aclSource.match(/acl=([^~*]+)/);
+                if (aclMatch && aclMatch[1]) {
+                  baseCdn = "https://jiotvpllive.cdn.jio.com" + aclMatch[1].replace(/\/+$/, "") + "/dash/";
+                } else if (response.uri && response.uri.indexOf(".cdn.jio.com") >= 0) {
+                  var cleanCdn = response.uri.split("?")[0];
+                  baseCdn = cleanCdn.substring(0, cleanCdn.lastIndexOf("/") + 1) + "dash/";
+                }
+                if (baseCdn) {
+                  if (text.indexOf("<BaseURL>") >= 0) {
+                    text = text.replace(/<BaseURL>[^<]*<\/BaseURL>/g, "<BaseURL>" + baseCdn + "</BaseURL>");
+                    modified = true;
+                  } else {
+                    text = text.replace(/(<MPD[^>]*>)/i, "$1\n  <BaseURL>" + baseCdn + "</BaseURL>");
+                    modified = true;
+                  }
+                }
+
+                // Inject __hdnea__ into segment templates
+                if (activeHdnea && text.indexOf('initialization="') >= 0 && text.indexOf("__hdnea__=") < 0) {
+                  var tokEsc = activeHdnea.replace(/&/g, "&amp;");
+                  text = text.replace(/initialization="([^"?]+)(?:\?[^"]*)?"/g, function (_, p1) { return 'initialization="' + p1 + "?" + tokEsc + '"'; });
+                  text = text.replace(/media="([^"?]+)(?:\?[^"]*)?"/g, function (_, p1) { return 'media="' + p1 + "?" + tokEsc + '"'; });
+                  modified = true;
+                }
+
+                if (modified) {
+                  response.data = shaka.util.StringUtils.toUTF8(text);
+                }
+              } catch (rfErr) {}
             });
           }
           shakaPlayer.addEventListener("error", function (ev) {

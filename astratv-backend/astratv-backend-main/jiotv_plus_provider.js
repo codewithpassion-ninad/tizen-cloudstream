@@ -183,7 +183,14 @@ class JioTvPlusProvider {
         try {
             const resolved = await this.resolveStream(cleanId);
             const keyMap = {};
-            if (resolved.all_keys && typeof resolved.all_keys === 'object') {
+            if (typeof resolved.all_keys === 'string') {
+                for (const pair of resolved.all_keys.split(',')) {
+                    const [kid, k] = pair.split(':').map(s => s.trim().toLowerCase());
+                    if (/^[0-9a-f]{32}$/.test(kid) && /^[0-9a-f]{32}$/.test(k)) {
+                        keyMap[kid] = k;
+                    }
+                }
+            } else if (resolved.all_keys && typeof resolved.all_keys === 'object') {
                 for (const [kid, k] of Object.entries(resolved.all_keys)) {
                     if (/^[0-9a-f]{32}$/i.test(kid) && /^[0-9a-f]{32}$/i.test(k)) {
                         keyMap[kid.toLowerCase()] = k.toLowerCase();
