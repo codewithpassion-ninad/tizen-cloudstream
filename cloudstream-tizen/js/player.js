@@ -3,6 +3,7 @@
   var avplayObj = null;
   var hlsInstance = null;
   var mpegtsPlayer = null;
+  var shakaPlayer = null;
   var overlay = null;
   var hud = null;
   var titleEl = null;
@@ -100,6 +101,54 @@
       try { mpegtsPlayer.destroy(); } catch (e) {}
       mpegtsPlayer = null;
     }
+    if (shakaPlayer) {
+      try { shakaPlayer.destroy(); } catch (e) {}
+      shakaPlayer = null;
+    }
+  }
+
+  function b64UrlToHex(b64) {
+    if (!b64) return "";
+    var s = b64.replace(/-/g, "+").replace(/_/g, "/");
+    while (s.length % 4) s += "=";
+    var bin = atob(s);
+    var hex = "";
+    for (var i = 0; i < bin.length; i++) {
+      var h = bin.charCodeAt(i).toString(16);
+      hex += h.length < 2 ? "0" + h : h;
+    }
+    return hex;
+  }
+
+  function fetchClearKeys(licenseKeyUrl, cb) {
+    if (!licenseKeyUrl) { cb(null, {}); return; }
+    var xhr = new XMLHttpRequest();
+    xhr.open("GET", licenseKeyUrl, true);
+    xhr.timeout = 10000;
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState === 4) {
+        if (xhr.status >= 200 && xhr.status < 300) {
+          try {
+            var data = JSON.parse(xhr.responseText);
+            var map = {};
+            if (data && Array.isArray(data.keys)) {
+              for (var i = 0; i < data.keys.length; i++) {
+                var item = data.keys[i];
+                if (item.kid && item.k) {
+                  map[b64UrlToHex(item.kid)] = b64UrlToHex(item.k);
+                }
+              }
+            }
+            cb(null, map);
+          } catch (e) { cb(e, {}); }
+        } else {
+          cb(new Error("Key HTTP " + xhr.status), {});
+        }
+      }
+    };
+    xhr.ontimeout = function () { cb(new Error("Key timeout"), {}); };
+    xhr.onerror = function () { cb(new Error("Key network error"), {}); };
+    xhr.send();
   }
 
   function playWithAvPlay(url) {
@@ -171,7 +220,8 @@
     }
   }
 
-  function playWithHtml5(url) {
+  function playWithHtml5(url, options) {
+    options = options || {};
     activeEngine = "html5";
     destroyHls();
     overlay.classList.remove("avplay-mode");
@@ -185,9 +235,35 @@
     statusEl.textContent = "Loading stream...";
 
     var isM3u8 = url.toLowerCase().indexOf(".m3u8") >= 0 || url.indexOf("/api/live/") >= 0;
-    var isTs = !isM3u8 && /\.ts(\?|$)/i.test(url);
+    var isMpd = !isM3u8 && (/\.mpd(\?|$)/i.test(url) || url.indexOf("/api/jioplus/live/") >= 0 || url.indexOf("/api/plustv/live/") >= 0);
+    var isTs = !isM3u8 && !isMpd && /\.ts(\?|$)/i.test(url);
 
-    if (isM3u8 && typeof Hls !== "undefined" && Hls.isSupported()) {
+    if (isMpd && typeof shaka !== "undefined" && shaka.Player && shaka.Player.isBrowserSupported()) {
+      metaEl.textContent = "Engine: Shaka/DASH (ClearKey) | " + url;
+      fetchClearKeys(options.licenseKeyUrl, function (kErr, keyMap) {
+        if (userStopped) return;
+        var mergedKeys = Object.assign({}, options.clearKeys || {}, keyMap || {});
+        try {
+          if (shaka.polyfill && shaka.polyfill.installAll) shaka.polyfill.installAll();
+          shakaPlayer = new shaka.Player(html5Video);
+          shakaPlayer.addEventListener("error", function (ev) {
+            var det = ev && ev.detail ? (ev.detail.code || ev.detail.message || "DRM/Network") : "DASH error";
+            statusEl.textContent = "DASH playback error (" + det + ")";
+          });
+          if (Object.keys(mergedKeys).length > 0) {
+            shakaPlayer.configure({ drm: { clearKeys: mergedKeys } });
+          }
+          shakaPlayer.load(url).then(function () {
+            var pd = html5Video.play();
+            if (pd && typeof pd.catch === "function") pd.catch(function () {});
+          }).catch(function (err) {
+            statusEl.textContent = "DASH load failed (" + (err && err.code ? err.code : (err && err.message ? err.message : "error")) + ")";
+          });
+        } catch (se) {
+          statusEl.textContent = "Shaka init error: " + se.message;
+        }
+      });
+    } else if (isM3u8 && typeof Hls !== "undefined" && Hls.isSupported()) {
       hlsInstance = new Hls({ enableWorker: true, lowLatencyMode: true });
       hlsInstance.loadSource(url);
       hlsInstance.attachMedia(html5Video);
@@ -263,7 +339,7 @@
       }
     });
     html5Video.addEventListener("error", function () {
-      if (!hlsInstance && !mpegtsPlayer) {
+      if (!hlsInstance && !mpegtsPlayer && !shakaPlayer) {
         statusEl.textContent = "Stream failed to load (check URL or codec)";
       }
     });
@@ -275,9 +351,10 @@
     document.getElementById("playerBackBtn").addEventListener("click", stop);
   }
 
-  function open(title, url, onClose) {
+  function open(title, url, onClose, options) {
     if (!overlay) init();
     onCloseCallback = onClose || null;
+    options = options || {};
     currentStreamUrl = url || "";
     isLiveTsStream = isTsUrl(currentStreamUrl);
     userStopped = false;
@@ -294,10 +371,11 @@
     showHud();
 
     var pref = getEnginePref();
-    if ((pref === "avplay" || pref === "auto") && hasAvPlay()) {
+    var needsShaka = !!(options.licenseKeyUrl || options.clearKeys || /\.mpd(\?|$)/i.test(url || "") || (url || "").indexOf("/api/jioplus/live/") >= 0);
+    if (!needsShaka && (pref === "avplay" || pref === "auto") && hasAvPlay()) {
       playWithAvPlay(url);
     } else {
-      playWithHtml5(url);
+      playWithHtml5(url, options);
     }
 
     if (window.TVRemote) {

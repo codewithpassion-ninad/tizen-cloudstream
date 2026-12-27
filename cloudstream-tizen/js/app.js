@@ -21,6 +21,14 @@
   var freeIndiaLoading = false;
   var freeIndiaError = "";
 
+  var jioPlusChannels = [];
+  var jioPlusCategories = [];
+  var jioPlusLoaded = false;
+  var jioPlusLoading = false;
+  var jioPlusError = "";
+  var jioPlusCategory = "all";
+  var jioPlusSearch = "";
+
   function getRestreamBaseUrl() {
     try {
       if (window.location && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
@@ -352,10 +360,50 @@
     return items;
   }
 
+  function loadJioPlusChannels(forceRefresh) {
+    if (jioPlusLoading) return;
+    if (!forceRefresh && jioPlusLoaded) return;
+    jioPlusLoading = true;
+    jioPlusError = "";
+    var base = getDefaultBackendUrl().replace(/\/+$/, "");
+    var startFetch = function () {
+      httpGet(base + "/api/jioplus/channels", function (err, raw) {
+        if (err) {
+          jioPlusLoading = false;
+          jioPlusError = err.message;
+          if (currentView === "streams" && activeTvFilter === "jioplus") renderCurrentView();
+          return;
+        }
+        try {
+          var parsed = JSON.parse(raw);
+          jioPlusChannels = Array.isArray(parsed) ? parsed : (parsed.channels || []);
+          jioPlusLoaded = true;
+        } catch (e) {
+          jioPlusError = "Invalid JioTV Plus JSON";
+        }
+        httpGet(base + "/api/jioplus/categories", function (cErr, cRaw) {
+          jioPlusLoading = false;
+          if (!cErr && cRaw) {
+            try { jioPlusCategories = JSON.parse(cRaw) || []; } catch (ce) {}
+          }
+          if (currentView === "streams" && activeTvFilter === "jioplus") renderCurrentView();
+        });
+      });
+    };
+    if (forceRefresh) {
+      httpGet(base + "/api/jioplus/refresh", function () { startFetch(); });
+    } else {
+      startFetch();
+    }
+  }
+
   function playStream(item) {
     addHistory(item);
     window.CSPlayer.open(item.name, item.url, function () {
       renderCurrentView();
+    }, {
+      licenseKeyUrl: item.licenseKeyUrl || "",
+      clearKeys: item.clearKeys || null
     });
   }
 
@@ -739,6 +787,7 @@
   function renderStreams(main) {
     var filters = [
       { id: "supremesports", label: "Supreme Sports" },
+      { id: "jioplus", label: "JioTV Plus" + (jioPlusChannels.length ? " (" + jioPlusChannels.length + ")" : "") },
       { id: "requested", label: "Requested Picks" },
       { id: "marathi", label: "Marathi" },
       { id: "sports", label: "Sports (Backend)" },
@@ -778,6 +827,49 @@
           '</div>';
       }
       contentHtml += '</div>';
+    } else if (activeTvFilter === "jioplus") {
+      loadJioPlusChannels(false);
+      if (jioPlusLoading) {
+        contentHtml = '<div class="card"><div class="card-title">Loading JioTV Plus Channels...</div><div class="card-desc">Fetching live catalog from ' + escHtml(getDefaultBackendUrl()) + '/api/jioplus/channels</div></div>';
+      } else if (jioPlusError) {
+        contentHtml = '<div class="card"><div class="card-title">Failed to load JioTV Plus</div><div class="card-desc">' + escHtml(jioPlusError) + '</div></div>';
+      } else {
+        var jpCatsHtml = "";
+        var catMax = Math.min(jioPlusCategories.length, 14);
+        for (var jc = 0; jc < catMax; jc++) {
+          var jcat = jioPlusCategories[jc];
+          jpCatsHtml += '<button class="pill focusable ' + (jioPlusCategory === jcat.id ? "active" : "") + '" data-jpcat="' + escHtml(jcat.id) + '">' + escHtml(jcat.name) + '</button>';
+        }
+        var q = jioPlusSearch.toLowerCase().trim();
+        var filteredJp = [];
+        for (var ji = 0; ji < jioPlusChannels.length; ji++) {
+          var chj = jioPlusChannels[ji];
+          var catOk = jioPlusCategory === "all" || chj.categoryId === jioPlusCategory;
+          var qOk = !q || (chj.name + " " + (chj.category || "") + " " + (chj.language || "")).toLowerCase().indexOf(q) >= 0;
+          if (catOk && qOk) filteredJp.push(chj);
+        }
+        visibleList = filteredJp.slice(0, 120);
+        contentHtml = '<div class="input-row" style="margin-bottom:12px;">' +
+          '<input id="jioPlusSearchInput" class="tv-input focusable" type="text" value="' + escHtml(jioPlusSearch) + '" placeholder="Search ' + jioPlusChannels.length + ' JioTV Plus channels (Zee TV, Star Sports, Colors, Marathi)..." />' +
+          '<button id="btnRefreshJioPlus" class="btn btn-secondary focusable">Refresh JioTV Plus</button>' +
+          '</div>' +
+          (jpCatsHtml ? '<div class="pills-row" style="margin-bottom:14px;">' + jpCatsHtml + '</div>' : '') +
+          '<div style="color:#a3a3c2; font-size:13px; margin-bottom:12px;">Showing ' + visibleList.length + ' of ' + filteredJp.length + ' channels (ClearKey MPEG-DASH)</div>' +
+          '<div class="cards-grid">';
+        for (var jv = 0; jv < visibleList.length; jv++) {
+          var jch = visibleList[jv];
+          contentHtml += '<div class="card focusable jioplus-ch-card" data-jpidx="' + jv + '" tabindex="0">' +
+            '<div class="media-row">' +
+            (jch.logo ? '<img src="' + escHtml(jch.logo) + '" class="ch-logo" />' : '') +
+            '<div style="min-width:0; flex:1;">' +
+            '<div class="card-title" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + escHtml(jch.name) + '</div>' +
+            '<div class="card-meta">' + escHtml(jch.category || "Live TV") + (jch.language ? " &bull; " + escHtml(jch.language) : "") + ' &bull; ' + escHtml(jch.resolution || "HD") + '</div>' +
+            '</div>' +
+            '</div>' +
+            '</div>';
+        }
+        contentHtml += '</div>';
+      }
     } else if (activeTvFilter === "freesports") {
       if (!freeSportsLoaded && !freeSportsLoading) {
         freeSportsLoading = true;
@@ -915,6 +1007,43 @@
         ssCards[ssi].onclick = function () {
           var item = visibleList[parseInt(this.getAttribute("data-ssidx"), 10)];
           playStream({ name: item.name, group: "Supreme Sports", url: item.url });
+        };
+      }
+    } else if (activeTvFilter === "jioplus") {
+      var jpSearchEl = document.getElementById("jioPlusSearchInput");
+      if (jpSearchEl) {
+        jpSearchEl.oninput = function () {
+          jioPlusSearch = this.value;
+          renderStreams(main);
+          var el = document.getElementById("jioPlusSearchInput");
+          if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+        };
+      }
+      var jpRefBtn = document.getElementById("btnRefreshJioPlus");
+      if (jpRefBtn) {
+        jpRefBtn.onclick = function () {
+          showToast("Refreshing JioTV Plus channels...");
+          loadJioPlusChannels(true);
+        };
+      }
+      var jpCatBtns = main.querySelectorAll("[data-jpcat]");
+      for (var jci = 0; jci < jpCatBtns.length; jci++) {
+        jpCatBtns[jci].onclick = function () {
+          jioPlusCategory = this.getAttribute("data-jpcat");
+          renderStreams(main);
+        };
+      }
+      var jpCards = main.querySelectorAll(".jioplus-ch-card");
+      var baseJp = getDefaultBackendUrl().replace(/\/+$/, "");
+      for (var jpi = 0; jpi < jpCards.length; jpi++) {
+        jpCards[jpi].onclick = function () {
+          var chItem = visibleList[parseInt(this.getAttribute("data-jpidx"), 10)];
+          playStream({
+            name: chItem.name,
+            group: "JioTV Plus",
+            url: baseJp + (chItem.streamUrl || ("/api/jioplus/live/" + chItem.channelId + ".mpd")),
+            licenseKeyUrl: baseJp + (chItem.licenseKeyUrl || ("/api/jioplus/key/" + chItem.channelId))
+          });
         };
       }
     } else if (activeTvFilter === "freesports") {
