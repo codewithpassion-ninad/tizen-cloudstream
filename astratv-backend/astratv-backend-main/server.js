@@ -1068,28 +1068,28 @@ const server = http.createServer(async (req, res) => {
         return;
     }
 
-    // ==================== JIO TV PLUS API ENDPOINTS (COMMUNITY CLEARKEY RELAY) ====================
+    // ==================== JIO TV PLUS API ENDPOINTS (PLUSTV PROVIDER) ====================
 
-    // 13. Jio TV Plus Status (Shows 6-hour auto-refresh status and countdown)
-    if (pathname === '/api/jioplus/status') {
-        res.writeHead(200, { 'Content-Type': 'application/json' });
+    // 13. Jio TV Plus Status
+    if (pathname === '/api/jioplus/status' || pathname === '/api/plustv/status') {
+        res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         res.end(JSON.stringify(jioTvPlusProvider.getStatus()));
         return;
     }
 
-    // 13b. Manual Force Refresh Endpoint (Triggers instant M3U download & token sync)
-    if (pathname === '/api/jioplus/refresh' && (req.method === 'POST' || req.method === 'GET')) {
+    // 13b. Manual Force Refresh Endpoint
+    if ((pathname === '/api/jioplus/refresh' || pathname === '/api/plustv/refresh') && (req.method === 'POST' || req.method === 'GET')) {
         try {
-            console.log('[Jio TV Plus] Manual token refresh requested...');
+            console.log('[Jio TV Plus] Manual refresh requested...');
             await jioTvPlusProvider.syncPlaylist();
-            res.writeHead(200, { 'Content-Type': 'application/json' });
+            res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
             res.end(JSON.stringify({
                 success: true,
-                message: 'Community playlist and ClearKey session tokens successfully refreshed.',
+                message: 'Jio TV Plus catalog successfully refreshed via jiotvplus_sources.js.',
                 status: jioTvPlusProvider.getStatus()
             }));
         } catch (err) {
-            res.writeHead(502, { 'Content-Type': 'application/json' });
+            res.writeHead(502, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
             res.end(JSON.stringify({ success: false, error: err.message }));
         }
         return;
@@ -1100,25 +1100,25 @@ const server = http.createServer(async (req, res) => {
         if (req.method === 'POST') {
             const body = await readJsonBody(req);
             const updated = jioTvPlusProvider.saveConfig(body);
-            res.writeHead(200, { 'Content-Type': 'application/json' });
+            res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
             res.end(JSON.stringify({ success: true, config: updated, status: jioTvPlusProvider.getStatus() }));
             return;
         } else {
-            res.writeHead(200, { 'Content-Type': 'application/json' });
+            res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
             res.end(JSON.stringify({ config: jioTvPlusProvider.config, status: jioTvPlusProvider.getStatus() }));
             return;
         }
     }
 
     // 13c. Jio TV Plus Categories
-    if (pathname === '/api/jioplus/categories') {
-        res.writeHead(200, { 'Content-Type': 'application/json' });
+    if (pathname === '/api/jioplus/categories' || pathname === '/api/plustv/categories') {
+        res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         res.end(JSON.stringify(jioTvPlusProvider.getCategories()));
         return;
     }
 
     // 14. Jio TV Plus Channels List
-    if (pathname === '/api/jioplus/channels' || pathname === '/api/jioplus/initial') {
+    if (pathname === '/api/jioplus/channels' || pathname === '/api/jioplus/initial' || pathname === '/api/plustv/channels') {
         const categoryId = parsedUrl.query.category_id || 'all';
         const search = (parsedUrl.query.search || '').trim().toLowerCase();
         const limit = parseInt(parsedUrl.query.limit || '0', 10);
@@ -1131,13 +1131,13 @@ const server = http.createServer(async (req, res) => {
             offset
         });
 
-        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
         res.end(JSON.stringify(pathname === '/api/jioplus/initial' ? result.channels : result));
         return;
     }
 
     // 15. Jio TV Plus Clearkey Proxy
-    const jioPlusKeyMatch = pathname.match(/^\/api\/jioplus\/key\/([^\/]+)$/);
+    const jioPlusKeyMatch = pathname.match(/^\/api\/(?:jioplus|plustv)\/key\/([^\/]+)$/);
     if (jioPlusKeyMatch) {
         const channelId = jioPlusKeyMatch[1];
         const keyData = await jioTvPlusProvider.getKey(channelId);
@@ -1145,63 +1145,33 @@ const server = http.createServer(async (req, res) => {
             res.writeHead(200, {
                 'Content-Type': 'application/json',
                 'Access-Control-Allow-Origin': '*',
-                'Cache-Control': 'public, max-age=1800'
+                'Cache-Control': 'public, max-age=900'
             });
             res.end(JSON.stringify(keyData));
         } else {
-            res.writeHead(404, { 'Content-Type': 'application/json' });
+            res.writeHead(404, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
             res.end(JSON.stringify({ error: 'License key not found for channel' }));
         }
         return;
     }
 
-    // 16. Jio TV Plus Live Stream Manifest Resolver & Rewriter
-    const jioPlusLiveMatch = pathname.match(/^\/api\/jioplus\/live\/([^\/]+)\.mpd$/);
+    // 16. Jio TV Plus Live Stream Manifest Resolver (PlusTvProvider)
+    const jioPlusLiveMatch = pathname.match(/^\/api\/(?:jioplus|plustv)\/live\/([^\/]+)\.mpd$/);
     if (jioPlusLiveMatch) {
-        const channelId = String(jioPlusLiveMatch[1]).replace(/^jioplus-/, '');
-        const ch = jioTvPlusProvider.getChannel(channelId);
+        const channelId = String(jioPlusLiveMatch[1]).replace(/^(jioplus|plustv)-/, '');
         try {
-            const reqUrl = (ch && ch.directStreamUrl) ? ch.directStreamUrl : `https://allinonereborn2.online/jiotv-m3u/jtv.mpd?id=${channelId}`;
-            const reqHeaders = { 'User-Agent': '@allinone_reborn' };
-            if (ch && ch.cookie) {
-                reqHeaders['Cookie'] = ch.cookie;
-            }
-
-            https.get(reqUrl, {
-                headers: reqHeaders
-            }, (cRes) => {
-                if (cRes.statusCode >= 300 && cRes.statusCode < 400 && cRes.headers.location) {
-                    const jioCdnUrl = cRes.headers.location;
-                    // Directly 302 redirect client to authenticated Jio CDN URL so home/mobile Indian IPs play without datacenter blocks
-                    res.writeHead(302, { 'Location': jioCdnUrl, 'Access-Control-Allow-Origin': '*' });
-                    res.end();
-                    return;
-                } else if (cRes.statusCode === 200) {
-                    let mpd = '';
-                    cRes.on('data', chunk => mpd += chunk);
-                    cRes.on('end', () => {
-                        res.writeHead(200, {
-                            'Content-Type': 'application/dash+xml',
-                            'Access-Control-Allow-Origin': '*',
-                            'Cache-Control': 'no-cache'
-                        });
-                        res.end(mpd);
-                    });
-                } else {
-                    if (cRes.statusCode === 403 || cRes.statusCode === 401) {
-                        jioTvPlusProvider.handleStream403(channelId);
-                    }
-                    res.writeHead(502, { 'Content-Type': 'application/json' });
-                    res.end(JSON.stringify({ error: `Upstream returned status ${cRes.statusCode}` }));
-                }
-            }).on('error', (err) => {
-                console.error(`[Jio TV Plus] Upstream error for ${channelId}:`, err.message);
-                res.writeHead(500, { 'Content-Type': 'application/json' });
-                res.end(JSON.stringify({ error: err.message }));
+            const resolved = await jioTvPlusProvider.resolveStream(channelId);
+            const sep = resolved.mpd_url.includes('?') ? '&' : '?';
+            const signedMpdUrl = resolved.cookie ? `${resolved.mpd_url}${sep}${resolved.cookie}` : resolved.mpd_url;
+            res.writeHead(302, {
+                'Location': signedMpdUrl,
+                'Access-Control-Allow-Origin': '*',
+                'Cache-Control': 'no-cache'
             });
+            res.end();
         } catch (e) {
-            console.error(`[Jio TV Plus] Manifest error for ${channelId}:`, e.message);
-            res.writeHead(500, { 'Content-Type': 'application/json' });
+            console.error(`[Jio TV Plus] Resolve error for ${channelId}:`, e.message);
+            res.writeHead(502, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
             res.end(JSON.stringify({ error: e.message }));
         }
         return;
